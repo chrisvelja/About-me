@@ -1,5 +1,229 @@
 [
   {
+    "albumId": "6s84u2TUpR3wdUv4NgKA2j",
+    "title": "SOUR",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
+    "spotifyUrl": "https://open.spotify.com/album/6s84u2TUpR3wdUv4NgKA2j",
+    "playedAt": "2026-11-28T19:06:03.363Z"
+  },
+  {
+    "albumId": "4xUCmb9gPUzSp4deR730f0",
+    "title": "Mia & Sebastian's Theme (arr. for Piano)",
+    "artist": "Leiki Ueda",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b62b2dae73adb6f70291672c",
+    "spotifyUrl": "https://open.spotify.com/album/4xUCmb9gPUzSp4deR730f0",
+    "playedAt": "2026-11-28T19:01:48.120Z"
+  },
+  {
+    "albumId": "0FOgUfITLFpQxfUuVNLTUe",
+    "title": "Floating in Reverie",
+    "artist": "Moayad Aljabal",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730db614ceff52133107b4cc41",
+    "spotifyUrl": "https://open.spotify.com/album/0FOgUfITLFpQxfUuVNLTUe",
+    "playedAt": "2026-11-28T18:58:10.413Z"
+  },
+  {
+    "albumId": "6AABPwbP2GjlRBl9HVIQID",
+    "title": "black nerd collection",
+    "artist": "Adonai Michel",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f7a0d7abab98c98220741176",
+    "spotifyUrl": "https://open.spotify.com/album/6AABPwbP2GjlRBl9HVIQID",
+    "playedAt": "2026-11-28T18:37:14.036Z"
+  },
+  {
+    "albumId": "7bdoUFrSiKrZ91d9xpfPqm",
+    "title": "Mia & Sebastian's Theme x Je Te Laisserai Des Mots",
+    "artist": "dceya",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27337bdbbb0e32af000bedde808",
+    "spotifyUrl": "https://open.spotify.com/album/7bdoUFrSiKrZ91d9xpfPqm",
+    "playedAt": "2026-11-28T18:35:17.961Z"
+  },
+  {
+    "albumId": "6zeHM5CV0CjcS0K8ouWE4N",
+    "title": "Harry Potter and The Sorcerer's Stone Original Motion Picture Soundtrack",
+    "artist": "John Williams",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27313f982aa5c43146c3d2c1964",
+    "spotifyUrl": "https://open.spotify.com/album/6zeHM5CV0CjcS0K8ouWE4N",
+    "playedAt": "2026-11-28T18:33:33.999Z"
+  },
+  {
+    "albumId": "3HXbORoFcvwasbK11FdfKg",
+    "title": "Disney Goes Classical",
+    "artist": "Royal Philharmonic Orchestra",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273129c68340c9afff72c9e7258",
+    "spotifyUrl": "https://open.spotify.com/album/3HXbORoFcvwasbK11FdfKg",
+    "playedAt": "2026-11-28T18:31:19.937Z"
+  },
+  {
+    "albumId": "2szFL2Ml8VtzkX0fhHrfin",
+    "title": "Idea 22",
+    "artist": "Gibran Alcocer",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739882ae6f9fdc10b5ec438647",
+    "spotifyUrl": "https://open.spotify.com/album/2szFL2Ml8VtzkX0fhHrfin",
+    "playedAt": "2026-11-28T18:28:32.563Z"
+  },
+  {
+    "albumId": "4D7Vgf1RBArExObedXmgMO",
+    "title": "Mia and Sebastian's Theme",
+    "artist": "Kyle Landry",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273bcb16f5b68c1e314cf2bffe4",
+    "spotifyUrl": "https://open.spotify.com/album/4D7Vgf1RBArExObedXmgMO",
+    "playedAt": "2026-11-28T18:26:00.105Z"
+  },
+  {
+    "albumId": "7I8CexQuhLJfq0r7Pq79vo",
+    "title": "The Winner Is... (DeVotchKa Version)",
+    "artist": "DeVotchKa",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735200218062655c82f2d2cc2c",
+    "spotifyUrl": "https://open.spotify.com/album/7I8CexQuhLJfq0r7Pq79vo",
+    "playedAt": "2026-11-28T18:21:53.433Z"
+  },
+  {
+    "albumId": "7xBJ2XXlDFfACXAnOE86t8",
+    "title": "Her (Original Score)",
+    "artist": "Arcade Fire, Owen Pallett",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273af23c77b4a5e51a1944f262d",
+    "spotifyUrl": "https://open.spotify.com/album/7xBJ2XXlDFfACXAnOE86t8",
+    "playedAt": "2026-11-28T18:18:37.308Z"
+  },
+  {
+    "albumId": "3yAze8PaTdWwS8nc5LQHAc",
+    "title": "One Day (Motion Picture Soundtrack)",
+    "artist": "Rachel Portman",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b802a1c9e83a360d47ce55c4",
+    "spotifyUrl": "https://open.spotify.com/album/3yAze8PaTdWwS8nc5LQHAc",
+    "playedAt": "2026-11-28T18:12:57.335Z"
+  },
+  {
+    "albumId": "1jxQ99vwL9ca4wEVJMjSY7",
+    "title": "The Notebook (Original Motion Picture Soundtrack)",
+    "artist": "Aaron Zigman",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27337f59d01737c1a5d6483f5ef",
+    "spotifyUrl": "https://open.spotify.com/album/1jxQ99vwL9ca4wEVJMjSY7",
+    "playedAt": "2026-11-28T18:01:32.670Z"
+  },
+  {
+    "albumId": "4eWwSXYZZhc6zfTHPNSoEw",
+    "title": "How to Train Your Dragon (Original Motion Picture Soundtrack)",
+    "artist": "John Powell",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735b3b3a9453b29137176da5d1",
+    "spotifyUrl": "https://open.spotify.com/album/4eWwSXYZZhc6zfTHPNSoEw",
+    "playedAt": "2026-11-28T17:58:42.770Z"
+  },
+  {
+    "albumId": "7lh3v8GsuH6TKFQcTimkji",
+    "title": "Turning Page",
+    "artist": "Sleeping At Last",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27330eb992a82f895893f60375b",
+    "spotifyUrl": "https://open.spotify.com/album/7lh3v8GsuH6TKFQcTimkji",
+    "playedAt": "2026-11-28T17:50:11.205Z"
+  },
+  {
+    "albumId": "0wHK8232HFMzfKFQk7oRiG",
+    "title": "Mia & Sebastian's Theme (From \"La La Land\")",
+    "artist": "Jeremy Ng",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736eb97aa92f004bb18568f5cf",
+    "spotifyUrl": "https://open.spotify.com/album/0wHK8232HFMzfKFQk7oRiG",
+    "playedAt": "2026-11-28T17:43:31.785Z"
+  },
+  {
+    "albumId": "00QbwsD7q03Uc3VkoXRYkC",
+    "title": "A Piano Trip: La La Land",
+    "artist": "Kim Bo",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734222af65002756a998a99231",
+    "spotifyUrl": "https://open.spotify.com/album/00QbwsD7q03Uc3VkoXRYkC",
+    "playedAt": "2026-11-28T17:39:03.333Z"
+  },
+  {
+    "albumId": "4YEcBQolBNrsFj7xsqaZnc",
+    "title": "Instrumental Piano Songs (From the Film \"La La Land\")",
+    "artist": "The O'Neill Brothers Group",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27374cc97cfd8f09f99544a1900",
+    "spotifyUrl": "https://open.spotify.com/album/4YEcBQolBNrsFj7xsqaZnc",
+    "playedAt": "2026-11-28T17:37:35.535Z"
+  },
+  {
+    "albumId": "12dibv9fIuUC7IvMdSMgJY",
+    "title": "Mia & Sebastian\u2019s Theme (10th Anniversary Version)",
+    "artist": "Justin Hurwitz",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733ff93a6f5b3e17b80c89e13a",
+    "spotifyUrl": "https://open.spotify.com/album/12dibv9fIuUC7IvMdSMgJY",
+    "playedAt": "2026-11-28T17:35:10.007Z"
+  },
+  {
+    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
+    "title": "La La Land (Original Motion Picture Soundtrack)",
+    "artist": "Justin Hurwitz",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
+    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
+    "playedAt": "2026-11-28T17:33:23.799Z"
+  },
+  {
+    "albumId": "640jM4slSZl91IHfX0CiWH",
+    "title": "Il mio canto libero",
+    "artist": "Lucio Battisti",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c47a0e9f35a440685f8c961e",
+    "spotifyUrl": "https://open.spotify.com/album/640jM4slSZl91IHfX0CiWH",
+    "playedAt": "2026-11-28T15:04:51.700Z"
+  },
+  {
+    "albumId": "6HLPVkJiFDO56WXMSX6Vcr",
+    "title": "Fly",
+    "artist": "Zucchero",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a7e9645cbafced178e10f61c",
+    "spotifyUrl": "https://open.spotify.com/album/6HLPVkJiFDO56WXMSX6Vcr",
+    "playedAt": "2026-11-28T14:54:15.148Z"
+  },
+  {
+    "albumId": "19dM4Pt4jFNdXiwjQG3ZK8",
+    "title": "Fabiano detto Inoki",
+    "artist": "Inoki",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27336ca80280353e109885a04a6",
+    "spotifyUrl": "https://open.spotify.com/album/19dM4Pt4jFNdXiwjQG3ZK8",
+    "playedAt": "2026-11-28T12:57:08.090Z"
+  },
+  {
+    "albumId": "0MuaUaCx8qQ9JSQTrNwZ0Y",
+    "title": "Anima E Ghiaccio",
+    "artist": "Colle Der Fomento",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738acacc6a57af4d88528793d3",
+    "spotifyUrl": "https://open.spotify.com/album/0MuaUaCx8qQ9JSQTrNwZ0Y",
+    "playedAt": "2026-11-28T12:54:18.136Z"
+  },
+  {
+    "albumId": "0yMK2X6A0ll8nZsJyvWDMh",
+    "title": "Illegal Medley",
+    "artist": "Andy Morris",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273fea20f7c10c2f55b8d8d8822",
+    "spotifyUrl": "https://open.spotify.com/album/0yMK2X6A0ll8nZsJyvWDMh",
+    "playedAt": "2026-11-28T12:49:58.737Z"
+  },
+  {
+    "albumId": "36azJR65BLNOng9MkKAtxE",
+    "title": "Glimpse of Us",
+    "artist": "Joji",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f3f7d2ea2ad435b57d6697df",
+    "spotifyUrl": "https://open.spotify.com/album/36azJR65BLNOng9MkKAtxE",
+    "playedAt": "2026-11-28T12:46:32.637Z"
+  },
+  {
+    "albumId": "2Eq6RyxCm7qEAF2YLOxa4s",
+    "title": "Absolution",
+    "artist": "Muse",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734d4c8b5bcdf1114d19f2f546",
+    "spotifyUrl": "https://open.spotify.com/album/2Eq6RyxCm7qEAF2YLOxa4s",
+    "playedAt": "2026-11-28T12:42:38.700Z"
+  },
+  {
+    "albumId": "4BmvCSV4ZqsnyAcQQQnv0S",
+    "title": "Hustle Mixtape Vol. 2",
+    "artist": "Capo Plaza",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27361e1eb765192dae01672b56a",
+    "spotifyUrl": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S",
+    "playedAt": "2026-11-28T12:26:47.186Z"
+  },
+  {
     "albumId": "780e5rUfJBSlrsjMHjhtzg",
     "title": "SIENNA SPIRO - Spotify Live Room",
     "artist": "SIENNA SPIRO",
@@ -80,6 +304,14 @@
     "playedAt": "2026-11-27T20:00:40.322Z"
   },
   {
+    "albumId": "7aJuG4TFXa2hmE4z1yxc3n",
+    "title": "HIT ME HARD AND SOFT",
+    "artist": "Billie Eilish",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62",
+    "spotifyUrl": "https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n",
+    "playedAt": "2026-11-27T19:55:06.040Z"
+  },
+  {
     "albumId": "3nIxtIMxYqCiD7ZDE0payb",
     "title": "Soul Queen",
     "artist": "Aretha Franklin",
@@ -94,6 +326,14 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2739454d875c64ae0376b4b59bb",
     "spotifyUrl": "https://open.spotify.com/album/5FYre0OdHLE1MnJ1bHTx1f",
     "playedAt": "2026-11-27T19:45:28.524Z"
+  },
+  {
+    "albumId": "0OcMap99vLEeGkBCfCwRwS",
+    "title": "Watch The Throne",
+    "artist": "JA\u0178-Z, Kanye West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27352e61456aa4995ba48d94e30",
+    "spotifyUrl": "https://open.spotify.com/album/0OcMap99vLEeGkBCfCwRwS",
+    "playedAt": "2026-11-27T19:42:35.639Z"
   },
   {
     "albumId": "01MRGgNbfWrE291tQjw9ta",
@@ -142,245 +382,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273c6d348e2dec6b0b302e9e101",
     "spotifyUrl": "https://open.spotify.com/album/4fPV5OWBxzBVaYRbXduGtj",
     "playedAt": "2026-11-27T19:10:18.913Z"
-  },
-  {
-    "albumId": "7tdF0W54CrLK0Dxssdpxjq",
-    "title": "MELA MARCIA",
-    "artist": "chiello",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fa29b7210e25f34b0021e76c",
-    "spotifyUrl": "https://open.spotify.com/album/7tdF0W54CrLK0Dxssdpxjq",
-    "playedAt": "2026-11-27T19:06:07.536Z"
-  },
-  {
-    "albumId": "7aJuG4TFXa2hmE4z1yxc3n",
-    "title": "HIT ME HARD AND SOFT",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62",
-    "spotifyUrl": "https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n",
-    "playedAt": "2026-11-27T19:03:17.688Z"
-  },
-  {
-    "albumId": "5YhOA7OGN6xFPwQznkfe69",
-    "title": "Triumph",
-    "artist": "The Jacksons",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735a5c8b69704d38b3e4d128da",
-    "spotifyUrl": "https://open.spotify.com/album/5YhOA7OGN6xFPwQznkfe69",
-    "playedAt": "2026-11-27T18:57:43.114Z"
-  },
-  {
-    "albumId": "0atfWEzoZMgo9zCwFd5nEN",
-    "title": "Don't Be Dumb",
-    "artist": "A$AP Rocky, Imogen Heap, Clams Casino",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27327b7133c976e8ae6c3add683",
-    "spotifyUrl": "https://open.spotify.com/album/0atfWEzoZMgo9zCwFd5nEN",
-    "playedAt": "2026-11-27T18:51:58.979Z"
-  },
-  {
-    "albumId": "5K79FLRUCSysQnVESLcTdb",
-    "title": "DeB\u00cd TiRAR M\u00e1S FOToS",
-    "artist": "Bad Bunny",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
-    "spotifyUrl": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb",
-    "playedAt": "2026-11-27T18:48:47.764Z"
-  },
-  {
-    "albumId": "7D2NdGvBHIavgLhmcwhluK",
-    "title": "Yeezus",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
-    "spotifyUrl": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK",
-    "playedAt": "2026-11-27T18:42:39.603Z"
-  },
-  {
-    "albumId": "0OcMap99vLEeGkBCfCwRwS",
-    "title": "Watch The Throne",
-    "artist": "JA\u0178-Z, Kanye West, Frank Ocean, THE-DREAM",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27352e61456aa4995ba48d94e30",
-    "spotifyUrl": "https://open.spotify.com/album/0OcMap99vLEeGkBCfCwRwS",
-    "playedAt": "2026-11-27T18:38:49.931Z"
-  },
-  {
-    "albumId": "39VuC5rYQHAnR6xQwm1WDk",
-    "title": "SMITHEREENS",
-    "artist": "Joji",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273cdd1a8a427b3f81f4f4f4f7d",
-    "spotifyUrl": "https://open.spotify.com/album/39VuC5rYQHAnR6xQwm1WDk",
-    "playedAt": "2026-11-27T18:34:16.923Z"
-  },
-  {
-    "albumId": "748dZDqSZy6aPXKcI9H80u",
-    "title": "good kid, m.A.A.d city (Deluxe)",
-    "artist": "Kendrick Lamar, Drake",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27378de8b28de36a74afc0348b5",
-    "spotifyUrl": "https://open.spotify.com/album/748dZDqSZy6aPXKcI9H80u",
-    "playedAt": "2026-11-27T18:30:44.722Z"
-  },
-  {
-    "albumId": "1XqWXTFczDFTgnCWZSV242",
-    "title": "Arc de Triomphe",
-    "artist": "Amin\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27354a09c282dd69f5e092f268a",
-    "spotifyUrl": "https://open.spotify.com/album/1XqWXTFczDFTgnCWZSV242",
-    "playedAt": "2026-11-27T18:24:54.886Z"
-  },
-  {
-    "albumId": "0asXGmwf95NCLkA5iETAbq",
-    "title": "Siempre Lo Mismo",
-    "artist": "\u00cd\u00f1igo Quintero",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27378506338ace845e8fd2c836b",
-    "spotifyUrl": "https://open.spotify.com/album/0asXGmwf95NCLkA5iETAbq",
-    "playedAt": "2026-11-27T18:23:06.766Z"
-  },
-  {
-    "albumId": "4Uv86qWpGTxf7fU7lG5X6F",
-    "title": "The College Dropout",
-    "artist": "Kanye West, Syleena Johnson",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27325b055377757b3cdd6f26b78",
-    "spotifyUrl": "https://open.spotify.com/album/4Uv86qWpGTxf7fU7lG5X6F",
-    "playedAt": "2026-11-27T18:15:19.540Z"
-  },
-  {
-    "albumId": "5vD5M5VW62LL78Ko8x0CVZ",
-    "title": "SWAG",
-    "artist": "Justin Bieber",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d65c4773bc5061fd27facc5b",
-    "spotifyUrl": "https://open.spotify.com/album/5vD5M5VW62LL78Ko8x0CVZ",
-    "playedAt": "2026-11-27T18:11:35.599Z"
-  },
-  {
-    "albumId": "4QpLnSupGsuYYJYYoj29Q7",
-    "title": "TUTTA VITA",
-    "artist": "Olly, Juli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739a9754efa9799615cf6045e9",
-    "spotifyUrl": "https://open.spotify.com/album/4QpLnSupGsuYYJYYoj29Q7",
-    "playedAt": "2026-11-27T18:09:46.735Z"
-  },
-  {
-    "albumId": "6Fr2rQkZ383FcMqFyT7yPr",
-    "title": "Purpose (Deluxe)",
-    "artist": "Justin Bieber",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f46b9d202509a8f7384b90de",
-    "spotifyUrl": "https://open.spotify.com/album/6Fr2rQkZ383FcMqFyT7yPr",
-    "playedAt": "2026-11-27T12:35:54.213Z"
-  },
-  {
-    "albumId": "1WBZyULtlANBKed7Zf9cDP",
-    "title": "Greatest Hits",
-    "artist": "2Pac, Outlawz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d81a092eb373ded457d94eec",
-    "spotifyUrl": "https://open.spotify.com/album/1WBZyULtlANBKed7Zf9cDP",
-    "playedAt": "2026-11-27T12:31:39.483Z"
-  },
-  {
-    "albumId": "6rzMufuu8sLkIizM4q9c7J",
-    "title": "LONG.LIVE.A$AP (Deluxe Version)",
-    "artist": "A$AP Rocky, Drake, 2 Chainz, Kendrick Lamar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732ae92030b51fb8135d694af9",
-    "spotifyUrl": "https://open.spotify.com/album/6rzMufuu8sLkIizM4q9c7J",
-    "playedAt": "2026-11-27T11:24:04.203Z"
-  },
-  {
-    "albumId": "3AlyvIIMZyT5LjWFeK5LSl",
-    "title": "Sundress",
-    "artist": "A$AP Rocky",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731ae967e4a02c7a39eb3c189b",
-    "spotifyUrl": "https://open.spotify.com/album/3AlyvIIMZyT5LjWFeK5LSl",
-    "playedAt": "2026-11-27T11:20:09.829Z"
-  },
-  {
-    "albumId": "0NBTBo1qrg554sAj79nEqD",
-    "title": "Mura Masa",
-    "artist": "Mura Masa, A$AP Rocky",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736818aa231aa543cf87e1374a",
-    "spotifyUrl": "https://open.spotify.com/album/0NBTBo1qrg554sAj79nEqD",
-    "playedAt": "2026-11-27T11:13:07.670Z"
-  },
-  {
-    "albumId": "7cHvY650WYCDZ6b50fVfkZ",
-    "title": "Hai fatto bene",
-    "artist": "Olly, Juli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736eb690a8df60d1ec30ddbbed",
-    "spotifyUrl": "https://open.spotify.com/album/7cHvY650WYCDZ6b50fVfkZ",
-    "playedAt": "2026-11-27T11:09:54.980Z"
-  },
-  {
-    "albumId": "05KkTlwyI1nwyfIkp5BEqA",
-    "title": "HO SBAGLIATO ANCORA",
-    "artist": "chiello",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e9b07bf25c7603d02f761040",
-    "spotifyUrl": "https://open.spotify.com/album/05KkTlwyI1nwyfIkp5BEqA",
-    "playedAt": "2026-11-27T11:04:02.305Z"
-  },
-  {
-    "albumId": "4BmvCSV4ZqsnyAcQQQnv0S",
-    "title": "Hustle Mixtape Vol. 2",
-    "artist": "Capo Plaza",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27361e1eb765192dae01672b56a",
-    "spotifyUrl": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S",
-    "playedAt": "2026-11-27T10:58:09.199Z"
-  },
-  {
-    "albumId": "4SZko61aMnmgvNhfhgTuD3",
-    "title": "Graduation",
-    "artist": "Kanye West, Chris Martin",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
-    "spotifyUrl": "https://open.spotify.com/album/4SZko61aMnmgvNhfhgTuD3",
-    "playedAt": "2026-11-27T10:54:33.139Z"
-  },
-  {
-    "albumId": "3lY0O6t9fUM6KzMMJJxuL5",
-    "title": "Banzai (Lato arancio)",
-    "artist": "Frah Quintale",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273df705f44b5ce6c720d9815b1",
-    "spotifyUrl": "https://open.spotify.com/album/3lY0O6t9fUM6KzMMJJxuL5",
-    "playedAt": "2026-11-27T08:45:14.688Z"
-  },
-  {
-    "albumId": "7dg4laFCDLBu0Oi2uWyafE",
-    "title": "Voil\u00e0",
-    "artist": "Barbara Pravi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fa511f0d07b9aa8bdab3abe3",
-    "spotifyUrl": "https://open.spotify.com/album/7dg4laFCDLBu0Oi2uWyafE",
-    "playedAt": "2026-11-27T08:33:30.631Z"
-  },
-  {
-    "albumId": "5zatWqIoVTwT3HzHvf1olD",
-    "title": "SANGHA",
-    "artist": "MACE, Gemitaiz, Franco126, Angelica Bove",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "spotifyUrl": "https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD",
-    "playedAt": "2026-11-27T08:30:12.862Z"
-  },
-  {
-    "albumId": "52E4RP7XDzalpIrOgSTgiQ",
-    "title": "Invincible",
-    "artist": "Michael Jackson",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27376bfd700e0c47fae7f2c7b75",
-    "spotifyUrl": "https://open.spotify.com/album/52E4RP7XDzalpIrOgSTgiQ",
-    "playedAt": "2026-11-27T07:09:19.490Z"
-  },
-  {
-    "albumId": "7oxC0J3L5JiVHMZRU9qGPS",
-    "title": "her (feat. ZVC)",
-    "artist": "JVKE, ZVC",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c5e3ef0da8cf3c1eebd422a2",
-    "spotifyUrl": "https://open.spotify.com/album/7oxC0J3L5JiVHMZRU9qGPS",
-    "playedAt": "2026-11-26T21:13:05.314Z"
-  },
-  {
-    "albumId": "5HQ3q1jMLZVMJfFujK0zY9",
-    "title": "Vivi Per Sempre",
-    "artist": "Canova",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b89546012b5693a44807445c",
-    "spotifyUrl": "https://open.spotify.com/album/5HQ3q1jMLZVMJfFujK0zY9",
-    "playedAt": "2026-11-26T21:10:40.596Z"
-  },
-  {
-    "albumId": "43bI6dV1TRBpW7wuQbjSUn",
-    "title": "Ho Perso Di Vista Me",
-    "artist": "43.Nove, Brus DMC",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f54d76ad5cfeacd9f7c7c138",
-    "spotifyUrl": "https://open.spotify.com/album/43bI6dV1TRBpW7wuQbjSUn",
-    "playedAt": "2026-11-26T21:06:45.156Z"
   }
 ]
