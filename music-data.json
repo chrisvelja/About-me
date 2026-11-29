@@ -1,5 +1,13 @@
 [
   {
+    "albumId": "3T4tUhGYeRNVUGevb0wThu",
+    "title": "\u00f7 (Deluxe)",
+    "artist": "Ed Sheeran",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ba5db46f4b838ef6027e6f96",
+    "spotifyUrl": "https://open.spotify.com/album/3T4tUhGYeRNVUGevb0wThu",
+    "playedAt": "2026-11-28T20:57:14.218Z"
+  },
+  {
     "albumId": "6s84u2TUpR3wdUv4NgKA2j",
     "title": "SOUR",
     "artist": "Olivia Rodrigo",
@@ -374,13 +382,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2737fcead687e99583072cc217b",
     "spotifyUrl": "https://open.spotify.com/album/0P3oVJBFOv3TDXlYRhGL7s",
     "playedAt": "2026-11-27T19:14:15.118Z"
-  },
-  {
-    "albumId": "4fPV5OWBxzBVaYRbXduGtj",
-    "title": "RELAX",
-    "artist": "Calcutta ",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c6d348e2dec6b0b302e9e101",
-    "spotifyUrl": "https://open.spotify.com/album/4fPV5OWBxzBVaYRbXduGtj",
-    "playedAt": "2026-11-27T19:10:18.913Z"
   }
 ]
