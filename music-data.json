@@ -1,5 +1,61 @@
 [
   {
+    "albumId": "0mFH7N9HhSCzJ7Kd0qW29e",
+    "title": "The Genius of Aretha Franklin",
+    "artist": "Aretha Franklin",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273eac6b999cde838c810943737",
+    "spotifyUrl": "https://open.spotify.com/album/0mFH7N9HhSCzJ7Kd0qW29e",
+    "playedAt": "2026-11-30T12:19:39.252Z"
+  },
+  {
+    "albumId": "1XqWXTFczDFTgnCWZSV242",
+    "title": "Arc de Triomphe",
+    "artist": "Amin\u00e9",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27354a09c282dd69f5e092f268a",
+    "spotifyUrl": "https://open.spotify.com/album/1XqWXTFczDFTgnCWZSV242",
+    "playedAt": "2026-11-30T12:11:31.667Z"
+  },
+  {
+    "albumId": "5vD5M5VW62LL78Ko8x0CVZ",
+    "title": "SWAG",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d65c4773bc5061fd27facc5b",
+    "spotifyUrl": "https://open.spotify.com/album/5vD5M5VW62LL78Ko8x0CVZ",
+    "playedAt": "2026-11-30T12:09:43.579Z"
+  },
+  {
+    "albumId": "4QpLnSupGsuYYJYYoj29Q7",
+    "title": "TUTTA VITA",
+    "artist": "Olly, Juli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739a9754efa9799615cf6045e9",
+    "spotifyUrl": "https://open.spotify.com/album/4QpLnSupGsuYYJYYoj29Q7",
+    "playedAt": "2026-11-30T12:07:46.861Z"
+  },
+  {
+    "albumId": "780e5rUfJBSlrsjMHjhtzg",
+    "title": "SIENNA SPIRO - Spotify Live Room",
+    "artist": "SIENNA SPIRO",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27346c19035ad425a5f2648ec62",
+    "spotifyUrl": "https://open.spotify.com/album/780e5rUfJBSlrsjMHjhtzg",
+    "playedAt": "2026-11-30T07:22:09.976Z"
+  },
+  {
+    "albumId": "4BmvCSV4ZqsnyAcQQQnv0S",
+    "title": "Hustle Mixtape Vol. 2",
+    "artist": "Capo Plaza",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27361e1eb765192dae01672b56a",
+    "spotifyUrl": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S",
+    "playedAt": "2026-11-30T07:18:03.515Z"
+  },
+  {
+    "albumId": "1bvXIFMV1s28UNKEBl4ajM",
+    "title": "Mid Air",
+    "artist": "Paul Buchanan",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f5d3d858e6ba63f1fa663c27",
+    "spotifyUrl": "https://open.spotify.com/album/1bvXIFMV1s28UNKEBl4ajM",
+    "playedAt": "2026-11-30T07:14:26.854Z"
+  },
+  {
     "albumId": "7ayBZIe1FHkNv0T5xFCX6F",
     "title": "The Greatest Showman (Original Motion Picture Soundtrack)",
     "artist": "Loren Allred",
@@ -326,61 +382,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b27353596a050e8369c51da11029",
     "spotifyUrl": "https://open.spotify.com/album/18Fki3SqVPkAlPosQoQe5L",
     "playedAt": "2026-11-29T10:39:05.849Z"
-  },
-  {
-    "albumId": "5PdqPLG4hUzuLAWUDFaZap",
-    "title": "Gira, il mondo gira",
-    "artist": "Olly, Juli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734743343cec324c534a99ca39",
-    "spotifyUrl": "https://open.spotify.com/album/5PdqPLG4hUzuLAWUDFaZap",
-    "playedAt": "2026-11-29T10:36:11.548Z"
-  },
-  {
-    "albumId": "0w1dwXfG5z6Xjjgj524JkD",
-    "title": "Justice",
-    "artist": "Justin Bieber",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736036cfd2a718036fc523855f",
-    "spotifyUrl": "https://open.spotify.com/album/0w1dwXfG5z6Xjjgj524JkD",
-    "playedAt": "2026-11-29T10:31:23.445Z"
-  },
-  {
-    "albumId": "640jM4slSZl91IHfX0CiWH",
-    "title": "Il mio canto libero",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c47a0e9f35a440685f8c961e",
-    "spotifyUrl": "https://open.spotify.com/album/640jM4slSZl91IHfX0CiWH",
-    "playedAt": "2026-11-29T10:26:19.122Z"
-  },
-  {
-    "albumId": "7dg4laFCDLBu0Oi2uWyafE",
-    "title": "Voil\u00e0",
-    "artist": "Barbara Pravi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fa511f0d07b9aa8bdab3abe3",
-    "spotifyUrl": "https://open.spotify.com/album/7dg4laFCDLBu0Oi2uWyafE",
-    "playedAt": "2026-11-28T21:09:44.681Z"
-  },
-  {
-    "albumId": "4BmvCSV4ZqsnyAcQQQnv0S",
-    "title": "Hustle Mixtape Vol. 2",
-    "artist": "Capo Plaza",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27361e1eb765192dae01672b56a",
-    "spotifyUrl": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S",
-    "playedAt": "2026-11-28T21:01:02.581Z"
-  },
-  {
-    "albumId": "3T4tUhGYeRNVUGevb0wThu",
-    "title": "\u00f7 (Deluxe)",
-    "artist": "Ed Sheeran",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ba5db46f4b838ef6027e6f96",
-    "spotifyUrl": "https://open.spotify.com/album/3T4tUhGYeRNVUGevb0wThu",
-    "playedAt": "2026-11-28T20:57:14.218Z"
-  },
-  {
-    "albumId": "6s84u2TUpR3wdUv4NgKA2j",
-    "title": "SOUR",
-    "artist": "Olivia Rodrigo",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
-    "spotifyUrl": "https://open.spotify.com/album/6s84u2TUpR3wdUv4NgKA2j",
-    "playedAt": "2026-11-28T19:06:03.363Z"
   }
 ]
