@@ -1,5 +1,85 @@
 [
   {
+    "albumId": "7ayBZIe1FHkNv0T5xFCX6F",
+    "title": "The Greatest Showman (Original Motion Picture Soundtrack)",
+    "artist": "Loren Allred",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273128057b40732c042c86de1dd",
+    "spotifyUrl": "https://open.spotify.com/album/7ayBZIe1FHkNv0T5xFCX6F",
+    "playedAt": "2026-11-29T22:39:09.285Z"
+  },
+  {
+    "albumId": "64xtjfsPHNHch0CZ7fPTjS",
+    "title": "Carrie & Lowell",
+    "artist": "Sufjan Stevens",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273820e2ac14772ae3162c6d479",
+    "spotifyUrl": "https://open.spotify.com/album/64xtjfsPHNHch0CZ7fPTjS",
+    "playedAt": "2026-11-29T22:35:41.037Z"
+  },
+  {
+    "albumId": "69P9Ro0W286yLFgYwrGVN0",
+    "title": "Elton John",
+    "artist": "Elton John",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734b292ed7c7360a04d3d6b74a",
+    "spotifyUrl": "https://open.spotify.com/album/69P9Ro0W286yLFgYwrGVN0",
+    "playedAt": "2026-11-29T22:30:32.774Z"
+  },
+  {
+    "albumId": "2b7DunZFOVCs0QgiTI1FJW",
+    "title": "Blood Harmony",
+    "artist": "FINNEAS",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273500f0405c1d3feb14d62849c",
+    "spotifyUrl": "https://open.spotify.com/album/2b7DunZFOVCs0QgiTI1FJW",
+    "playedAt": "2026-11-29T22:26:30.530Z"
+  },
+  {
+    "albumId": "780e5rUfJBSlrsjMHjhtzg",
+    "title": "SIENNA SPIRO - Spotify Live Room",
+    "artist": "SIENNA SPIRO",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27346c19035ad425a5f2648ec62",
+    "spotifyUrl": "https://open.spotify.com/album/780e5rUfJBSlrsjMHjhtzg",
+    "playedAt": "2026-11-29T22:19:43.077Z"
+  },
+  {
+    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
+    "title": "La La Land (Original Motion Picture Soundtrack)",
+    "artist": "Justin Hurwitz",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
+    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
+    "playedAt": "2026-11-29T22:08:51.955Z"
+  },
+  {
+    "albumId": "6zBVlFWATphRVpz1rxyWvF",
+    "title": "abbatteremo i motel e torneremo a far l\u2019amore in mezzo ai campi",
+    "artist": "Albe",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b0a4539126755b4796ba1f45",
+    "spotifyUrl": "https://open.spotify.com/album/6zBVlFWATphRVpz1rxyWvF",
+    "playedAt": "2026-11-29T21:54:23.572Z"
+  },
+  {
+    "albumId": "6RrLNb1yCXrTQ5d7oGNqIo",
+    "title": "Il primo amore",
+    "artist": "Olly, Yanomi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273428140667cc3dac4d56f4d2e",
+    "spotifyUrl": "https://open.spotify.com/album/6RrLNb1yCXrTQ5d7oGNqIo",
+    "playedAt": "2026-11-29T21:48:27.554Z"
+  },
+  {
+    "albumId": "44iFvVtFduw0s4bPAk5skP",
+    "title": "Innamorato",
+    "artist": "BLANCO",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d0a7dfc11235eb8a6fc8fbf0",
+    "spotifyUrl": "https://open.spotify.com/album/44iFvVtFduw0s4bPAk5skP",
+    "playedAt": "2026-11-29T21:45:05.064Z"
+  },
+  {
+    "albumId": "5tzRuO6GP7WRvP3rEOPAO9",
+    "title": "Happier Than Ever",
+    "artist": "Billie Eilish",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e1317227c6c759e01beae66e",
+    "spotifyUrl": "https://open.spotify.com/album/5tzRuO6GP7WRvP3rEOPAO9",
+    "playedAt": "2026-11-29T21:39:43.998Z"
+  },
+  {
     "albumId": "4iyJ8i3eKbez8JXDbsHIdZ",
     "title": "Bored",
     "artist": "Billie Eilish",
@@ -128,6 +208,14 @@
     "playedAt": "2026-11-29T11:49:32.217Z"
   },
   {
+    "albumId": "4BmvCSV4ZqsnyAcQQQnv0S",
+    "title": "Hustle Mixtape Vol. 2",
+    "artist": "Capo Plaza",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27361e1eb765192dae01672b56a",
+    "spotifyUrl": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S",
+    "playedAt": "2026-11-29T11:45:35.726Z"
+  },
+  {
     "albumId": "5pnr4GOQkBuGuYPeiLw1T6",
     "title": "I Hear You",
     "artist": "Peggy Gou",
@@ -245,7 +333,7 @@
     "artist": "Olly, Juli",
     "cover": "https://i.scdn.co/image/ab67616d0000b2734743343cec324c534a99ca39",
     "spotifyUrl": "https://open.spotify.com/album/5PdqPLG4hUzuLAWUDFaZap",
-    "playedAt": "2026-11-29T10:34:02.651Z"
+    "playedAt": "2026-11-29T10:36:11.548Z"
   },
   {
     "albumId": "0w1dwXfG5z6Xjjgj524JkD",
@@ -254,14 +342,6 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2736036cfd2a718036fc523855f",
     "spotifyUrl": "https://open.spotify.com/album/0w1dwXfG5z6Xjjgj524JkD",
     "playedAt": "2026-11-29T10:31:23.445Z"
-  },
-  {
-    "albumId": "4BmvCSV4ZqsnyAcQQQnv0S",
-    "title": "Hustle Mixtape Vol. 2",
-    "artist": "Capo Plaza",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27361e1eb765192dae01672b56a",
-    "spotifyUrl": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S",
-    "playedAt": "2026-11-29T10:28:22.870Z"
   },
   {
     "albumId": "640jM4slSZl91IHfX0CiWH",
@@ -302,85 +382,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
     "spotifyUrl": "https://open.spotify.com/album/6s84u2TUpR3wdUv4NgKA2j",
     "playedAt": "2026-11-28T19:06:03.363Z"
-  },
-  {
-    "albumId": "4xUCmb9gPUzSp4deR730f0",
-    "title": "Mia & Sebastian's Theme (arr. for Piano)",
-    "artist": "Leiki Ueda",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b62b2dae73adb6f70291672c",
-    "spotifyUrl": "https://open.spotify.com/album/4xUCmb9gPUzSp4deR730f0",
-    "playedAt": "2026-11-28T19:01:48.120Z"
-  },
-  {
-    "albumId": "0FOgUfITLFpQxfUuVNLTUe",
-    "title": "Floating in Reverie",
-    "artist": "Moayad Aljabal",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730db614ceff52133107b4cc41",
-    "spotifyUrl": "https://open.spotify.com/album/0FOgUfITLFpQxfUuVNLTUe",
-    "playedAt": "2026-11-28T18:58:10.413Z"
-  },
-  {
-    "albumId": "6AABPwbP2GjlRBl9HVIQID",
-    "title": "black nerd collection",
-    "artist": "Adonai Michel",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f7a0d7abab98c98220741176",
-    "spotifyUrl": "https://open.spotify.com/album/6AABPwbP2GjlRBl9HVIQID",
-    "playedAt": "2026-11-28T18:37:14.036Z"
-  },
-  {
-    "albumId": "7bdoUFrSiKrZ91d9xpfPqm",
-    "title": "Mia & Sebastian's Theme x Je Te Laisserai Des Mots",
-    "artist": "dceya",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27337bdbbb0e32af000bedde808",
-    "spotifyUrl": "https://open.spotify.com/album/7bdoUFrSiKrZ91d9xpfPqm",
-    "playedAt": "2026-11-28T18:35:17.961Z"
-  },
-  {
-    "albumId": "6zeHM5CV0CjcS0K8ouWE4N",
-    "title": "Harry Potter and The Sorcerer's Stone Original Motion Picture Soundtrack",
-    "artist": "John Williams",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27313f982aa5c43146c3d2c1964",
-    "spotifyUrl": "https://open.spotify.com/album/6zeHM5CV0CjcS0K8ouWE4N",
-    "playedAt": "2026-11-28T18:33:33.999Z"
-  },
-  {
-    "albumId": "3HXbORoFcvwasbK11FdfKg",
-    "title": "Disney Goes Classical",
-    "artist": "Royal Philharmonic Orchestra",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273129c68340c9afff72c9e7258",
-    "spotifyUrl": "https://open.spotify.com/album/3HXbORoFcvwasbK11FdfKg",
-    "playedAt": "2026-11-28T18:31:19.937Z"
-  },
-  {
-    "albumId": "2szFL2Ml8VtzkX0fhHrfin",
-    "title": "Idea 22",
-    "artist": "Gibran Alcocer",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739882ae6f9fdc10b5ec438647",
-    "spotifyUrl": "https://open.spotify.com/album/2szFL2Ml8VtzkX0fhHrfin",
-    "playedAt": "2026-11-28T18:28:32.563Z"
-  },
-  {
-    "albumId": "4D7Vgf1RBArExObedXmgMO",
-    "title": "Mia and Sebastian's Theme",
-    "artist": "Kyle Landry",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273bcb16f5b68c1e314cf2bffe4",
-    "spotifyUrl": "https://open.spotify.com/album/4D7Vgf1RBArExObedXmgMO",
-    "playedAt": "2026-11-28T18:26:00.105Z"
-  },
-  {
-    "albumId": "7I8CexQuhLJfq0r7Pq79vo",
-    "title": "The Winner Is... (DeVotchKa Version)",
-    "artist": "DeVotchKa",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735200218062655c82f2d2cc2c",
-    "spotifyUrl": "https://open.spotify.com/album/7I8CexQuhLJfq0r7Pq79vo",
-    "playedAt": "2026-11-28T18:21:53.433Z"
-  },
-  {
-    "albumId": "7xBJ2XXlDFfACXAnOE86t8",
-    "title": "Her (Original Score)",
-    "artist": "Arcade Fire, Owen Pallett",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273af23c77b4a5e51a1944f262d",
-    "spotifyUrl": "https://open.spotify.com/album/7xBJ2XXlDFfACXAnOE86t8",
-    "playedAt": "2026-11-28T18:18:37.308Z"
   }
 ]
