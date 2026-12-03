@@ -1,5 +1,349 @@
 [
   {
+    "albumId": "2Tcmzg25E4cCtfOaGLGuwS",
+    "title": "Glimpse of Us X La La Land",
+    "artist": "Andy Morris",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c5a80b3de50e0117b261fcb9",
+    "spotifyUrl": "https://open.spotify.com/album/2Tcmzg25E4cCtfOaGLGuwS",
+    "playedAt": "2026-12-02T22:57:38.957Z"
+  },
+  {
+    "albumId": "0ECGOXJrK1zc4Uh3jmDRTx",
+    "title": "Crescent Shadows",
+    "artist": "Adam Dodson",
+    "cover": "https://i.scdn.co/image/ab6742d3000053b71e631321a3cc15ed080c10af",
+    "spotifyUrl": "https://open.spotify.com/album/0ECGOXJrK1zc4Uh3jmDRTx",
+    "playedAt": "2026-12-02T22:57:38.957Z"
+  },
+  {
+    "albumId": "4VNB4ehPs8SKVVn6QAvHp2",
+    "title": "The Wisp Sings: 10th Anniversary Edition",
+    "artist": "Winter Aid",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273655f595a11ee18413906c887",
+    "spotifyUrl": "https://open.spotify.com/album/4VNB4ehPs8SKVVn6QAvHp2",
+    "playedAt": "2026-12-02T22:19:00.595Z"
+  },
+  {
+    "albumId": "5jOpFwjQCKfFmN871rXIlB",
+    "title": "The Night We Met (Raining)",
+    "artist": "noel.smt",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27336ed431a79c18211032af6bf",
+    "spotifyUrl": "https://open.spotify.com/album/5jOpFwjQCKfFmN871rXIlB",
+    "playedAt": "2026-12-02T22:13:46.841Z"
+  },
+  {
+    "albumId": "2uEMIxWZXqUoGdHtTD7Tom",
+    "title": "CHAINSAW MAN THE MOVIE: REZE ARC original soundtrack -summer's end-",
+    "artist": "kensuke ushio",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735bf8b362e97fdbfbb8ea4685",
+    "spotifyUrl": "https://open.spotify.com/album/2uEMIxWZXqUoGdHtTD7Tom",
+    "playedAt": "2026-12-02T22:10:59.741Z"
+  },
+  {
+    "albumId": "7xBJ2XXlDFfACXAnOE86t8",
+    "title": "Her (Original Score)",
+    "artist": "Arcade Fire, Owen Pallett",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273af23c77b4a5e51a1944f262d",
+    "spotifyUrl": "https://open.spotify.com/album/7xBJ2XXlDFfACXAnOE86t8",
+    "playedAt": "2026-12-02T22:09:53.055Z"
+  },
+  {
+    "albumId": "38G8GhPunzg9S6xCa7Eupb",
+    "title": "Kajillionaire (Original Motion Picture Soundtrack)",
+    "artist": "Emile Mosseri",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f767e857c810420216edcf11",
+    "spotifyUrl": "https://open.spotify.com/album/38G8GhPunzg9S6xCa7Eupb",
+    "playedAt": "2026-12-02T22:04:13.074Z"
+  },
+  {
+    "albumId": "3c8nR3ZTPn4cUDMdFcfY1x",
+    "title": "Lullabies",
+    "artist": "Evgeny Grinko",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738cfcf2eb08eca89ffc7200d8",
+    "spotifyUrl": "https://open.spotify.com/album/3c8nR3ZTPn4cUDMdFcfY1x",
+    "playedAt": "2026-12-02T22:02:07.258Z"
+  },
+  {
+    "albumId": "39OqBoA7B602RiHEKbRsJp",
+    "title": "Married Life (from \"Up\")",
+    "artist": "Jacob's Piano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734c12002c8a7cf5ef49bd8d1a",
+    "spotifyUrl": "https://open.spotify.com/album/39OqBoA7B602RiHEKbRsJp",
+    "playedAt": "2026-12-02T21:58:45.384Z"
+  },
+  {
+    "albumId": "5ilRFir7IM6p1Dc8kLRWsu",
+    "title": "P.S. I Love You",
+    "artist": "John Powell",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27389d03a7d001ca63dc82b1e02",
+    "spotifyUrl": "https://open.spotify.com/album/5ilRFir7IM6p1Dc8kLRWsu",
+    "playedAt": "2026-12-02T21:55:58.268Z"
+  },
+  {
+    "albumId": "0LxeUCxtPfUtnHTKbW52MB",
+    "title": "Windswept Adan",
+    "artist": "Ichiko Aoba",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734b92776a502f280b488cd3ea",
+    "spotifyUrl": "https://open.spotify.com/album/0LxeUCxtPfUtnHTKbW52MB",
+    "playedAt": "2026-12-02T21:54:34.454Z"
+  },
+  {
+    "albumId": "3yAze8PaTdWwS8nc5LQHAc",
+    "title": "One Day (Motion Picture Soundtrack)",
+    "artist": "Rachel Portman",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b802a1c9e83a360d47ce55c4",
+    "spotifyUrl": "https://open.spotify.com/album/3yAze8PaTdWwS8nc5LQHAc",
+    "playedAt": "2026-12-02T21:50:02.641Z"
+  },
+  {
+    "albumId": "0HYwlr4Y6ZSIV4gvHw4xX8",
+    "title": "Little Miss Sunshine (Original Motion Picture Soundtrack)",
+    "artist": "DeVotchKa, Mychael Danna",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27336f2b6337e5ba290f2f6134d",
+    "spotifyUrl": "https://open.spotify.com/album/0HYwlr4Y6ZSIV4gvHw4xX8",
+    "playedAt": "2026-12-02T21:46:17.989Z"
+  },
+  {
+    "albumId": "3Scl0ka1vu0IT1aYgUY6Oj",
+    "title": "Experience (Slowed)",
+    "artist": "noel.smt",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732cc57000b360012dddaffb0c",
+    "spotifyUrl": "https://open.spotify.com/album/3Scl0ka1vu0IT1aYgUY6Oj",
+    "playedAt": "2026-12-02T21:43:12.649Z"
+  },
+  {
+    "albumId": "1DNIKipCzMe5lmtph82LGj",
+    "title": "The Andy Warhol Diaries (Soundtrack from the Netflix Series)",
+    "artist": "Brad Oberhofer, Oberhofer",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737a4d8a5b8e0cbd971b208b17",
+    "spotifyUrl": "https://open.spotify.com/album/1DNIKipCzMe5lmtph82LGj",
+    "playedAt": "2026-12-02T21:40:45.180Z"
+  },
+  {
+    "albumId": "5GwkoBYQ4trQO34CZ6RQkg",
+    "title": "The Leftovers: Season 1 (Music from the HBO Series)",
+    "artist": "Max Richter",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27358ebfd9621b687d56309c8d0",
+    "spotifyUrl": "https://open.spotify.com/album/5GwkoBYQ4trQO34CZ6RQkg",
+    "playedAt": "2026-12-02T21:39:20.622Z"
+  },
+  {
+    "albumId": "537DpzZYvcwyR7Fvl3QnXE",
+    "title": "Idea 10",
+    "artist": "Gibran Alcocer",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d2cc3146f7e4bdcd2fb7ac8f",
+    "spotifyUrl": "https://open.spotify.com/album/537DpzZYvcwyR7Fvl3QnXE",
+    "playedAt": "2026-12-02T21:33:55.471Z"
+  },
+  {
+    "albumId": "5yN2LiMaA7nEXT35GW4hNu",
+    "title": "Up (Original Motion Picture Soundtrack)",
+    "artist": "Michael Giacchino",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27390ab02c84abe851ec8353506",
+    "spotifyUrl": "https://open.spotify.com/album/5yN2LiMaA7nEXT35GW4hNu",
+    "playedAt": "2026-12-02T21:31:47.052Z"
+  },
+  {
+    "albumId": "4Kw7yE7xBZdHrvkTswoQq4",
+    "title": "Love Actually (Original Motion Picture Score)",
+    "artist": "Craig Armstrong",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736daf77eef4db05f3e973fe53",
+    "spotifyUrl": "https://open.spotify.com/album/4Kw7yE7xBZdHrvkTswoQq4",
+    "playedAt": "2026-12-02T21:29:33.441Z"
+  },
+  {
+    "albumId": "5eiWGRiGM4JCg9gyWTF57t",
+    "title": "Je te laisserai des mots (Piano Version)",
+    "artist": "Micha Philipp",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27376a5367faca5516c1da63075",
+    "spotifyUrl": "https://open.spotify.com/album/5eiWGRiGM4JCg9gyWTF57t",
+    "playedAt": "2026-12-02T21:27:27.821Z"
+  },
+  {
+    "albumId": "0Z1ujDPHePtP11bh7AF0XZ",
+    "title": "Van Gogh",
+    "artist": "Virginio Aiello, On Piano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ed9d9414970d2e3e2c8a15b3",
+    "spotifyUrl": "https://open.spotify.com/album/0Z1ujDPHePtP11bh7AF0XZ",
+    "playedAt": "2026-12-02T21:24:54.639Z"
+  },
+  {
+    "albumId": "69hZG44NjrIXTNISb9FAFi",
+    "title": "Maison",
+    "artist": "Emilio Piano, Lucie",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c5e3f87c2c0e8006c815a99a",
+    "spotifyUrl": "https://open.spotify.com/album/69hZG44NjrIXTNISb9FAFi",
+    "playedAt": "2026-12-02T21:21:51.045Z"
+  },
+  {
+    "albumId": "7I8CexQuhLJfq0r7Pq79vo",
+    "title": "The Winner Is... (DeVotchKa Version)",
+    "artist": "DeVotchKa",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735200218062655c82f2d2cc2c",
+    "spotifyUrl": "https://open.spotify.com/album/7I8CexQuhLJfq0r7Pq79vo",
+    "playedAt": "2026-12-02T21:19:00.459Z"
+  },
+  {
+    "albumId": "0FOgUfITLFpQxfUuVNLTUe",
+    "title": "Floating in Reverie",
+    "artist": "Moayad Aljabal",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730db614ceff52133107b4cc41",
+    "spotifyUrl": "https://open.spotify.com/album/0FOgUfITLFpQxfUuVNLTUe",
+    "playedAt": "2026-12-02T21:15:44.330Z"
+  },
+  {
+    "albumId": "0Ryad9M1b1MxSjgXdHCh1c",
+    "title": "Una Mattina",
+    "artist": "Ludovico Einaudi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734ea8c5801bfdf5ac90719400",
+    "spotifyUrl": "https://open.spotify.com/album/0Ryad9M1b1MxSjgXdHCh1c",
+    "playedAt": "2026-12-02T21:13:57.737Z"
+  },
+  {
+    "albumId": "1rTHmwhZwhhvivx3pdXXdo",
+    "title": "The Blue Notebooks (15 Years)",
+    "artist": "Max Richter, Louisa Fuller, Natalia Bonner, John Metcalfe, Philip Sheppard, Chris Worsey",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e2821b1458ab996fdf2c47ad",
+    "spotifyUrl": "https://open.spotify.com/album/1rTHmwhZwhhvivx3pdXXdo",
+    "playedAt": "2026-12-02T21:07:59.555Z"
+  },
+  {
+    "albumId": "73YA428yr1quWSDEVuJXe5",
+    "title": "Minari (Original Motion Picture Soundtrack)",
+    "artist": "Emile Mosseri",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c4636d33993e7e56e69c8034",
+    "spotifyUrl": "https://open.spotify.com/album/73YA428yr1quWSDEVuJXe5",
+    "playedAt": "2026-12-02T21:01:47.306Z"
+  },
+  {
+    "albumId": "6wOJyevNYXevqTZCn6Xk5T",
+    "title": "Z-Sides",
+    "artist": "Tom Rosenthal",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273963d93a7d49b6a45facb8f78",
+    "spotifyUrl": "https://open.spotify.com/album/6wOJyevNYXevqTZCn6Xk5T",
+    "playedAt": "2026-12-02T21:00:08.201Z"
+  },
+  {
+    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
+    "title": "La La Land (Original Motion Picture Soundtrack)",
+    "artist": "Justin Hurwitz",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
+    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
+    "playedAt": "2026-12-02T20:33:36.914Z"
+  },
+  {
+    "albumId": "3CvGbx2f7ZMoUZLz8ZjOQd",
+    "title": "Alter Ego (with JT)",
+    "artist": "Doechii, JT",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736a3a721d2d9bf4f02bc362c2",
+    "spotifyUrl": "https://open.spotify.com/album/3CvGbx2f7ZMoUZLz8ZjOQd",
+    "playedAt": "2026-12-02T20:17:18.945Z"
+  },
+  {
+    "albumId": "5K79FLRUCSysQnVESLcTdb",
+    "title": "DeB\u00cd TiRAR M\u00e1S FOToS",
+    "artist": "Bad Bunny",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+    "spotifyUrl": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb",
+    "playedAt": "2026-12-02T20:11:02.136Z"
+  },
+  {
+    "albumId": "6gJ8VKn5PAFcCIVaf3B2uE",
+    "title": "Nectar",
+    "artist": "Joji",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f733e50079838090eebc3fe4",
+    "spotifyUrl": "https://open.spotify.com/album/6gJ8VKn5PAFcCIVaf3B2uE",
+    "playedAt": "2026-12-02T20:07:13.748Z"
+  },
+  {
+    "albumId": "4DOsPwJtokv6HEifZ6t5j6",
+    "title": "VULTURES 1",
+    "artist": "\u00a5$, Kanye West, Ty Dolla $ign",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739c654f315df05ae7c6ec8980",
+    "spotifyUrl": "https://open.spotify.com/album/4DOsPwJtokv6HEifZ6t5j6",
+    "playedAt": "2026-12-02T20:04:29.479Z"
+  },
+  {
+    "albumId": "4O76YSMlGicdTD00XQSrxL",
+    "title": "The Freak Show",
+    "artist": "NASKA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273dc94e3dfbbfd079d625d4c94",
+    "spotifyUrl": "https://open.spotify.com/album/4O76YSMlGicdTD00XQSrxL",
+    "playedAt": "2026-12-02T19:59:51.932Z"
+  },
+  {
+    "albumId": "3lY0O6t9fUM6KzMMJJxuL5",
+    "title": "Banzai (Lato arancio)",
+    "artist": "Frah Quintale",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273df705f44b5ce6c720d9815b1",
+    "spotifyUrl": "https://open.spotify.com/album/3lY0O6t9fUM6KzMMJJxuL5",
+    "playedAt": "2026-12-02T19:55:10.981Z"
+  },
+  {
+    "albumId": "61DmgohUTFoNxamryGKpkj",
+    "title": "not friends, not enemies",
+    "artist": "Isaac Levi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ddad837528703cd6f0e8df52",
+    "spotifyUrl": "https://open.spotify.com/album/61DmgohUTFoNxamryGKpkj",
+    "playedAt": "2026-12-02T19:52:03.804Z"
+  },
+  {
+    "albumId": "3ixf929ty0cKT46gJ0sJ9Y",
+    "title": "PER SOLDI E PER AMORE",
+    "artist": "Ernia",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c1fc667f2f142100a44348e8",
+    "spotifyUrl": "https://open.spotify.com/album/3ixf929ty0cKT46gJ0sJ9Y",
+    "playedAt": "2026-12-02T19:47:23.373Z"
+  },
+  {
+    "albumId": "0lEwP61rmUmXbvskEQuTgM",
+    "title": "Polvere",
+    "artist": "Olly, Juli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f7797c96ff488b17cd667122",
+    "spotifyUrl": "https://open.spotify.com/album/0lEwP61rmUmXbvskEQuTgM",
+    "playedAt": "2026-12-02T19:44:03.798Z"
+  },
+  {
+    "albumId": "4aUkFfFxRJxakxSsvuWtdO",
+    "title": "Milano",
+    "artist": "NASKA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738503cf31279fb171137d23a9",
+    "spotifyUrl": "https://open.spotify.com/album/4aUkFfFxRJxakxSsvuWtdO",
+    "playedAt": "2026-12-02T19:41:16.505Z"
+  },
+  {
+    "albumId": "6svS1vGX5qyK9mhz8ijzxs",
+    "title": "Get Born (Deluxe Edition)",
+    "artist": "Jet",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27301fe3e94ab830a543d8f6a93",
+    "spotifyUrl": "https://open.spotify.com/album/6svS1vGX5qyK9mhz8ijzxs",
+    "playedAt": "2026-12-02T19:34:02.914Z"
+  },
+  {
+    "albumId": "7pKecv42eDVOeFIr8E0tVi",
+    "title": "GLI ANNI DI CRISTO",
+    "artist": "MOBRICI, Fulminacci",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ddacafc70cc6f35d9cccac53",
+    "spotifyUrl": "https://open.spotify.com/album/7pKecv42eDVOeFIr8E0tVi",
+    "playedAt": "2026-12-02T19:29:24.320Z"
+  },
+  {
+    "albumId": "0SFtIrRytNI4kcf93Tbhdf",
+    "title": "Actual Life 2 (February 2 - October 15 2021)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c506dbc3f05d3ce4daf355c4",
+    "spotifyUrl": "https://open.spotify.com/album/0SFtIrRytNI4kcf93Tbhdf",
+    "playedAt": "2026-12-02T19:24:13.642Z"
+  },
+  {
+    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
+    "title": "9 months & 50 hours",
+    "artist": "LATIN MAFIA, Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
+    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
+    "playedAt": "2026-12-02T19:20:35.917Z"
+  },
+  {
     "albumId": "2nLOHgzXzwFEpl62zAgCEC",
     "title": "Dawn FM",
     "artist": "The Weeknd",
@@ -38,349 +382,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273b1880a260c3e36e87b2ecec0",
     "spotifyUrl": "https://open.spotify.com/album/3Cx0wAkVbM8S05gmBibk8V",
     "playedAt": "2026-12-01T17:32:54.573Z"
-  },
-  {
-    "albumId": "5kT4P1c9Hq1OHuNw7sOupq",
-    "title": "Hurricane Glass",
-    "artist": "Catherine Feeny",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732d4f0f19f0a6483211bfd7f5",
-    "spotifyUrl": "https://open.spotify.com/album/5kT4P1c9Hq1OHuNw7sOupq",
-    "playedAt": "2026-12-01T17:29:16.134Z"
-  },
-  {
-    "albumId": "5GudCwtzhNLH4K9juCxnMi",
-    "title": "Sing Street (Original Motion Picture Soundtrack)",
-    "artist": "Sing Street",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fbee5556f7c4dd0e462cc668",
-    "spotifyUrl": "https://open.spotify.com/album/5GudCwtzhNLH4K9juCxnMi",
-    "playedAt": "2026-12-01T17:26:41.022Z"
-  },
-  {
-    "albumId": "52Kcim8psSCfCJN2kktKDj",
-    "title": "Blood Harmony (Deluxe)",
-    "artist": "FINNEAS",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733e21a8c14f533edf876be407",
-    "spotifyUrl": "https://open.spotify.com/album/52Kcim8psSCfCJN2kktKDj",
-    "playedAt": "2026-12-01T17:23:20.419Z"
-  },
-  {
-    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
-    "title": "La La Land (Original Motion Picture Soundtrack)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
-    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
-    "playedAt": "2026-12-01T17:13:24.572Z"
-  },
-  {
-    "albumId": "04v8KIBvsyz6OTvSSrBhkI",
-    "title": "SINCERO!",
-    "artist": "Rare\u0219",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a934941a7276c5b72375b88e",
-    "spotifyUrl": "https://open.spotify.com/album/04v8KIBvsyz6OTvSSrBhkI",
-    "playedAt": "2026-12-01T15:52:20.216Z"
-  },
-  {
-    "albumId": "4ScSfxzMKgX9pDEammGlEu",
-    "title": "Robina",
-    "artist": "Rare\u0219",
-    "cover": "https://i.scdn.co/image/ab6742d3000053b7423f7f896b37cb4fff369c89",
-    "spotifyUrl": "https://open.spotify.com/album/4ScSfxzMKgX9pDEammGlEu",
-    "playedAt": "2026-12-01T15:48:56.195Z"
-  },
-  {
-    "albumId": "1eTSGwN6VrMUSlvjNYC9i2",
-    "title": "A Couple Minutes - A COLORS SHOW",
-    "artist": "Olivia Dean, COLORS",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e73d9d6037c9c6c7e8b3f438",
-    "spotifyUrl": "https://open.spotify.com/album/1eTSGwN6VrMUSlvjNYC9i2",
-    "playedAt": "2026-12-01T14:49:21.726Z"
-  },
-  {
-    "albumId": "3nIxtIMxYqCiD7ZDE0payb",
-    "title": "Soul Queen",
-    "artist": "Aretha Franklin",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733443b2f12a45d9a05b0d7c33",
-    "spotifyUrl": "https://open.spotify.com/album/3nIxtIMxYqCiD7ZDE0payb",
-    "playedAt": "2026-12-01T14:45:48.082Z"
-  },
-  {
-    "albumId": "3ZZPAolaVt6yBMsk84BeK1",
-    "title": "BIANCA (Extended)",
-    "artist": "BIA",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fa8534ce6bed4fb312b2c335",
-    "spotifyUrl": "https://open.spotify.com/album/3ZZPAolaVt6yBMsk84BeK1",
-    "playedAt": "2026-12-01T14:40:18.082Z"
-  },
-  {
-    "albumId": "1ATL5GLyefJaxhQzSPVrLX",
-    "title": "Scorpion",
-    "artist": "Drake",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f907de96b9a4fbc04accc0d5",
-    "spotifyUrl": "https://open.spotify.com/album/1ATL5GLyefJaxhQzSPVrLX",
-    "playedAt": "2026-12-01T14:37:29.085Z"
-  },
-  {
-    "albumId": "1wCr7zhB4lMa2vZVhu4ty6",
-    "title": "Fetty Wap",
-    "artist": "Fetty Wap",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27302928b251e41844f5186920e",
-    "spotifyUrl": "https://open.spotify.com/album/1wCr7zhB4lMa2vZVhu4ty6",
-    "playedAt": "2026-12-01T14:34:09.585Z"
-  },
-  {
-    "albumId": "3WFTGIO6E3Xh4paEOBY9OU",
-    "title": "808s & Heartbreak",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273346d77e155d854735410ed18",
-    "spotifyUrl": "https://open.spotify.com/album/3WFTGIO6E3Xh4paEOBY9OU",
-    "playedAt": "2026-12-01T14:30:26.989Z"
-  },
-  {
-    "albumId": "1bBez9PNvkJPW08bU7NYta",
-    "title": "Scarlet",
-    "artist": "Doja Cat",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a54499d7ba4e9afeea91df86",
-    "spotifyUrl": "https://open.spotify.com/album/1bBez9PNvkJPW08bU7NYta",
-    "playedAt": "2026-12-01T14:26:55.508Z"
-  },
-  {
-    "albumId": "5nzSCZ7NhKvAysI0tmNOdD",
-    "title": "yustyna",
-    "artist": "Artemas",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c9cd12dd361f5d40ca435868",
-    "spotifyUrl": "https://open.spotify.com/album/5nzSCZ7NhKvAysI0tmNOdD",
-    "playedAt": "2026-12-01T14:22:29.596Z"
-  },
-  {
-    "albumId": "79ONNoS4M9tfIA1mYLBYVX",
-    "title": "Mr. Morale & The Big Steppers",
-    "artist": "Kendrick Lamar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732e02117d76426a08ac7c174f",
-    "spotifyUrl": "https://open.spotify.com/album/79ONNoS4M9tfIA1mYLBYVX",
-    "playedAt": "2026-12-01T14:20:06.602Z"
-  },
-  {
-    "albumId": "1DXLebGGKvd7uKBxdDwqAa",
-    "title": "It Ain't Safe No More. . .",
-    "artist": "Busta Rhymes, Mariah Carey, Flipmode Squad",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27321140f1ad5841fa599e24877",
-    "spotifyUrl": "https://open.spotify.com/album/1DXLebGGKvd7uKBxdDwqAa",
-    "playedAt": "2026-12-01T14:15:50.710Z"
-  },
-  {
-    "albumId": "5yPu6XkHu8DAGmV6YkXYZq",
-    "title": "Alligator Bites Never Heal (Extended)",
-    "artist": "Doechii",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ea29212b801087f18319c187",
-    "spotifyUrl": "https://open.spotify.com/album/5yPu6XkHu8DAGmV6YkXYZq",
-    "playedAt": "2026-12-01T14:10:25.910Z"
-  },
-  {
-    "albumId": "4bNPOFOzxGhF5jhfIK6lit",
-    "title": "High Off Life",
-    "artist": "Future, Drake",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737459c852e9479c56eceae52a",
-    "spotifyUrl": "https://open.spotify.com/album/4bNPOFOzxGhF5jhfIK6lit",
-    "playedAt": "2026-12-01T14:06:16.116Z"
-  },
-  {
-    "albumId": "52u4anZbHd6UInnmHRFzba",
-    "title": "Please Excuse Me for Being Antisocial",
-    "artist": "Roddy Ricch",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273820b43679aab8d3b47001f9c",
-    "spotifyUrl": "https://open.spotify.com/album/52u4anZbHd6UInnmHRFzba",
-    "playedAt": "2026-12-01T13:59:44.014Z"
-  },
-  {
-    "albumId": "40GMAhriYJRO1rsY4YdrZb",
-    "title": "Views",
-    "artist": "Drake, Wizkid, Kyla",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739416ed64daf84936d89e671c",
-    "spotifyUrl": "https://open.spotify.com/album/40GMAhriYJRO1rsY4YdrZb",
-    "playedAt": "2026-12-01T13:56:26.910Z"
-  },
-  {
-    "albumId": "1Ss0ArMRr91m83mOgRBjSZ",
-    "title": "GNX",
-    "artist": "Kendrick Lamar, SZA",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737e5e269471fe4a43a42e2f15",
-    "spotifyUrl": "https://open.spotify.com/album/1Ss0ArMRr91m83mOgRBjSZ",
-    "playedAt": "2026-12-01T13:53:32.414Z"
-  },
-  {
-    "albumId": "20r762YmB5HeofjMCiPMLv",
-    "title": "My Beautiful Dark Twisted Fantasy",
-    "artist": "Kanye West, JA\u0178-Z, Rick Ross, Nicki Minaj, Bon Iver",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
-    "spotifyUrl": "https://open.spotify.com/album/20r762YmB5HeofjMCiPMLv",
-    "playedAt": "2026-12-01T13:50:34.303Z"
-  },
-  {
-    "albumId": "0BJYNipGyMrw4ngKDJXzXZ",
-    "title": "Gangsta's Paradise",
-    "artist": "Coolio, L.V.",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737438996f6fe67c59d75d4e43",
-    "spotifyUrl": "https://open.spotify.com/album/0BJYNipGyMrw4ngKDJXzXZ",
-    "playedAt": "2026-12-01T13:40:39.909Z"
-  },
-  {
-    "albumId": "3arNdjotCvtiiLFfjKngMc",
-    "title": "AT.LONG.LAST.A$AP",
-    "artist": "A$AP Rocky, Rod Stewart, Miguel, Mark Ronson",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27349efdc44d0733042f8b99d57",
-    "spotifyUrl": "https://open.spotify.com/album/3arNdjotCvtiiLFfjKngMc",
-    "playedAt": "2026-12-01T13:36:38.659Z"
-  },
-  {
-    "albumId": "5O0zUvdnJr0RbWzLFneN2i",
-    "title": "Popular (Music from the HBO Original Series)",
-    "artist": "The Weeknd, Playboi Carti, Madonna",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734c8f092adc59b4bf4212389d",
-    "spotifyUrl": "https://open.spotify.com/album/5O0zUvdnJr0RbWzLFneN2i",
-    "playedAt": "2026-12-01T13:32:17.195Z"
-  },
-  {
-    "albumId": "131x9G87mD0hP0hGZc9qYN",
-    "title": "OCTANE",
-    "artist": "Don Toliver",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27325c28f3c9fbdbab1a88dd619",
-    "spotifyUrl": "https://open.spotify.com/album/131x9G87mD0hP0hGZc9qYN",
-    "playedAt": "2026-12-01T13:25:00.016Z"
-  },
-  {
-    "albumId": "18NOKLkZETa4sWwLMIm0UZ",
-    "title": "UTOPIA",
-    "artist": "Travis Scott, Playboi Carti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27304481c826dd292e5e4983b3f",
-    "spotifyUrl": "https://open.spotify.com/album/18NOKLkZETa4sWwLMIm0UZ",
-    "playedAt": "2026-12-01T13:22:23.770Z"
-  },
-  {
-    "albumId": "4wEwKRE95Hk3ljcsj8PTOy",
-    "title": "$ome $exy $ongs 4 U",
-    "artist": "Drake",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
-    "spotifyUrl": "https://open.spotify.com/album/4wEwKRE95Hk3ljcsj8PTOy",
-    "playedAt": "2026-12-01T13:19:11.582Z"
-  },
-  {
-    "albumId": "5FYre0OdHLE1MnJ1bHTx1f",
-    "title": "THE FIRST TIME (DELUXE VERSION)",
-    "artist": "The Kid LAROI",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739454d875c64ae0376b4b59bb",
-    "spotifyUrl": "https://open.spotify.com/album/5FYre0OdHLE1MnJ1bHTx1f",
-    "playedAt": "2026-12-01T13:15:10.014Z"
-  },
-  {
-    "albumId": "5CnpZV3q5BcESefcB3WJmz",
-    "title": "Donda",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273cad190f1a73c024e5a40dddd",
-    "spotifyUrl": "https://open.spotify.com/album/5CnpZV3q5BcESefcB3WJmz",
-    "playedAt": "2026-12-01T13:12:36.556Z"
-  },
-  {
-    "albumId": "493HYe7N5pleudEZRyhE7R",
-    "title": "All I Want Is You",
-    "artist": "Miguel",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d5a8395b0d80b8c48a5d851c",
-    "spotifyUrl": "https://open.spotify.com/album/493HYe7N5pleudEZRyhE7R",
-    "playedAt": "2026-12-01T13:08:49.396Z"
-  },
-  {
-    "albumId": "0fhmJYVhW0e4i33pCLPA5i",
-    "title": "Cole World: The Sideline Story",
-    "artist": "J. Cole",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27399da48a530f6ca2ef86da3cc",
-    "spotifyUrl": "https://open.spotify.com/album/0fhmJYVhW0e4i33pCLPA5i",
-    "playedAt": "2026-12-01T13:02:57.114Z"
-  },
-  {
-    "albumId": "0UMMIkurRUmkruZ3KGBLtG",
-    "title": "2014 Forest Hills Drive",
-    "artist": "J. Cole",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c6e0948bbb0681ff29cdbae8",
-    "spotifyUrl": "https://open.spotify.com/album/0UMMIkurRUmkruZ3KGBLtG",
-    "playedAt": "2026-12-01T12:57:24.126Z"
-  },
-  {
-    "albumId": "0hvT3yIEysuuvkK73vgdcW",
-    "title": "GNX",
-    "artist": "Kendrick Lamar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e2a0a166493a2bde5480a420",
-    "spotifyUrl": "https://open.spotify.com/album/0hvT3yIEysuuvkK73vgdcW",
-    "playedAt": "2026-12-01T12:40:47.053Z"
-  },
-  {
-    "albumId": "4JDXBZdRPId4devseaAOKH",
-    "title": "DECIDE",
-    "artist": "Djo",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273987466cc3363ea26094ca3c4",
-    "spotifyUrl": "https://open.spotify.com/album/4JDXBZdRPId4devseaAOKH",
-    "playedAt": "2026-12-01T12:24:25.441Z"
-  },
-  {
-    "albumId": "1wD2xMSjGRFSVX8zkFEuMo",
-    "title": "Victory Lap",
-    "artist": "Fred again.., Skepta, PlaqueBoyMax",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273bf705b821b031cefe91d7b90",
-    "spotifyUrl": "https://open.spotify.com/album/1wD2xMSjGRFSVX8zkFEuMo",
-    "playedAt": "2026-12-01T12:21:45.640Z"
-  },
-  {
-    "albumId": "5JjnoGJyOxfSZUZtk2rRwZ",
-    "title": "Not Like Us",
-    "artist": "Kendrick Lamar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731ea0c62b2339cbf493a999ad",
-    "spotifyUrl": "https://open.spotify.com/album/5JjnoGJyOxfSZUZtk2rRwZ",
-    "playedAt": "2026-12-01T12:18:59.194Z"
-  },
-  {
-    "albumId": "0yMK2X6A0ll8nZsJyvWDMh",
-    "title": "Illegal Medley",
-    "artist": "Andy Morris",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fea20f7c10c2f55b8d8d8822",
-    "spotifyUrl": "https://open.spotify.com/album/0yMK2X6A0ll8nZsJyvWDMh",
-    "playedAt": "2026-12-01T12:02:01.602Z"
-  },
-  {
-    "albumId": "0xF6rg25XMLHr83ZcoG6Yl",
-    "title": "Riko in the Aquarium, Parting",
-    "artist": "La Casa de Ollivander",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c6bde097d2b6cabd6c25b278",
-    "spotifyUrl": "https://open.spotify.com/album/0xF6rg25XMLHr83ZcoG6Yl",
-    "playedAt": "2026-12-01T11:57:42.433Z"
-  },
-  {
-    "albumId": "061Tn8IPnVJATXgbk7z1nh",
-    "title": "Crazy in Love (Emotional Movie Soundtrack Songs on the Piano)",
-    "artist": "Pianoramix",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d6bd2c1b6b8b0e21a5b27d97",
-    "spotifyUrl": "https://open.spotify.com/album/061Tn8IPnVJATXgbk7z1nh",
-    "playedAt": "2026-11-30T20:15:01.544Z"
-  },
-  {
-    "albumId": "0nQJa9mRvan1HnkwbYuxAN",
-    "title": "La La Land (Original Motion Picture Score)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739387dbc2b28a455d6995d1ff",
-    "spotifyUrl": "https://open.spotify.com/album/0nQJa9mRvan1HnkwbYuxAN",
-    "playedAt": "2026-11-30T16:51:43.031Z"
-  },
-  {
-    "albumId": "4Tvg7qBQHGCEU3epHaHhPA",
-    "title": "Richter & Glass: Seasons",
-    "artist": "Delirium Musicum, \u00c9tienne Gara",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27373fc565355e51baf28f30df8",
-    "spotifyUrl": "https://open.spotify.com/album/4Tvg7qBQHGCEU3epHaHhPA",
-    "playedAt": "2026-11-30T16:50:12.863Z"
-  },
-  {
-    "albumId": "4wYnxAh8CkOC63Xt6eWxyk",
-    "title": "The Chillest Disney, Vol. 3",
-    "artist": "The Chillest",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e028256b93b11132c77362ae",
-    "spotifyUrl": "https://open.spotify.com/album/4wYnxAh8CkOC63Xt6eWxyk",
-    "playedAt": "2026-11-30T16:47:42.062Z"
   }
 ]
