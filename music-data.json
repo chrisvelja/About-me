@@ -1,5 +1,349 @@
 [
   {
+    "albumId": "2CNuOGKjlE5KqjcfxMMJPK",
+    "title": "Io Sono",
+    "artist": "Olly, Yanomi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27342c2d4a0c564da278376914d",
+    "spotifyUrl": "https://open.spotify.com/album/2CNuOGKjlE5KqjcfxMMJPK",
+    "playedAt": "2026-12-04T20:02:46.369Z"
+  },
+  {
+    "albumId": "2FT4zvCc1vD2JdW8usqezZ",
+    "title": "Aletheia",
+    "artist": "Izi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27302785be7da43dd6e62ebcb49",
+    "spotifyUrl": "https://open.spotify.com/album/2FT4zvCc1vD2JdW8usqezZ",
+    "playedAt": "2026-12-04T20:00:02.442Z"
+  },
+  {
+    "albumId": "2KSgLz5sGXzy0pfqQKNvJO",
+    "title": "Pizzicato",
+    "artist": "Izi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273951b7e83e51a61f45c5d7474",
+    "spotifyUrl": "https://open.spotify.com/album/2KSgLz5sGXzy0pfqQKNvJO",
+    "playedAt": "2026-12-04T19:56:21.853Z"
+  },
+  {
+    "albumId": "0w267xHWJikkEIcQgfhezx",
+    "title": "Evergreen",
+    "artist": "Calcutta ",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732a7922dc3a775970e2eb96dc",
+    "spotifyUrl": "https://open.spotify.com/album/0w267xHWJikkEIcQgfhezx",
+    "playedAt": "2026-12-04T19:45:02.864Z"
+  },
+  {
+    "albumId": "5E8onkjoxApLnPuCau0GbZ",
+    "title": "Biglietto di solo ritorno",
+    "artist": "Gio Evan",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ac90dfa36b7503621beb1d44",
+    "spotifyUrl": "https://open.spotify.com/album/5E8onkjoxApLnPuCau0GbZ",
+    "playedAt": "2026-12-04T19:41:42.052Z"
+  },
+  {
+    "albumId": "2yNaksHgeMQM9Quse463b5",
+    "title": "Is This It",
+    "artist": "The Strokes",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a388a3f20d1bf2123249cc79",
+    "spotifyUrl": "https://open.spotify.com/album/2yNaksHgeMQM9Quse463b5",
+    "playedAt": "2026-12-04T19:37:37.608Z"
+  },
+  {
+    "albumId": "77hvvsN4phjkEPKpsfmaua",
+    "title": "MDMA",
+    "artist": "Giuse The Lizia, ARIETE",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a6ffeec4182984f2566b3031",
+    "spotifyUrl": "https://open.spotify.com/album/77hvvsN4phjkEPKpsfmaua",
+    "playedAt": "2026-12-04T19:33:53.154Z"
+  },
+  {
+    "albumId": "2nbjV1C5kjFsPQ7LThEaRi",
+    "title": "Belvedere",
+    "artist": "Galeffi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733316884e3878a12d182c2b0b",
+    "spotifyUrl": "https://open.spotify.com/album/2nbjV1C5kjFsPQ7LThEaRi",
+    "playedAt": "2026-12-04T19:30:50.553Z"
+  },
+  {
+    "albumId": "1Y0HxgNM9X6RiMEA2d3dzG",
+    "title": "Natura Viva",
+    "artist": "Eugenio In Via Di Gioia",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27315780e3496c9fec45bdfdbb4",
+    "spotifyUrl": "https://open.spotify.com/album/1Y0HxgNM9X6RiMEA2d3dzG",
+    "playedAt": "2026-12-04T19:27:02.501Z"
+  },
+  {
+    "albumId": "6o86bV7TAt5x4exc2qLDqC",
+    "title": "Actual Life (April 14 - December 17 2020)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273723d4df900fd02eff83579d9",
+    "spotifyUrl": "https://open.spotify.com/album/6o86bV7TAt5x4exc2qLDqC",
+    "playedAt": "2026-12-04T19:20:52.415Z"
+  },
+  {
+    "albumId": "2ClZ9xWAYg1BH8zkR96dJo",
+    "title": "USB",
+    "artist": "Fred again.., BIA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
+    "spotifyUrl": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo",
+    "playedAt": "2026-12-04T19:11:14.302Z"
+  },
+  {
+    "albumId": "6jjjZmKrFTfysFwKc9yt19",
+    "title": "Kuq e Zi",
+    "artist": "Elvana Gjata, Flori Mumajesi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27341e7130322128029c9060157",
+    "spotifyUrl": "https://open.spotify.com/album/6jjjZmKrFTfysFwKc9yt19",
+    "playedAt": "2026-12-04T19:08:21.948Z"
+  },
+  {
+    "albumId": "00ALxUXwprONphiPixCN0l",
+    "title": "Indaco",
+    "artist": "Drast",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732bd512f978b44158e9cd00b6",
+    "spotifyUrl": "https://open.spotify.com/album/00ALxUXwprONphiPixCN0l",
+    "playedAt": "2026-12-04T19:03:55.841Z"
+  },
+  {
+    "albumId": "20HEHCknEVHTez1OI0MFiC",
+    "title": "The Epilogue (Deluxe)",
+    "artist": "Dean Lewis",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27362cdaa2e3cd529259e7fa848",
+    "spotifyUrl": "https://open.spotify.com/album/20HEHCknEVHTez1OI0MFiC",
+    "playedAt": "2026-12-04T19:01:12.369Z"
+  },
+  {
+    "albumId": "7fZKtzZAsfH0kzeTivu5TG",
+    "title": "Slime & B",
+    "artist": "Chris Brown, Young Thug",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273bff2af834c576eaab5bc4d0f",
+    "spotifyUrl": "https://open.spotify.com/album/7fZKtzZAsfH0kzeTivu5TG",
+    "playedAt": "2026-12-04T18:58:41.119Z"
+  },
+  {
+    "albumId": "5jJXDZo4k8z4eMWB9ZxjDX",
+    "title": "Eterno Agosto",
+    "artist": "Alvaro Soler, Paty Cant\u00fa",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b64dae8a500b06da4b5216a5",
+    "spotifyUrl": "https://open.spotify.com/album/5jJXDZo4k8z4eMWB9ZxjDX",
+    "playedAt": "2026-12-04T18:43:24.722Z"
+  },
+  {
+    "albumId": "6RrLNb1yCXrTQ5d7oGNqIo",
+    "title": "Il primo amore",
+    "artist": "Olly, Yanomi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273428140667cc3dac4d56f4d2e",
+    "spotifyUrl": "https://open.spotify.com/album/6RrLNb1yCXrTQ5d7oGNqIo",
+    "playedAt": "2026-12-04T18:38:48.311Z"
+  },
+  {
+    "albumId": "0JxgRDaUcyxTpzuE56jL5V",
+    "title": "Extranjero",
+    "artist": "\u00cd\u00f1igo Quintero",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273734455be22e1df611e155861",
+    "spotifyUrl": "https://open.spotify.com/album/0JxgRDaUcyxTpzuE56jL5V",
+    "playedAt": "2026-12-04T18:32:51.159Z"
+  },
+  {
+    "albumId": "7jwqS2kGoflCHxaMdgPn0x",
+    "title": "Non so chi ha creato il mondo ma so che era innamorato",
+    "artist": "Alfa",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730cb0b554ab60bdae9819e50e",
+    "spotifyUrl": "https://open.spotify.com/album/7jwqS2kGoflCHxaMdgPn0x",
+    "playedAt": "2026-12-04T18:30:17.829Z"
+  },
+  {
+    "albumId": "7pKecv42eDVOeFIr8E0tVi",
+    "title": "GLI ANNI DI CRISTO",
+    "artist": "MOBRICI, Fulminacci",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ddacafc70cc6f35d9cccac53",
+    "spotifyUrl": "https://open.spotify.com/album/7pKecv42eDVOeFIr8E0tVi",
+    "playedAt": "2026-12-04T18:10:23.772Z"
+  },
+  {
+    "albumId": "4q6t2qUYy2bp5sqwXSXldc",
+    "title": "Honeycomb",
+    "artist": "Jitwam",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27351d457fc6d56caaa0dd29849",
+    "spotifyUrl": "https://open.spotify.com/album/4q6t2qUYy2bp5sqwXSXldc",
+    "playedAt": "2026-12-04T18:03:07.701Z"
+  },
+  {
+    "albumId": "1fmBMCSSkSlvxyoy1vut2k",
+    "title": "Saturn",
+    "artist": "SZA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273358f9708c2cc44b153577238",
+    "spotifyUrl": "https://open.spotify.com/album/1fmBMCSSkSlvxyoy1vut2k",
+    "playedAt": "2026-12-04T18:00:25.096Z"
+  },
+  {
+    "albumId": "2ZytN2cY4Zjrr9ukb2rqTP",
+    "title": "Off the Wall",
+    "artist": "Michael Jackson",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732b74bf21c7e4f56758610949",
+    "spotifyUrl": "https://open.spotify.com/album/2ZytN2cY4Zjrr9ukb2rqTP",
+    "playedAt": "2026-12-04T17:57:18.403Z"
+  },
+  {
+    "albumId": "3RQQmkQEvNCY4prGKE6oc5",
+    "title": "Un Verano Sin Ti",
+    "artist": "Bad Bunny, Bomba Est\u00e9reo",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27349d694203245f241a1bcaa72",
+    "spotifyUrl": "https://open.spotify.com/album/3RQQmkQEvNCY4prGKE6oc5",
+    "playedAt": "2026-12-04T17:53:37.994Z"
+  },
+  {
+    "albumId": "0mFH7N9HhSCzJ7Kd0qW29e",
+    "title": "The Genius of Aretha Franklin",
+    "artist": "Aretha Franklin",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273eac6b999cde838c810943737",
+    "spotifyUrl": "https://open.spotify.com/album/0mFH7N9HhSCzJ7Kd0qW29e",
+    "playedAt": "2026-12-04T17:48:40.004Z"
+  },
+  {
+    "albumId": "780e5rUfJBSlrsjMHjhtzg",
+    "title": "SIENNA SPIRO - Spotify Live Room",
+    "artist": "SIENNA SPIRO",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27346c19035ad425a5f2648ec62",
+    "spotifyUrl": "https://open.spotify.com/album/780e5rUfJBSlrsjMHjhtzg",
+    "playedAt": "2026-12-04T17:45:55.259Z"
+  },
+  {
+    "albumId": "5awrJZBt3rP9RO5hlYdZB0",
+    "title": "19",
+    "artist": "Adele",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27389d0ff2366a208016b6e9c6e",
+    "spotifyUrl": "https://open.spotify.com/album/5awrJZBt3rP9RO5hlYdZB0",
+    "playedAt": "2026-12-04T17:33:50.201Z"
+  },
+  {
+    "albumId": "6TVfiWmo8KtflUAmkK9gGF",
+    "title": "25",
+    "artist": "Adele",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737b9888dc365b8f957c63df14",
+    "spotifyUrl": "https://open.spotify.com/album/6TVfiWmo8KtflUAmkK9gGF",
+    "playedAt": "2026-12-04T17:30:19.263Z"
+  },
+  {
+    "albumId": "6TwN6Lq9glwnG8kNp6chHY",
+    "title": "Skyfall",
+    "artist": "Adele",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b479bb2aed275bb1b13d83da",
+    "spotifyUrl": "https://open.spotify.com/album/6TwN6Lq9glwnG8kNp6chHY",
+    "playedAt": "2026-12-04T17:25:32.787Z"
+  },
+  {
+    "albumId": "21jF5jlMtzo94wbxmJ18aa",
+    "title": "30",
+    "artist": "Adele",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c6b577e4c4a6d326354a89f7",
+    "spotifyUrl": "https://open.spotify.com/album/21jF5jlMtzo94wbxmJ18aa",
+    "playedAt": "2026-12-04T17:20:46.201Z"
+  },
+  {
+    "albumId": "5duyQokC4FMcWPYTV9Gpf9",
+    "title": "21",
+    "artist": "Adele",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e63ac9f24aab9acc90f81960",
+    "spotifyUrl": "https://open.spotify.com/album/5duyQokC4FMcWPYTV9Gpf9",
+    "playedAt": "2026-12-04T17:08:26.692Z"
+  },
+  {
+    "albumId": "26gipg6XsqSu6y4m1cZNji",
+    "title": "Folk_2021",
+    "artist": "Rare\u0219",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27397a5d9c94b41a30887732b11",
+    "spotifyUrl": "https://open.spotify.com/album/26gipg6XsqSu6y4m1cZNji",
+    "playedAt": "2026-12-04T16:55:28.055Z"
+  },
+  {
+    "albumId": "2m33e1OEmG910lKRklRVxg",
+    "title": "s.martino",
+    "artist": "Drast",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e42e41508231a318992294f5",
+    "spotifyUrl": "https://open.spotify.com/album/2m33e1OEmG910lKRklRVxg",
+    "playedAt": "2026-12-04T16:51:45.115Z"
+  },
+  {
+    "albumId": "5zatWqIoVTwT3HzHvf1olD",
+    "title": "SANGHA",
+    "artist": "MACE, Flaco G, Frah Quintale, Izi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
+    "spotifyUrl": "https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD",
+    "playedAt": "2026-12-04T16:49:18.211Z"
+  },
+  {
+    "albumId": "7arPTV1rzrBTdeTSmaE5eG",
+    "title": "Banzai (Lato blu)",
+    "artist": "Frah Quintale",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737a3ec828691870734dd9358d",
+    "spotifyUrl": "https://open.spotify.com/album/7arPTV1rzrBTdeTSmaE5eG",
+    "playedAt": "2026-12-04T16:44:28.810Z"
+  },
+  {
+    "albumId": "1P3t63miBEpa4OqlIipdSB",
+    "title": "solo (KETTAMA remix)",
+    "artist": "KETTAMA, Fred again.., Blanco",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ebd4b3c3d576795cd4eda368",
+    "spotifyUrl": "https://open.spotify.com/album/1P3t63miBEpa4OqlIipdSB",
+    "playedAt": "2026-12-04T16:24:50.013Z"
+  },
+  {
+    "albumId": "2lbCB2zwGvqqn7IkRQGaEo",
+    "title": "FREE SPIRITS",
+    "artist": "CA7RIEL & Paco Amoroso, Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733823175f775778367d5665d3",
+    "spotifyUrl": "https://open.spotify.com/album/2lbCB2zwGvqqn7IkRQGaEo",
+    "playedAt": "2026-12-04T16:20:06.133Z"
+  },
+  {
+    "albumId": "0CkBYPmr1j7EEWSQMHDBLg",
+    "title": "Sexy Magic (from GTAVI: The Album)",
+    "artist": "CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.., Etienne de Cr\u00e9cy , Grand Theft Auto VI",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273428173abda5ff463c0a8c27d",
+    "spotifyUrl": "https://open.spotify.com/album/0CkBYPmr1j7EEWSQMHDBLg",
+    "playedAt": "2026-12-04T16:16:48.436Z"
+  },
+  {
+    "albumId": "71yJ0XH2iQA1uOk5CE95fx",
+    "title": "Turn On The Lights again.. (feat. Future & Fred again..) [Remixes]",
+    "artist": "Swedish House Mafia, Anyma, Future, Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736600c4d2d25fa39b9071ef0f",
+    "spotifyUrl": "https://open.spotify.com/album/71yJ0XH2iQA1uOk5CE95fx",
+    "playedAt": "2026-12-04T16:13:32.026Z"
+  },
+  {
+    "albumId": "0SFtIrRytNI4kcf93Tbhdf",
+    "title": "Actual Life 2 (February 2 - October 15 2021)",
+    "artist": "Fred again.., Roze",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c506dbc3f05d3ce4daf355c4",
+    "spotifyUrl": "https://open.spotify.com/album/0SFtIrRytNI4kcf93Tbhdf",
+    "playedAt": "2026-12-04T16:02:34.041Z"
+  },
+  {
+    "albumId": "5q2iMctlDvEMYVIawF6Vop",
+    "title": "Actual Life 3 (January 1 - September 9 2022)",
+    "artist": "Fred again.., Eyelar",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737f8859341a395010424f106b",
+    "spotifyUrl": "https://open.spotify.com/album/5q2iMctlDvEMYVIawF6Vop",
+    "playedAt": "2026-12-04T15:58:44.537Z"
+  },
+  {
+    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
+    "title": "9 months & 50 hours",
+    "artist": "LATIN MAFIA, Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
+    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
+    "playedAt": "2026-12-04T15:55:13.907Z"
+  },
+  {
+    "albumId": "65oa7Z2Ooy7F77H3VK34VS",
+    "title": "CALMA 22",
+    "artist": "43.Nove",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273aa9da00d4263de6354970297",
+    "spotifyUrl": "https://open.spotify.com/album/65oa7Z2Ooy7F77H3VK34VS",
+    "playedAt": "2026-12-04T15:49:31.703Z"
+  },
+  {
     "albumId": "3tyC8cXSXLDj6MtMceKh1c",
     "title": "Superbattito",
     "artist": "Gazzelle",
@@ -14,14 +358,6 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273770f5aece03f2fa41c10464b",
     "spotifyUrl": "https://open.spotify.com/album/4w0MaZm2vkguNu2VEAMMMd",
     "playedAt": "2026-12-04T14:10:26.042Z"
-  },
-  {
-    "albumId": "0w267xHWJikkEIcQgfhezx",
-    "title": "Evergreen",
-    "artist": "Calcutta ",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732a7922dc3a775970e2eb96dc",
-    "spotifyUrl": "https://open.spotify.com/album/0w267xHWJikkEIcQgfhezx",
-    "playedAt": "2026-12-04T14:07:42.946Z"
   },
   {
     "albumId": "4OaPU3DM8Mr7yOnVPXeCuh",
@@ -46,341 +382,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273a9e40bd192d83079cb8c385f",
     "spotifyUrl": "https://open.spotify.com/album/7qZ5XKi1L7ivSxcFFyEjBV",
     "playedAt": "2026-12-04T13:58:57.751Z"
-  },
-  {
-    "albumId": "7pKecv42eDVOeFIr8E0tVi",
-    "title": "GLI ANNI DI CRISTO",
-    "artist": "MOBRICI",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ddacafc70cc6f35d9cccac53",
-    "spotifyUrl": "https://open.spotify.com/album/7pKecv42eDVOeFIr8E0tVi",
-    "playedAt": "2026-12-04T13:56:08.554Z"
-  },
-  {
-    "albumId": "3Tba6GMxsEye0PGDz1u2WB",
-    "title": "Smog",
-    "artist": "Giorgio Poi, Calcutta ",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732113f6ff5dd03d68e1bfa9b6",
-    "spotifyUrl": "https://open.spotify.com/album/3Tba6GMxsEye0PGDz1u2WB",
-    "playedAt": "2026-12-04T13:52:59.987Z"
-  },
-  {
-    "albumId": "2HrTSVODjlbqkLQXvl5Ovw",
-    "title": "Conchiglie",
-    "artist": "Andrea Laszlo De Simone",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a7525546cbf7f7630faa6a7f",
-    "spotifyUrl": "https://open.spotify.com/album/2HrTSVODjlbqkLQXvl5Ovw",
-    "playedAt": "2026-12-04T13:50:17.750Z"
-  },
-  {
-    "albumId": "2m33e1OEmG910lKRklRVxg",
-    "title": "s.martino",
-    "artist": "Drast",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e42e41508231a318992294f5",
-    "spotifyUrl": "https://open.spotify.com/album/2m33e1OEmG910lKRklRVxg",
-    "playedAt": "2026-12-04T13:43:03.422Z"
-  },
-  {
-    "albumId": "6UGZ5FUUu2W0MWtEUvEcIJ",
-    "title": "Creuza de ma",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273cf39c60d4762e2213a8d91d9",
-    "spotifyUrl": "https://open.spotify.com/album/6UGZ5FUUu2W0MWtEUvEcIJ",
-    "playedAt": "2026-12-04T13:31:33.004Z"
-  },
-  {
-    "albumId": "4lLt2WpKayTXQR8opgU1RX",
-    "title": "Rimini",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734375640834e5de894b2027bf",
-    "spotifyUrl": "https://open.spotify.com/album/4lLt2WpKayTXQR8opgU1RX",
-    "playedAt": "2026-12-04T13:06:53.790Z"
-  },
-  {
-    "albumId": "3AIHbuIpTAyN4QTPPDBpnP",
-    "title": "La Buona Novella",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27384b780e7d08b16ed737e577c",
-    "spotifyUrl": "https://open.spotify.com/album/3AIHbuIpTAyN4QTPPDBpnP",
-    "playedAt": "2026-12-04T13:03:03.395Z"
-  },
-  {
-    "albumId": "1qQKNB73e9J0j5ZJhY8xzA",
-    "title": "Storia Di Un Impiegato",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731503d23da65136af7de53505",
-    "spotifyUrl": "https://open.spotify.com/album/1qQKNB73e9J0j5ZJhY8xzA",
-    "playedAt": "2026-12-04T12:53:51.552Z"
-  },
-  {
-    "albumId": "0eZ8Xuudp9Ih97ey602DTd",
-    "title": "Fabrizio De Andr\u00e9 (Indiano)",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273275b01c7a1caaf225a07c565",
-    "spotifyUrl": "https://open.spotify.com/album/0eZ8Xuudp9Ih97ey602DTd",
-    "playedAt": "2026-12-04T12:49:31.320Z"
-  },
-  {
-    "albumId": "6UGDD74ZsOHCVXRub4wFdr",
-    "title": "Le Nuvole",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27308959b388a0171cd39cd09d9",
-    "spotifyUrl": "https://open.spotify.com/album/6UGDD74ZsOHCVXRub4wFdr",
-    "playedAt": "2026-12-04T12:44:57.427Z"
-  },
-  {
-    "albumId": "45GVDXoSy8weKG2lj7cQq1",
-    "title": "Non Al Denaro, Non All'Amore, Ne Al Cielo",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f1ff7e66425c266a5efa5d3c",
-    "spotifyUrl": "https://open.spotify.com/album/45GVDXoSy8weKG2lj7cQq1",
-    "playedAt": "2026-12-04T12:20:07.850Z"
-  },
-  {
-    "albumId": "7GmZv2K4fIf5uuqz4qIOth",
-    "title": "Volume 1",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2738eeb336aff3e753c3359df51",
-    "spotifyUrl": "https://open.spotify.com/album/7GmZv2K4fIf5uuqz4qIOth",
-    "playedAt": "2026-12-04T12:17:11.465Z"
-  },
-  {
-    "albumId": "7uBh6sLGcgnhCX05AQnHff",
-    "title": "Peccati Di Gioventu",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732b465cb61ec200f7352e8c0f",
-    "spotifyUrl": "https://open.spotify.com/album/7uBh6sLGcgnhCX05AQnHff",
-    "playedAt": "2026-12-04T12:14:41.351Z"
-  },
-  {
-    "albumId": "5Ti92tCRNzsM025MM5gN6D",
-    "title": "Volume 3",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273316a1b206589c043a2d8837a",
-    "spotifyUrl": "https://open.spotify.com/album/5Ti92tCRNzsM025MM5gN6D",
-    "playedAt": "2026-12-04T12:12:37.659Z"
-  },
-  {
-    "albumId": "09HlcdBiN81vLdAdvtXNel",
-    "title": "Anime Salve Legacy Edition",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732f5094bd2d6221f7c77f8025",
-    "spotifyUrl": "https://open.spotify.com/album/09HlcdBiN81vLdAdvtXNel",
-    "playedAt": "2026-12-04T12:09:26.870Z"
-  },
-  {
-    "albumId": "4O3H3CcqEyK7J5T7rhVf72",
-    "title": "Fabrizio De Andr\u00e9 Opere Complete",
-    "artist": "Fabrizio De Andr\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273788e773b7e1a6fc48f4b6149",
-    "spotifyUrl": "https://open.spotify.com/album/4O3H3CcqEyK7J5T7rhVf72",
-    "playedAt": "2026-12-04T12:05:27.745Z"
-  },
-  {
-    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
-    "title": "9 months & 50 hours",
-    "artist": "LATIN MAFIA, Fred again..",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
-    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
-    "playedAt": "2026-12-04T11:37:32.535Z"
-  },
-  {
-    "albumId": "6L6jMyEspy4a4B2V3Jafn7",
-    "title": "Lucio Battisti",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273dfb2cc3eb32065d468c502ff",
-    "spotifyUrl": "https://open.spotify.com/album/6L6jMyEspy4a4B2V3Jafn7",
-    "playedAt": "2026-12-04T11:32:50.821Z"
-  },
-  {
-    "albumId": "4Zegl0FIvsJD0nG7yJyHqd",
-    "title": "Lucio Battisti, la batteria, il contrabbasso, eccetera",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27305216d49ebf3059bfd44770a",
-    "spotifyUrl": "https://open.spotify.com/album/4Zegl0FIvsJD0nG7yJyHqd",
-    "playedAt": "2026-12-04T10:54:25.913Z"
-  },
-  {
-    "albumId": "640jM4slSZl91IHfX0CiWH",
-    "title": "Il mio canto libero",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c47a0e9f35a440685f8c961e",
-    "spotifyUrl": "https://open.spotify.com/album/640jM4slSZl91IHfX0CiWH",
-    "playedAt": "2026-12-04T10:24:55.249Z"
-  },
-  {
-    "albumId": "0JLkr7dK5UuhWsPq9xCa2w",
-    "title": "La canzone del sole/ Anche per te",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2738a85ce8e36bfbd60ce251ad5",
-    "spotifyUrl": "https://open.spotify.com/album/0JLkr7dK5UuhWsPq9xCa2w",
-    "playedAt": "2026-12-04T09:51:31.175Z"
-  },
-  {
-    "albumId": "6C91Sp5eJ1LPEFuSoEf5vw",
-    "title": "Emozioni",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733828e35888244c53204da1c3",
-    "spotifyUrl": "https://open.spotify.com/album/6C91Sp5eJ1LPEFuSoEf5vw",
-    "playedAt": "2026-12-04T09:03:31.622Z"
-  },
-  {
-    "albumId": "204pS19s4av4IV22w9jaVb",
-    "title": "Il nostro caro angelo (2019 Remastered Version)",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ba23ecff9298d99b2e6664e4",
-    "spotifyUrl": "https://open.spotify.com/album/204pS19s4av4IV22w9jaVb",
-    "playedAt": "2026-12-04T09:00:37.465Z"
-  },
-  {
-    "albumId": "04v8KIBvsyz6OTvSSrBhkI",
-    "title": "SINCERO!",
-    "artist": "Rare\u0219",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a934941a7276c5b72375b88e",
-    "spotifyUrl": "https://open.spotify.com/album/04v8KIBvsyz6OTvSSrBhkI",
-    "playedAt": "2026-12-03T23:05:12.417Z"
-  },
-  {
-    "albumId": "5nQff1e9q2Tcsa4bEyWXMa",
-    "title": "1998",
-    "artist": "Coez",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27353bfae2747ebc6cc8ea0b5a3",
-    "spotifyUrl": "https://open.spotify.com/album/5nQff1e9q2Tcsa4bEyWXMa",
-    "playedAt": "2026-12-03T23:01:24.796Z"
-  },
-  {
-    "albumId": "2yNaksHgeMQM9Quse463b5",
-    "title": "Is This It",
-    "artist": "The Strokes",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a388a3f20d1bf2123249cc79",
-    "spotifyUrl": "https://open.spotify.com/album/2yNaksHgeMQM9Quse463b5",
-    "playedAt": "2026-12-03T22:58:24.811Z"
-  },
-  {
-    "albumId": "3AztwxyKcHjKxWFLMzuP8D",
-    "title": "ERA SPAZIALE",
-    "artist": "Golden Years, Angelica",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c319cb8bb638003eed54738b",
-    "spotifyUrl": "https://open.spotify.com/album/3AztwxyKcHjKxWFLMzuP8D",
-    "playedAt": "2026-12-03T22:55:53.074Z"
-  },
-  {
-    "albumId": "5KsrpADyPgZQA4f67KmuGz",
-    "title": "INTERNET",
-    "artist": "Giuse The Lizia",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737e774a46632edec684142565",
-    "spotifyUrl": "https://open.spotify.com/album/5KsrpADyPgZQA4f67KmuGz",
-    "playedAt": "2026-12-03T22:53:34.763Z"
-  },
-  {
-    "albumId": "2TAIdL2zFKeZOhUEuAzyoF",
-    "title": "El Sitio de Siempre",
-    "artist": "\u00cd\u00f1igo Quintero",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27379c0923e46a4e87fa93d0de2",
-    "spotifyUrl": "https://open.spotify.com/album/2TAIdL2zFKeZOhUEuAzyoF",
-    "playedAt": "2026-12-03T22:50:26.415Z"
-  },
-  {
-    "albumId": "7arPTV1rzrBTdeTSmaE5eG",
-    "title": "Banzai (Lato blu)",
-    "artist": "Frah Quintale",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737a3ec828691870734dd9358d",
-    "spotifyUrl": "https://open.spotify.com/album/7arPTV1rzrBTdeTSmaE5eG",
-    "playedAt": "2026-12-03T22:45:25.398Z"
-  },
-  {
-    "albumId": "5jYoJOTfWYtRP0R7YcUJiC",
-    "title": "Ce lo chiede l'Europa",
-    "artist": "Dutch Nazari",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b9d15ef46d50144291690cc4",
-    "spotifyUrl": "https://open.spotify.com/album/5jYoJOTfWYtRP0R7YcUJiC",
-    "playedAt": "2026-12-03T22:41:50.901Z"
-  },
-  {
-    "albumId": "4QpLnSupGsuYYJYYoj29Q7",
-    "title": "TUTTA VITA",
-    "artist": "Olly, Enrico Nigiotti, Juli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739a9754efa9799615cf6045e9",
-    "spotifyUrl": "https://open.spotify.com/album/4QpLnSupGsuYYJYYoj29Q7",
-    "playedAt": "2026-12-03T22:38:48.699Z"
-  },
-  {
-    "albumId": "7qbzGRkW9CRRWGuOGA7Sq3",
-    "title": "IO NESSUNO",
-    "artist": "centomilacarie",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f15710574e8c00973b24cef2",
-    "spotifyUrl": "https://open.spotify.com/album/7qbzGRkW9CRRWGuOGA7Sq3",
-    "playedAt": "2026-12-03T21:54:00.008Z"
-  },
-  {
-    "albumId": "2nbjV1C5kjFsPQ7LThEaRi",
-    "title": "Belvedere",
-    "artist": "Galeffi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733316884e3878a12d182c2b0b",
-    "spotifyUrl": "https://open.spotify.com/album/2nbjV1C5kjFsPQ7LThEaRi",
-    "playedAt": "2026-12-03T21:51:13.804Z"
-  },
-  {
-    "albumId": "5E8onkjoxApLnPuCau0GbZ",
-    "title": "Biglietto di solo ritorno",
-    "artist": "Gio Evan",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ac90dfa36b7503621beb1d44",
-    "spotifyUrl": "https://open.spotify.com/album/5E8onkjoxApLnPuCau0GbZ",
-    "playedAt": "2026-12-03T21:47:31.304Z"
-  },
-  {
-    "albumId": "1E9NOme73mk7CW1EVItHg0",
-    "title": "Clash",
-    "artist": "MOBRICI",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f6e4e9d900c4e6e4d825bf88",
-    "spotifyUrl": "https://open.spotify.com/album/1E9NOme73mk7CW1EVItHg0",
-    "playedAt": "2026-12-03T21:44:17.509Z"
-  },
-  {
-    "albumId": "1nUcm1FiMWkZ2u2xT3FvoD",
-    "title": "il dolce ricordo della nostra disperata giovent\u00f9",
-    "artist": "faccianuvola",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739ffaee98c4eaf0f3838ad887",
-    "spotifyUrl": "https://open.spotify.com/album/1nUcm1FiMWkZ2u2xT3FvoD",
-    "playedAt": "2026-12-03T21:41:09.223Z"
-  },
-  {
-    "albumId": "4I7uuSfSkHKJjrr1vpu4mi",
-    "title": "Portamento",
-    "artist": "The Drums",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734c27d14a19e67dac23661031",
-    "spotifyUrl": "https://open.spotify.com/album/4I7uuSfSkHKJjrr1vpu4mi",
-    "playedAt": "2026-12-03T21:38:13.882Z"
-  },
-  {
-    "albumId": "25paSmOYSF03s81DCNqQn3",
-    "title": "Montgomery Ricky",
-    "artist": "Ricky Montgomery",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735d0b970342518ac22be8e844",
-    "spotifyUrl": "https://open.spotify.com/album/25paSmOYSF03s81DCNqQn3",
-    "playedAt": "2026-12-03T19:53:36.091Z"
-  },
-  {
-    "albumId": "5KMhB0I6zkGsDlZJDtSNgX",
-    "title": "Settebello",
-    "artist": "Galeffi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731d89551d5ad95a9151918b8e",
-    "spotifyUrl": "https://open.spotify.com/album/5KMhB0I6zkGsDlZJDtSNgX",
-    "playedAt": "2026-12-03T19:49:58.675Z"
-  },
-  {
-    "albumId": "2M7u83RMx2Ik19hRljAxbw",
-    "title": "MILLENNIUM BUG",
-    "artist": "PSICOLOGI, ARIETE",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b89f63c32fe6043a5e884ef4",
-    "spotifyUrl": "https://open.spotify.com/album/2M7u83RMx2Ik19hRljAxbw",
-    "playedAt": "2026-12-03T19:40:06.231Z"
-  },
-  {
-    "albumId": "25xh26FmCXPFgnCXLvTS5Q",
-    "title": "Infinito +1",
-    "artist": "Fulminacci",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735f57f9583b4b0f148cdfe274",
-    "spotifyUrl": "https://open.spotify.com/album/25xh26FmCXPFgnCXLvTS5Q",
-    "playedAt": "2026-12-03T19:36:59.730Z"
   }
 ]
