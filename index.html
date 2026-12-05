@@ -8,6 +8,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>
+.video-card {display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);align-items:start;gap:1rem}
+.video-card .video-cover {display:block;max-width:100%;margin:0}
+.video-card .video-cover img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:.45rem}
+@media (max-width:42rem) {.video-card {grid-template-columns:minmax(0,1fr);gap:.65rem}}
+</style>
 </head>
 <body>
 
@@ -26,7 +32,7 @@
         <p>MSc in Electronic Engineering, University of Padua<br>Pursuing an IC design specialization, spanning analog and digital circuits.</p>
         <div class="study-box">
           <p class="study-label">Currently studying</p>
-          <p class="study-text">Add what you're working on right now.</p>
+          <p class="study-text">I am pursuing a master's degree in Electronic Engineering at the University of Padua. This semester I am taking Radiofrequency Integrated Circuit Design and Integrated Circuits for Signal Processing. I am also studying digital electronics independently, with a focus on FPGA design and digital hardware, through books and research papers.</p>
         </div>
       </div>
     </div>
@@ -38,12 +44,23 @@
     </div>
     <div class="list">
       <div class="item">
-        <h3>Fully-Differential Current-Mirror OTA</h3>
-        <p>Sized a 130nm CMOS OTA in Cadence Virtuoso, reaching 1.0&nbsp;GHz gain-bandwidth and a 2.6&nbsp;mV offset voltage.</p>
+        <h3>Internship at Infineon Technologies</h3>
+        <p>Characterised a SEPIC-based DC-DC converter for an automotive lighting system and validated its switching behaviour on the bench.</p>
       </div>
       <div class="item">
-        <h3>Internship at Infineon Technologies</h3>
-        <p>Characterised a SEPIC-based DC-DC converter for an automotive lighting system, and extended its embedded firmware.</p>
+        <h3>Two-Input Switched-Capacitor Integrator</h3>
+        <p>Designed a discrete-time weighted integrator with two sampling branches and evaluated settling error in transient simulations.</p>
+        <a href="Switched_Capacitor_Integrator_Report.pdf" target="_blank" rel="noopener">View slides (PDF)</a>
+      </div>
+      <div class="item">
+        <h3>5 GHz Cascode Low-Noise Amplifier</h3>
+        <p>Co-designed an inductively degenerated cascode LNA in 130 nm CMOS. Schematic simulations yielded 17.33 dB gain and a 1.31 dB noise figure at 5 GHz.</p>
+        <a href="5GHz_Cascode_LNA_Report.pdf" target="_blank" rel="noopener">View report (PDF)</a>
+      </div>
+      <div class="item">
+        <h3>1 MHz Elliptic Low-Pass Filter</h3>
+        <p>Group design and simulation of a fourth-order elliptic low-pass filter using RC biquads, with a 1 MHz passband edge.</p>
+        <a href="Elliptic_Low_Pass_Filter_Slides.pdf" target="_blank" rel="noopener">View slides (PDF)</a>
       </div>
     </div>
 
@@ -53,15 +70,24 @@
       <button class="view-all" data-goto="news">view all →</button>
     </div>
     <div class="list">
-      <div class="item is-placeholder">
-        <h3>Something you read or watched</h3>
-        <p>A line on why it stuck with you.</p>
+      <div class="item">
+        <h3><a href="https://www.youtube.com/watch?v=wjZofJX0v4M&amp;t=1226s" target="_blank" rel="noopener">Transformers, the tech behind LLMs</a></h3>
+        <p>A visual walkthrough of how information moves through a transformer.</p>
       </div>
-      <div class="item is-placeholder">
-        <h3>Another one</h3>
-        <p>Same idea — keep it to a sentence.</p>
+      <div class="item">
+        <h3><a href="https://www.youtube.com/watch?v=aircAruvnKk&amp;t=913s" target="_blank" rel="noopener">But what is a neural network?</a></h3>
+        <p>An introduction to neurons, layers and the math that connects them.</p>
+      </div>
+      <div class="item">
+        <h3><a href="https://www.youtube.com/watch?v=l6ZcFa8pybE&amp;t=45s" target="_blank" rel="noopener">Is AI Hiding Its Full Power? With Geoffrey Hinton</a></h3>
+        <p>A conversation with Geoffrey Hinton about the capabilities and risks of AI.</p>
+      </div>
+      <div class="item">
+        <h3><a href="https://www.youtube.com/watch?v=L8HdlknRkA4&amp;t=1186s" target="_blank" rel="noopener">The Godfather of AI on the Risks That Worry Him Most</a></h3>
+        <p>Geoffrey Hinton discusses the AI risks he takes most seriously.</p>
       </div>
     </div>
+    <p class="cv-link"><a href="CV_Chris_Velja.pdf" target="_blank" rel="noopener">View my CV (PDF)</a></p>
   </section>
 
   <section class="page" id="page-project" hidden>
@@ -111,7 +137,7 @@
       <div class="item">
         <h3>Two-Input Switched-Capacitor Integrator</h3>
         <p>Designed a discrete-time weighted integrator with two sampling branches and evaluated settling error in transient simulations.</p>
-        <a href="Switched_Capacitor_Integrator_Report.pdf" target="_blank" rel="noopener">View report (PDF)</a>
+        <a href="Switched_Capacitor_Integrator_Report.pdf" target="_blank" rel="noopener">View slides (PDF)</a>
       </div>
     </div>
   </section>
@@ -120,12 +146,31 @@
     <h2 class="page-title">News</h2>
     <p class="page-sub">Videos, talks and things worth a watch</p>
     <div class="list">
+      <article class="item video-card">
+        <a class="video-cover" href="https://www.youtube.com/watch?v=wjZofJX0v4M&amp;t=1226s" target="_blank" rel="noopener" aria-label="Watch Transformers, the tech behind LLMs on YouTube"><img src="https://i.ytimg.com/vi/wjZofJX0v4M/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+        <div><h3>Transformers, the tech behind LLMs</h3><p>A visual walkthrough of how information moves through a transformer.</p><a href="https://www.youtube.com/watch?v=wjZofJX0v4M&amp;t=1226s" target="_blank" rel="noopener">Watch on YouTube &middot; 3Blue1Brown</a></div>
+      </article>
+      <article class="item video-card">
+        <a class="video-cover" href="https://www.youtube.com/watch?v=aircAruvnKk&amp;t=913s" target="_blank" rel="noopener" aria-label="Watch But what is a neural network? on YouTube"><img src="https://i.ytimg.com/vi/aircAruvnKk/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+        <div><h3>But what is a neural network?</h3><p>An introduction to neurons, layers and the math that connects them.</p><a href="https://www.youtube.com/watch?v=aircAruvnKk&amp;t=913s" target="_blank" rel="noopener">Watch on YouTube &middot; 3Blue1Brown</a></div>
+      </article>
+      <article class="item video-card">
+        <a class="video-cover" href="https://www.youtube.com/watch?v=l6ZcFa8pybE&amp;t=45s" target="_blank" rel="noopener" aria-label="Watch Is AI Hiding Its Full Power? With Geoffrey Hinton on YouTube"><img src="https://i.ytimg.com/vi/l6ZcFa8pybE/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+        <div><h3>Is AI Hiding Its Full Power? With Geoffrey Hinton</h3><p>A conversation with Geoffrey Hinton about the capabilities and risks of AI.</p><a href="https://www.youtube.com/watch?v=l6ZcFa8pybE&amp;t=45s" target="_blank" rel="noopener">Watch on YouTube &middot; StarTalk</a></div>
+      </article>
+      <article class="item video-card">
+        <a class="video-cover" href="https://www.youtube.com/watch?v=L8HdlknRkA4&amp;t=1186s" target="_blank" rel="noopener" aria-label="Watch The Godfather of AI on the Risks That Worry Him Most on YouTube"><img src="https://i.ytimg.com/vi/L8HdlknRkA4/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+        <div><h3>The Godfather of AI on the Risks That Worry Him Most</h3><p>Geoffrey Hinton discusses the AI risks he takes most seriously.</p><a href="https://www.youtube.com/watch?v=L8HdlknRkA4&amp;t=1186s" target="_blank" rel="noopener">Watch on YouTube &middot; TED</a></div>
+      </article>
+      <article class="item video-card">
+        <a class="video-cover" href="https://www.youtube.com/watch?v=zqzk43bSdDI" target="_blank" rel="noopener" aria-label="Watch We've been asking: What if AI solved the Riemann Hypothesis? on YouTube"><img src="https://i.ytimg.com/vi/zqzk43bSdDI/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
+        <div><h3>We've been asking: What if AI solved the Riemann Hypothesis?</h3><p>A discussion of AI in mathematical research and what it could mean for open problems.</p><a href="https://www.youtube.com/watch?v=zqzk43bSdDI" target="_blank" rel="noopener">Watch on YouTube</a></div>
+      </article>
       <div class="item">
         <h3>ISSCC 2026: NVIDIA &amp; Broadcom CPO, and more</h3>
         <p>SemiAnalysis's roundup of ISSCC 2026 — NVIDIA and Broadcom's co-packaged optics work, alongside HBM4, LPDDR6, and new die-to-die interconnect papers from Intel, TSMC, and Microsoft.</p>
         <a href="https://newsletter.semianalysis.com/p/isscc-2026-nvidia-and-broadcom-cpo" target="_blank" rel="noopener">Read it</a>
       </div>
-      <div class="item is-placeholder"><h3>Another one</h3><p>Same idea — keep it to a sentence.</p></div>
     </div>
   </section>
 
