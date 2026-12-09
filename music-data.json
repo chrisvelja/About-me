@@ -1,11 +1,235 @@
 [
   {
+    "albumId": "0ckS1bMEcLoTmjyoxzIYP6",
+    "title": "Galleggiare",
+    "artist": "Serena Brancale",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735795c91129f232d99ceacc6e",
+    "spotifyUrl": "https://open.spotify.com/album/0ckS1bMEcLoTmjyoxzIYP6",
+    "playedAt": "2026-12-09T09:03:50.712Z"
+  },
+  {
+    "albumId": "2K52HJlE1DOY5JgVMAr4Xz",
+    "title": "Maybe It's You",
+    "artist": "Hajaj",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ccfa8f8bc386b2bef41f6e79",
+    "spotifyUrl": "https://open.spotify.com/album/2K52HJlE1DOY5JgVMAr4Xz",
+    "playedAt": "2026-12-09T08:59:46.409Z"
+  },
+  {
+    "albumId": "57zt9SnKIX677FNMqb8ld5",
+    "title": "G O O D D A Y",
+    "artist": "Dali",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b783d690ef4413c390f1c650",
+    "spotifyUrl": "https://open.spotify.com/album/57zt9SnKIX677FNMqb8ld5",
+    "playedAt": "2026-12-09T08:56:19.110Z"
+  },
+  {
+    "albumId": "4cbPKbOL44gO5thTS0Tm7H",
+    "title": "BD Music Presents Louis Armstrong",
+    "artist": "Louis Armstrong",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27314d3e87edcee8ca6d1029cd0",
+    "spotifyUrl": "https://open.spotify.com/album/4cbPKbOL44gO5thTS0Tm7H",
+    "playedAt": "2026-12-09T08:53:15.467Z"
+  },
+  {
+    "albumId": "1rEYwOdpVc2W39d0uxf0va",
+    "title": "Mr. Soul",
+    "artist": "Sam Cooke",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732f792d063e8bfe5058e19922",
+    "spotifyUrl": "https://open.spotify.com/album/1rEYwOdpVc2W39d0uxf0va",
+    "playedAt": "2026-12-09T08:49:42.908Z"
+  },
+  {
+    "albumId": "54HzLTohLottYBCmkjD41S",
+    "title": "INDI",
+    "artist": "Gazzelle",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737a79cc9950e69ca73c044f61",
+    "spotifyUrl": "https://open.spotify.com/album/54HzLTohLottYBCmkjD41S",
+    "playedAt": "2026-12-09T08:42:15.305Z"
+  },
+  {
+    "albumId": "08SB1CgIS0yVIH7ZV99I6f",
+    "title": "TUTTA VITA (SEMPRE)",
+    "artist": "Olly, Juli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736752cb3279906514dd04c8aa",
+    "spotifyUrl": "https://open.spotify.com/album/08SB1CgIS0yVIH7ZV99I6f",
+    "playedAt": "2026-12-09T08:38:43.009Z"
+  },
+  {
+    "albumId": "1lXY618HWkwYKJWBRYR4MK",
+    "title": "More Life",
+    "artist": "Drake",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734f0fd9dad63977146e685700",
+    "spotifyUrl": "https://open.spotify.com/album/1lXY618HWkwYKJWBRYR4MK",
+    "playedAt": "2026-12-09T08:35:26.507Z"
+  },
+  {
+    "albumId": "3WFTGIO6E3Xh4paEOBY9OU",
+    "title": "808s & Heartbreak",
+    "artist": "Kanye West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273346d77e155d854735410ed18",
+    "spotifyUrl": "https://open.spotify.com/album/3WFTGIO6E3Xh4paEOBY9OU",
+    "playedAt": "2026-12-09T08:30:27.110Z"
+  },
+  {
+    "albumId": "3ADELRoZ4I8WLE7clLU7La",
+    "title": "O",
+    "artist": "Damien Rice",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c0b805ad0350a581017bf74d",
+    "spotifyUrl": "https://open.spotify.com/album/3ADELRoZ4I8WLE7clLU7La",
+    "playedAt": "2026-12-09T08:26:55.605Z"
+  },
+  {
+    "albumId": "0XZk3coJHXIQnpj1J7R3FD",
+    "title": "Parole in circolo",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736c9f1cb08e75acaf6853b06f",
+    "spotifyUrl": "https://open.spotify.com/album/0XZk3coJHXIQnpj1J7R3FD",
+    "playedAt": "2026-12-09T08:18:13.046Z"
+  },
+  {
+    "albumId": "1kTlYbs28MXw7hwO0NLYif",
+    "title": "Encore (Deluxe Version)",
+    "artist": "Eminem",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731bec21e57fff76db49e15a70",
+    "spotifyUrl": "https://open.spotify.com/album/1kTlYbs28MXw7hwO0NLYif",
+    "playedAt": "2026-12-09T08:14:10.944Z"
+  },
+  {
+    "albumId": "2ClZ9xWAYg1BH8zkR96dJo",
+    "title": "USB",
+    "artist": "Fred again.., BIA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
+    "spotifyUrl": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo",
+    "playedAt": "2026-12-09T08:09:59.650Z"
+  },
+  {
+    "albumId": "0lEwP61rmUmXbvskEQuTgM",
+    "title": "Polvere",
+    "artist": "Olly, Juli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f7797c96ff488b17cd667122",
+    "spotifyUrl": "https://open.spotify.com/album/0lEwP61rmUmXbvskEQuTgM",
+    "playedAt": "2026-12-09T08:07:07.346Z"
+  },
+  {
+    "albumId": "7zPSn1s2DdZVLTLCRi9zFz",
+    "title": "Baby Don't Cry",
+    "artist": "NASKA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738cb62291a62d50c71234241b",
+    "spotifyUrl": "https://open.spotify.com/album/7zPSn1s2DdZVLTLCRi9zFz",
+    "playedAt": "2026-12-09T08:04:20.048Z"
+  },
+  {
+    "albumId": "1ZH5g1RDq3GY1OvyD0w0s2",
+    "title": "Combat Rock (Remastered)",
+    "artist": "The Clash",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273280b72ca76b4734debfc190e",
+    "spotifyUrl": "https://open.spotify.com/album/1ZH5g1RDq3GY1OvyD0w0s2",
+    "playedAt": "2026-12-09T08:01:14.725Z"
+  },
+  {
+    "albumId": "3GIj6ZdQw2XLkMspCJVsG8",
+    "title": "Sal rosa",
+    "artist": "LATIN MAFIA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e4d260b37299107b0b94dd36",
+    "spotifyUrl": "https://open.spotify.com/album/3GIj6ZdQw2XLkMspCJVsG8",
+    "playedAt": "2026-12-09T07:57:42.955Z"
+  },
+  {
+    "albumId": "6X1x82kppWZmDzlXXK3y3q",
+    "title": "Take Care (Deluxe)",
+    "artist": "Drake",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c7ea04a9b455e3f68ef82550",
+    "spotifyUrl": "https://open.spotify.com/album/6X1x82kppWZmDzlXXK3y3q",
+    "playedAt": "2026-12-09T07:40:46.201Z"
+  },
+  {
+    "albumId": "3arNdjotCvtiiLFfjKngMc",
+    "title": "AT.LONG.LAST.A$AP",
+    "artist": "A$AP Rocky, Rod Stewart, Miguel, Mark Ronson",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27349efdc44d0733042f8b99d57",
+    "spotifyUrl": "https://open.spotify.com/album/3arNdjotCvtiiLFfjKngMc",
+    "playedAt": "2026-12-09T07:36:49.614Z"
+  },
+  {
+    "albumId": "5JjnoGJyOxfSZUZtk2rRwZ",
+    "title": "Not Like Us",
+    "artist": "Kendrick Lamar",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731ea0c62b2339cbf493a999ad",
+    "spotifyUrl": "https://open.spotify.com/album/5JjnoGJyOxfSZUZtk2rRwZ",
+    "playedAt": "2026-12-09T07:32:28.167Z"
+  },
+  {
+    "albumId": "0hvT3yIEysuuvkK73vgdcW",
+    "title": "GNX",
+    "artist": "Kendrick Lamar",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e2a0a166493a2bde5480a420",
+    "spotifyUrl": "https://open.spotify.com/album/0hvT3yIEysuuvkK73vgdcW",
+    "playedAt": "2026-12-09T07:27:39.932Z"
+  },
+  {
+    "albumId": "2Ek1q2haOnxVqhvVKqMvJe",
+    "title": "ye",
+    "artist": "Kanye West, PARTYNEXTDOOR",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730cd942c1a864afa4e92d04f2",
+    "spotifyUrl": "https://open.spotify.com/album/2Ek1q2haOnxVqhvVKqMvJe",
+    "playedAt": "2026-12-09T07:17:33.357Z"
+  },
+  {
+    "albumId": "0w1dwXfG5z6Xjjgj524JkD",
+    "title": "Justice",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736036cfd2a718036fc523855f",
+    "spotifyUrl": "https://open.spotify.com/album/0w1dwXfG5z6Xjjgj524JkD",
+    "playedAt": "2026-12-09T07:13:01.530Z"
+  },
+  {
+    "albumId": "5dGWwsZ9iB2Xc3UKR0gif2",
+    "title": "Justice",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e6f407c7f3a0ec98845e4431",
+    "spotifyUrl": "https://open.spotify.com/album/5dGWwsZ9iB2Xc3UKR0gif2",
+    "playedAt": "2026-12-09T07:10:27.861Z"
+  },
+  {
+    "albumId": "6pwuKxMUkNg673KETsXPUV",
+    "title": "KIDS SEE GHOSTS",
+    "artist": "KIDS SEE GHOSTS",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273013c00ee367dd85396f79c82",
+    "spotifyUrl": "https://open.spotify.com/album/6pwuKxMUkNg673KETsXPUV",
+    "playedAt": "2026-12-09T07:07:54.106Z"
+  },
+  {
+    "albumId": "168CdR21lfn0TTyw1Pkdcm",
+    "title": "Fireworks & Rollerblades",
+    "artist": "Benson Boone",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273831949037a1db10b87b005fa",
+    "spotifyUrl": "https://open.spotify.com/album/168CdR21lfn0TTyw1Pkdcm",
+    "playedAt": "2026-12-09T07:05:33.131Z"
+  },
+  {
+    "albumId": "7w19PFbxAjwZ7UVNp9z0uT",
+    "title": "18 Months",
+    "artist": "Calvin Harris, Florence Welch",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273dcef905cb144d4867119850b",
+    "spotifyUrl": "https://open.spotify.com/album/7w19PFbxAjwZ7UVNp9z0uT",
+    "playedAt": "2026-12-09T07:01:55.555Z"
+  },
+  {
     "albumId": "5I0Wf7lRLZArM1K2uQ1AEA",
     "title": "St. Elsewhere",
     "artist": "Gnarls Barkley, CeeLo Green, Danger Mouse",
     "cover": "https://i.scdn.co/image/ab67616d0000b273ceb0b3423d21e3da43c58b0b",
     "spotifyUrl": "https://open.spotify.com/album/5I0Wf7lRLZArM1K2uQ1AEA",
     "playedAt": "2026-12-08T21:18:17.905Z"
+  },
+  {
+    "albumId": "2bhYZTFBsnB3IXItHQBmUV",
+    "title": "Random Access Memories",
+    "artist": "Daft Punk, Pharrell Williams",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734d22198f946d9b32f25fc263",
+    "spotifyUrl": "https://open.spotify.com/album/2bhYZTFBsnB3IXItHQBmUV",
+    "playedAt": "2026-12-08T21:15:19.486Z"
   },
   {
     "albumId": "716fnrS2qXChPC3J2X73pK",
@@ -22,6 +246,14 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2730bd44f5ff9ecc99f7770acc5",
     "spotifyUrl": "https://open.spotify.com/album/1dgbFU08pXJXZhGPlybdMX",
     "playedAt": "2026-12-08T21:04:20.463Z"
+  },
+  {
+    "albumId": "2noRn2Aes5aoNVsU6iWThc",
+    "title": "Discovery",
+    "artist": "Daft Punk",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
+    "spotifyUrl": "https://open.spotify.com/album/2noRn2Aes5aoNVsU6iWThc",
+    "playedAt": "2026-12-08T20:59:35.535Z"
   },
   {
     "albumId": "2iOJEUCKJaYseov1qA8ot8",
@@ -104,12 +336,28 @@
     "playedAt": "2026-12-08T19:13:56.391Z"
   },
   {
+    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
+    "title": "La La Land (Original Motion Picture Soundtrack)",
+    "artist": "Justin Hurwitz",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
+    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
+    "playedAt": "2026-12-08T19:11:31.983Z"
+  },
+  {
     "albumId": "4Z1qtLN27lY8ot9UhlXGWr",
     "title": "NOSTALGIA \uff5ePIANO STORIES III\uff5e",
     "artist": "Joe Hisaishi, Orchestra Citt\u00e0 di Ferrara",
     "cover": "https://i.scdn.co/image/ab67616d0000b273f8e32d7abfc9d2762cb990d9",
     "spotifyUrl": "https://open.spotify.com/album/4Z1qtLN27lY8ot9UhlXGWr",
     "playedAt": "2026-12-08T19:09:53.483Z"
+  },
+  {
+    "albumId": "39iOsfOrW1UpE3dbdFPl0F",
+    "title": "1996",
+    "artist": "Ryuichi Sakamoto, Jaques Morelenbaum, David Nadien",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273746838c9fe49bb45e59cf6c2",
+    "spotifyUrl": "https://open.spotify.com/album/39iOsfOrW1UpE3dbdFPl0F",
+    "playedAt": "2026-12-08T19:06:18.998Z"
   },
   {
     "albumId": "5lVqgXqdoIH3W1wUM2hzPx",
@@ -128,259 +376,11 @@
     "playedAt": "2026-12-08T18:51:55.288Z"
   },
   {
-    "albumId": "7oz5lBGV3tw3mJiJEW43bk",
-    "title": "Once Upon a Time",
-    "artist": "Austin Farwell",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273509667ff08b22fa5866c8e6b",
-    "spotifyUrl": "https://open.spotify.com/album/7oz5lBGV3tw3mJiJEW43bk",
-    "playedAt": "2026-12-08T18:43:47.999Z"
-  },
-  {
-    "albumId": "7nMexBA71PdwPnfqS5Yji5",
-    "title": "Coco (Original Motion Picture Soundtrack)",
-    "artist": "Gael Garcia Bernal, Gabriella Flores, Libertad Garc\u00eda Fonzi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731f062b7159e8f230120512bf",
-    "spotifyUrl": "https://open.spotify.com/album/7nMexBA71PdwPnfqS5Yji5",
-    "playedAt": "2026-12-08T18:42:14.895Z"
-  },
-  {
-    "albumId": "2W2w7Xf38aI1b22lBnjQ4I",
-    "title": "Waltz No. 1, Op. 6 \"Collapse\"",
-    "artist": "Hikaru Shirosu",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273001b795d7fc1570afb4004c8",
-    "spotifyUrl": "https://open.spotify.com/album/2W2w7Xf38aI1b22lBnjQ4I",
-    "playedAt": "2026-12-08T18:39:24.205Z"
-  },
-  {
-    "albumId": "3FYw3E91lodtBsMKvpD8rm",
-    "title": "Stravinsky: Le Sacre du printemps",
-    "artist": "Valeria Szerv\u00e1nszky, Ronald Cavaye",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273361728024eb93b9a9181865c",
-    "spotifyUrl": "https://open.spotify.com/album/3FYw3E91lodtBsMKvpD8rm",
-    "playedAt": "2026-12-08T18:32:49.029Z"
-  },
-  {
-    "albumId": "5fqlZFKYqvkIe2jdDGt2nl",
-    "title": "Howl's Moving Castle Soundtrack",
-    "artist": "Joe Hisaishi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27362c1f3370811c52ae2d26d24",
-    "spotifyUrl": "https://open.spotify.com/album/5fqlZFKYqvkIe2jdDGt2nl",
-    "playedAt": "2026-12-08T18:29:47.934Z"
-  },
-  {
-    "albumId": "39iOsfOrW1UpE3dbdFPl0F",
-    "title": "1996",
-    "artist": "Ryuichi Sakamoto, Jaques Morelenbaum, Everton Nelson",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273746838c9fe49bb45e59cf6c2",
-    "spotifyUrl": "https://open.spotify.com/album/39iOsfOrW1UpE3dbdFPl0F",
-    "playedAt": "2026-12-08T18:26:48.932Z"
-  },
-  {
-    "albumId": "5DcmQCG3tFLsZTISzdgQWw",
-    "title": "Howl's Moving Castle Theme",
-    "artist": "Kyle Landry",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273bc9baf3b5bdfdc215df5b1ce",
-    "spotifyUrl": "https://open.spotify.com/album/5DcmQCG3tFLsZTISzdgQWw",
-    "playedAt": "2026-12-08T18:22:02.013Z"
-  },
-  {
-    "albumId": "2QcR30aomSSVvF46Qmw3Pp",
-    "title": "City Lights",
-    "artist": "Austin Farwell",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735f0e759bfbf31df0498ec1a7",
-    "spotifyUrl": "https://open.spotify.com/album/2QcR30aomSSVvF46Qmw3Pp",
-    "playedAt": "2026-12-08T18:07:32.935Z"
-  },
-  {
-    "albumId": "2RIG29bd8zdq0TtHHTLZdV",
-    "title": "Succession: Season 4 (HBO Original Series Soundtrack)",
-    "artist": "Nicholas Britell",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736f85ddf6fbb47ddecd32b7ae",
-    "spotifyUrl": "https://open.spotify.com/album/2RIG29bd8zdq0TtHHTLZdV",
-    "playedAt": "2026-12-08T18:05:30.639Z"
-  },
-  {
-    "albumId": "0yMK2X6A0ll8nZsJyvWDMh",
-    "title": "Illegal Medley",
-    "artist": "Andy Morris",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fea20f7c10c2f55b8d8d8822",
-    "spotifyUrl": "https://open.spotify.com/album/0yMK2X6A0ll8nZsJyvWDMh",
-    "playedAt": "2026-12-08T18:03:01.642Z"
-  },
-  {
-    "albumId": "4wYnxAh8CkOC63Xt6eWxyk",
-    "title": "The Chillest Disney, Vol. 3",
-    "artist": "The Chillest",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e028256b93b11132c77362ae",
-    "spotifyUrl": "https://open.spotify.com/album/4wYnxAh8CkOC63Xt6eWxyk",
-    "playedAt": "2026-12-08T17:55:35.451Z"
-  },
-  {
-    "albumId": "4YEcBQolBNrsFj7xsqaZnc",
-    "title": "Instrumental Piano Songs (From the Film \"La La Land\")",
-    "artist": "The O'Neill Brothers Group",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27374cc97cfd8f09f99544a1900",
-    "spotifyUrl": "https://open.spotify.com/album/4YEcBQolBNrsFj7xsqaZnc",
-    "playedAt": "2026-12-08T17:53:29.104Z"
-  },
-  {
-    "albumId": "0nQJa9mRvan1HnkwbYuxAN",
-    "title": "La La Land (Original Motion Picture Score)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739387dbc2b28a455d6995d1ff",
-    "spotifyUrl": "https://open.spotify.com/album/0nQJa9mRvan1HnkwbYuxAN",
-    "playedAt": "2026-12-08T17:51:03.710Z"
-  },
-  {
     "albumId": "6ZZ78icgD922OzXWDKfK8p",
     "title": "Plays Disney Movie Favourites",
     "artist": "Royal Philharmonic Orchestra",
     "cover": "https://i.scdn.co/image/ab67616d0000b273435b5b59874d87c2c1fa7fa3",
     "spotifyUrl": "https://open.spotify.com/album/6ZZ78icgD922OzXWDKfK8p",
-    "playedAt": "2026-12-08T17:49:28.504Z"
-  },
-  {
-    "albumId": "561qUZZO6f2sILHUMlXmlM",
-    "title": "A Symphonic Celebration - Music from the Studio Ghibli Films of Hayao Miyazaki",
-    "artist": "Joe Hisaishi, Royal Philharmonic Orchestra",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2738d4306c0878768bf296a39ed",
-    "spotifyUrl": "https://open.spotify.com/album/561qUZZO6f2sILHUMlXmlM",
-    "playedAt": "2026-12-08T17:44:58.797Z"
-  },
-  {
-    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
-    "title": "La La Land (Original Motion Picture Soundtrack)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
-    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
-    "playedAt": "2026-12-08T16:50:29.573Z"
-  },
-  {
-    "albumId": "2bhYZTFBsnB3IXItHQBmUV",
-    "title": "Random Access Memories",
-    "artist": "Daft Punk, Pharrell Williams, Nile Rodgers",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734d22198f946d9b32f25fc263",
-    "spotifyUrl": "https://open.spotify.com/album/2bhYZTFBsnB3IXItHQBmUV",
-    "playedAt": "2026-12-08T16:39:59.627Z"
-  },
-  {
-    "albumId": "2noRn2Aes5aoNVsU6iWThc",
-    "title": "Discovery",
-    "artist": "Daft Punk",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
-    "spotifyUrl": "https://open.spotify.com/album/2noRn2Aes5aoNVsU6iWThc",
-    "playedAt": "2026-12-08T15:09:03.208Z"
-  },
-  {
-    "albumId": "5LW86tpsOlcj7flAeJSvBT",
-    "title": "Siento que merezco m\u00e1s",
-    "artist": "LATIN MAFIA",
-    "cover": "https://i.scdn.co/image/ab6742d3000053b76879a2d3da5da2bd90055d68",
-    "spotifyUrl": "https://open.spotify.com/album/5LW86tpsOlcj7flAeJSvBT",
-    "playedAt": "2026-12-08T15:03:33.030Z"
-  },
-  {
-    "albumId": "67Evm6gPc9wFSUf1aXOrKO",
-    "title": "The World We Knew",
-    "artist": "Frank Sinatra",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733e2331ff09f59ea3c87fe5d6",
-    "spotifyUrl": "https://open.spotify.com/album/67Evm6gPc9wFSUf1aXOrKO",
-    "playedAt": "2026-12-08T15:03:33.030Z"
-  },
-  {
-    "albumId": "7gsWAHLeT0w7es6FofOXk1",
-    "title": "The Life Of Pablo",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732a7db835b912dc5014bd37f4",
-    "spotifyUrl": "https://open.spotify.com/album/7gsWAHLeT0w7es6FofOXk1",
-    "playedAt": "2026-12-08T10:50:28.923Z"
-  },
-  {
-    "albumId": "4MmmI8sqP83TZzmg0AyTae",
-    "title": "Diari Aperti",
-    "artist": "Elisa",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fff9bc2822b4dc258861b37d",
-    "spotifyUrl": "https://open.spotify.com/album/4MmmI8sqP83TZzmg0AyTae",
-    "playedAt": "2026-12-08T08:58:27.308Z"
-  },
-  {
-    "albumId": "7vbBdE3nPIuSsSMOMnNgCY",
-    "title": "Qui dove il mare luccica",
-    "artist": "Lucio Dalla",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273783955fc9c384e3ed4ab7754",
-    "spotifyUrl": "https://open.spotify.com/album/7vbBdE3nPIuSsSMOMnNgCY",
-    "playedAt": "2026-12-08T08:54:31.619Z"
-  },
-  {
-    "albumId": "2g4M3CgWB7pSaIDZY1oJzH",
-    "title": "L'Alba",
-    "artist": "Riccardo Cocciante",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730679a2cb90e866cc851e0806",
-    "spotifyUrl": "https://open.spotify.com/album/2g4M3CgWB7pSaIDZY1oJzH",
-    "playedAt": "2026-12-08T08:51:19.353Z"
-  },
-  {
-    "albumId": "04v8KIBvsyz6OTvSSrBhkI",
-    "title": "SINCERO!",
-    "artist": "Rare\u0219, Giovanni Truppi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a934941a7276c5b72375b88e",
-    "spotifyUrl": "https://open.spotify.com/album/04v8KIBvsyz6OTvSSrBhkI",
-    "playedAt": "2026-12-08T08:47:06.421Z"
-  },
-  {
-    "albumId": "02xql8IanVhp8rssBuxqob",
-    "title": "Amami tour (Live)",
-    "artist": "Arisa",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739a4c6b9318dd970c6cb2cc06",
-    "spotifyUrl": "https://open.spotify.com/album/02xql8IanVhp8rssBuxqob",
-    "playedAt": "2026-12-08T08:42:55.461Z"
-  },
-  {
-    "albumId": "0idasMxjLcTfRitXmkvJ93",
-    "title": "CALCINACCI",
-    "artist": "Fulminacci",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ff26d9e6888e0a1ab315aa6a",
-    "spotifyUrl": "https://open.spotify.com/album/0idasMxjLcTfRitXmkvJ93",
-    "playedAt": "2026-12-08T08:38:57.745Z"
-  },
-  {
-    "albumId": "2wKrL868wnvuk49qdMnl4S",
-    "title": "Appunti di un lungo viaggio",
-    "artist": "Gino Paoli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27319fb7ce955f4a9d1cb3b0c43",
-    "spotifyUrl": "https://open.spotify.com/album/2wKrL868wnvuk49qdMnl4S",
-    "playedAt": "2026-12-08T08:36:02.854Z"
-  },
-  {
-    "albumId": "4mZ1qdi8t1Sd8fnvH0Qlc4",
-    "title": "Un errore di distrazione (Tratto dal film \u201cL\u2019ospite\u201d)",
-    "artist": "Brunori Sas",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d839049da9437f6c537fb7bf",
-    "spotifyUrl": "https://open.spotify.com/album/4mZ1qdi8t1Sd8fnvH0Qlc4",
-    "playedAt": "2026-12-08T01:22:03.457Z"
-  },
-  {
-    "albumId": "5nLXk0H01izgaHQZtd68lv",
-    "title": "Unica",
-    "artist": "Ornella Vanoni",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e046306adcc8f7ac1307340e",
-    "spotifyUrl": "https://open.spotify.com/album/5nLXk0H01izgaHQZtd68lv",
-    "playedAt": "2026-12-08T00:52:32.417Z"
-  },
-  {
-    "albumId": "3FC5lAj15I7hYFEMVui16W",
-    "title": "Canzoni Eterne (Remastered)",
-    "artist": "Gino Paoli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2738884c46c54b5cbdf139cf373",
-    "spotifyUrl": "https://open.spotify.com/album/3FC5lAj15I7hYFEMVui16W",
-    "playedAt": "2026-12-08T00:48:47.892Z"
-  },
-  {
-    "albumId": "65oa7Z2Ooy7F77H3VK34VS",
-    "title": "CALMA 22",
-    "artist": "43.Nove",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273aa9da00d4263de6354970297",
-    "spotifyUrl": "https://open.spotify.com/album/65oa7Z2Ooy7F77H3VK34VS",
-    "playedAt": "2026-12-08T00:27:25.433Z"
+    "playedAt": "2026-12-08T18:48:19.792Z"
   }
 ]
