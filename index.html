@@ -43,11 +43,16 @@
       <h2>Projects</h2>
       <button class="view-all" data-goto="project">view all →</button>
     </div>
+    <h3 class="subsection-title">Internships</h3>
     <div class="list">
       <div class="item">
         <h3>Internship at Infineon Technologies</h3>
         <p>Characterised a SEPIC-based DC-DC converter for an automotive lighting system and validated its switching behaviour on the bench.</p>
       </div>
+    </div>
+
+    <h3 class="subsection-title">Academic Projects</h3>
+    <div class="list">
       <div class="item">
         <h3>Two-Input Switched-Capacitor Integrator</h3>
         <p>Designed a discrete-time weighted integrator with two sampling branches and evaluated settling error in transient simulations.</p>
@@ -62,6 +67,11 @@
         <h3>1 MHz Elliptic Low-Pass Filter</h3>
         <p>Group design and simulation of a fourth-order elliptic low-pass filter using RC biquads, with a 1 MHz passband edge.</p>
         <a href="Elliptic_Low_Pass_Filter_Slides.pdf" target="_blank" rel="noopener">View slides (PDF)</a>
+      </div>
+      <div class="item">
+        <h3>Low-Voltage Bandgap Voltage Reference</h3>
+        <p>Designed and calibrated an LV-BGR to 799.8&nbsp;mV, tuning its resistors to bring the temperature coefficient down to about 5.8&nbsp;ppm/°C.</p>
+        <a href="04_Low_Voltage_Bandgap_Reference.pdf" target="_blank" rel="noopener">View PDF</a>
       </div>
     </div>
 
@@ -144,8 +154,33 @@
 
   <section class="page" id="page-news" hidden>
     <h2 class="page-title">News</h2>
-    <p class="page-sub">Videos, talks and things worth a watch</p>
+    <p class="page-sub">Papers, technical guides, videos and talks</p>
     <div class="list">
+      <article class="item">
+        <h3>AccelFlow: Orchestrating an On-Package Ensemble of Fine-Grained Accelerators for Microservices</h3>
+        <p>For short tasks, handing work from one accelerator to the next can take longer than the work itself. AccelFlow lets accelerators choose the next step and pass data directly, without involving the CPU at every handoff.</p>
+        <a href="https://jovans2.github.io/files/accelflow_hpca_2026.pdf" target="_blank" rel="noopener">Read the paper (PDF)</a>
+      </article>
+      <article class="item">
+        <h3>Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</h3>
+        <p>Mooncake assigns prompt processing and token generation to separate workers. Its scheduler weighs how much of the prompt each worker has already cached against the time spent waiting or moving data.</p>
+        <a href="https://arxiv.org/abs/2407.00079" target="_blank" rel="noopener">Read the paper on arXiv</a>
+      </article>
+      <article class="item">
+        <h3>LMCache: An Efficient KV Cache Layer for Enterprise-Scale LLM Inference</h3>
+        <p>When several questions start with the same long document, a model can reuse the work it did on the first request. LMCache stores the key and value tensors in memory, on disk or across machines so later requests can retrieve them.</p>
+        <a href="https://arxiv.org/abs/2510.09665" target="_blank" rel="noopener">Read the paper on arXiv</a>
+      </article>
+      <article class="item">
+        <h3>vLLM: Context Parallel Deployment</h3>
+        <p>How multiple GPUs handle one long context. During prefill, they can share the work of processing the prompt. During decoding, they can split the KV cache to avoid storing duplicate copies.</p>
+        <a href="https://docs.vllm.ai/en/stable/serving/context_parallel_deployment/" target="_blank" rel="noopener">Read the vLLM deployment guide</a>
+      </article>
+      <article class="item">
+        <h3>Continuum: Efficient and Robust Multi-Turn LLM Agent Scheduling with KV Cache Time-to-Live</h3>
+        <p>While a coding agent waits for tests to finish, how long should its KV cache stay on the GPU? Continuum temporarily reserves cache space and gives returning agents scheduling priority so they can resume sooner.</p>
+        <a href="https://arxiv.org/abs/2511.02230" target="_blank" rel="noopener">Read the paper on arXiv</a>
+      </article>
       <article class="item video-card">
         <a class="video-cover" href="https://www.youtube.com/watch?v=wjZofJX0v4M&amp;t=1226s" target="_blank" rel="noopener" aria-label="Watch Transformers, the tech behind LLMs on YouTube"><img src="https://i.ytimg.com/vi/wjZofJX0v4M/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>
         <div><h3>Transformers, the tech behind LLMs</h3><p>A visual walkthrough of how information moves through a transformer.</p><a href="https://www.youtube.com/watch?v=wjZofJX0v4M&amp;t=1226s" target="_blank" rel="noopener">Watch on YouTube &middot; 3Blue1Brown</a></div>
