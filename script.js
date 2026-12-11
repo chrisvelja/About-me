@@ -89,112 +89,208 @@
     return diff + ' days ago';
   }
 
-  function vinylCardSize(){ return Math.max(140, Math.min(200, window.innerWidth * 0.17)); }
-  function discPopSize(){ return Math.max(155, Math.min(230, window.innerWidth * 0.2)); }
-  var positionRatios = [
-    {x:0, y:-0.34, r:-3, s:1.08},
-    {x:0.68, y:0.20, r:6, s:0.96},
-    {x:0, y:0.68, r:-5, s:0.94},
-    {x:-0.68, y:0.20, r:5, s:0.96}
-  ];
-  var albums = [], groups = [], groupIndex = 0, detailIndex = 0;
-  var vTrack = document.getElementById('vinyl-track');
-  var vStage = document.querySelector('.vinyl-stage');
-  var dayLabelEl = document.getElementById('music-day-label');
-  var vDetail = document.getElementById('vinyl-detail');
+  const byId = id => document.getElementById(id);
+  const shelf = byId('music-shelf');
+  const grid = byId('vinyl-track');
+  const stage = grid.parentElement;
+  const dialog = byId('vinyl-detail');
+  const detailArt = byId('vinyl-disc-pop');
+  const closeButton = byId('vinyl-back');
+  const shelfPrev = byId('shelf-prev');
+  const shelfNext = byId('shelf-next');
+  const albumPrev = byId('album-prev');
+  const albumNext = byId('album-next');
+  const trackList = byId('played-tracks');
+  const groupSize = 4;
+  let albums = [];
+  const songsByAlbum = new Map();
+  let groupIndex = 0;
+  let detailIndex = 0;
+  let closing = false;
+  let coverAnimation;
+  let infoAnimation;
 
-  function setupLiveAlbums(items){
-    albums = items;
-    groups = [];
-    for(var i = 0; i < albums.length; i += 4){
-      var idxs = [];
-      for(var j = i; j < Math.min(i + 4, albums.length); j++) idxs.push(j);
-      groups.push({label: albums[i].dayLabel, indices: idxs});
-    }
-    groupIndex = 0;
+  function setCover(element, album) {
+    element.style.backgroundImage = album.cover ? 'url(' + JSON.stringify(album.cover) + ')' : '';
   }
-  function renderCluster(){
-    vTrack.style.opacity = '0';
-    setTimeout(function(){
-      vTrack.innerHTML = '';
-      var grp = groups[groupIndex];
-      dayLabelEl.textContent = grp.label;
-      var size = vinylCardSize();
-      vStage.style.height = Math.round(size * 2.1) + 'px';
-      grp.indices.forEach(function(flatIdx, pos){
-        var p = positionRatios[pos] || positionRatios[positionRatios.length - 1];
-        var a = albums[flatIdx];
-        var el = document.createElement('div');
-        el.className = 'vinyl-card';
-        el.style.width = size + 'px';
-        el.style.height = size + 'px';
-        if(a.cover){ el.style.backgroundImage = "url('" + a.cover + "')"; el.style.backgroundSize = 'cover'; el.style.backgroundPosition = 'center'; }
-        else { el.style.background = 'linear-gradient(135deg,var(--accent),#7C8A6E)'; el.innerHTML = '<span class="cover-label">' + a.title + '</span>'; }
-        el.style.transform = 'translate(-50%,-50%) translate(' + (p.x * size) + 'px,' + (p.y * size) + 'px) rotate(' + p.r + 'deg) scale(' + p.s + ')';
-        el.style.zIndex = String(10 - pos);
-        el.addEventListener('click', function(){ if(vStage.wasDragged()) return; openDetail(flatIdx); });
-        vTrack.appendChild(el);
+
+  function shelfButton(index) {
+    return grid.querySelector('[data-album-index="' + index + '"]');
+  }
+
+  function renderShelf() {
+    const start = groupIndex * groupSize;
+    grid.replaceChildren();
+    byId('music-day-label').textContent = dayLabelFor(albums[start].playedAt);
+    shelfPrev.disabled = groupIndex === 0;
+    shelfNext.disabled = start + groupSize >= albums.length;
+    albums.slice(start, start + groupSize).forEach((album, offset) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'album-tile';
+      button.dataset.albumIndex = start + offset;
+      button.setAttribute('aria-haspopup', 'dialog');
+      const cover = document.createElement('span');
+      cover.className = 'album-thumbnail';
+      setCover(cover, album);
+      const title = document.createElement('span');
+      title.className = 'album-name';
+      title.textContent = album.title;
+      const artist = document.createElement('span');
+      artist.className = 'album-by';
+      artist.textContent = album.artist;
+      button.append(cover, title, artist);
+      button.addEventListener('click', event => {
+        if (event.detail === 0 || !stage.wasDragged()) openAlbum(start + offset, cover);
       });
-      vTrack.style.opacity = '1';
-    }, 140);
+      grid.appendChild(button);
+    });
   }
-  addSwipe(vStage, function(){ if(groupIndex > 0){ groupIndex--; renderCluster(); } }, function(){ if(groupIndex < groups.length - 1){ groupIndex++; renderCluster(); } });
 
-  function fillDetail(){
-    var a = albums[detailIndex];
-    document.getElementById('vinyl-played').textContent = 'Played ' + a.dayLabel.toLowerCase();
-    document.getElementById('vinyl-title').textContent = a.title;
-    document.getElementById('vinyl-artist').textContent = a.artist;
-    var pop = document.getElementById('vinyl-disc-pop');
-    var dSize = discPopSize();
-    pop.style.width = dSize + 'px';
-    pop.style.height = dSize + 'px';
-    if(a.cover){ pop.style.backgroundImage = "url('" + a.cover + "')"; pop.style.backgroundSize = 'cover'; pop.style.backgroundPosition = 'center'; }
-    else { pop.style.background = 'linear-gradient(135deg,var(--accent),#7C8A6E)'; }
-    document.getElementById('vinyl-play').onclick = function(){ window.open(playUrl(a), '_blank', 'noopener'); };
+  function moveShelf(step) {
+    const next = groupIndex + step;
+    if (next < 0 || next * groupSize >= albums.length) return;
+    groupIndex = next;
+    renderShelf();
   }
-  function openDetail(i){
-    detailIndex = i;
-    document.getElementById('music-shelf').hidden = true;
-    vDetail.hidden = false;
-    fillDetail();
-    var pop = document.getElementById('vinyl-disc-pop');
-    pop.classList.remove('is-out');
-    requestAnimationFrame(function(){ requestAnimationFrame(function(){ pop.classList.add('is-out'); }); });
+  shelfPrev.onclick = () => moveShelf(-1);
+  shelfNext.onclick = () => moveShelf(1);
+  addSwipe(stage, () => moveShelf(-1), () => moveShelf(1));
+
+  function collectSongs(records) {
+    records.forEach(album => {
+      if (!album.albumId || !Array.isArray(album.tracks)) return;
+      let known = songsByAlbum.get(album.albumId);
+      if (!known) songsByAlbum.set(album.albumId, known = new Map());
+      album.tracks.forEach(song => {
+        if (!song || !song.name) return;
+        const key = song.id || song.name;
+        const previous = known.get(key);
+        if (!previous || song.playedAt > previous.playedAt) known.set(key, song);
+      });
+    });
   }
-  addSwipe(vDetail, function(){ if(detailIndex > 0){ detailIndex--; fillDetail(); } }, function(){ if(detailIndex < albums.length - 1){ detailIndex++; fillDetail(); } });
-  document.getElementById('vinyl-back').addEventListener('click', function(){
-    vDetail.hidden = true;
-    var lbl = albums[detailIndex].dayLabel;
-    for(var g = 0; g < groups.length; g++){ if(groups[g].label === lbl){ groupIndex = g; break; } }
-    document.getElementById('music-shelf').hidden = false;
-    renderCluster();
+
+  function showAlbum() {
+    const album = albums[detailIndex];
+    byId('vinyl-title').textContent = album.title;
+    byId('vinyl-artist').textContent = album.artist;
+    byId('vinyl-played').textContent = 'Played ' + dayLabelFor(album.playedAt).toLowerCase();
+    setCover(detailArt, album);
+    const songs = Array.from(songsByAlbum.get(album.albumId)?.values() || []);
+    songs.sort((a, b) => String(b.playedAt).localeCompare(String(a.playedAt)));
+    trackList.replaceChildren(...songs.map(song => {
+      const li = document.createElement('li');
+      li.textContent = song.name;
+      return li;
+    }));
+    trackList.scrollTop = 0;
+    byId('tracks-empty').hidden = songs.length > 0;
+    const play = byId('vinyl-play');
+    play.href = playUrl(album);
+    play.textContent = currentSvc === 'apple' ? 'Open in Apple Music' : 'Open in Spotify';
+    albumPrev.disabled = detailIndex === 0;
+    albumNext.disabled = detailIndex === albums.length - 1;
+  }
+
+  function motionAllowed() {
+    return !window.matchMedia('(prefers-reduced-motion: reduce)').matches && typeof detailArt.animate === 'function';
+  }
+
+  // Animate a copy of the artwork between its two measured positions.
+  // The dialog keeps its final layout while only the cover is moving.
+  function flyCover(from, to) {
+    if (!motionAllowed() || !from.width || !to.width) return Promise.resolve();
+    const floating = detailArt.cloneNode(false);
+    floating.removeAttribute('id');
+    floating.className = 'album-thumbnail album-flying-cover';
+    Object.assign(floating.style, {left: to.left + 'px', top: to.top + 'px', width: to.width + 'px', height: to.height + 'px'});
+    dialog.appendChild(floating);
+    detailArt.style.visibility = 'hidden';
+    const dx = from.left - to.left;
+    const dy = from.top - to.top;
+    const scale = from.width / to.width;
+    const flight = floating.animate([
+      {transform: 'translate(' + dx + 'px,' + dy + 'px) scale(' + scale + ')'},
+      {transform: 'none'}
+    ], {duration: 380, easing: 'cubic-bezier(.22,.75,.22,1)'});
+    coverAnimation = flight;
+    return flight.finished.catch(() => {}).then(() => {
+      floating.remove();
+      if (coverAnimation === flight) {
+        detailArt.style.visibility = '';
+        coverAnimation = null;
+      }
+    });
+  }
+
+  function openAlbum(index, cover) {
+    if (dialog.open) return;
+    const from = cover.getBoundingClientRect();
+    detailIndex = index;
+    showAlbum();
+    dialog.showModal();
+    dialog.scrollTop = 0;
+    closeButton.focus({preventScroll: true});
+    flyCover(from, detailArt.getBoundingClientRect());
+    if (motionAllowed()) infoAnimation = dialog.querySelector('.album-copy').animate([{opacity: 0}, {opacity: 1}], {duration: 300});
+  }
+
+  async function closeAlbum() {
+    if (!dialog.open || closing) return;
+    closing = true;
+    coverAnimation?.cancel();
+    infoAnimation?.cancel();
+    const targetGroup = Math.floor(detailIndex / groupSize);
+    if (groupIndex !== targetGroup) { groupIndex = targetGroup; renderShelf(); }
+    const button = shelfButton(detailIndex);
+    const cover = button.querySelector('.album-thumbnail');
+    if (motionAllowed()) {
+      infoAnimation = dialog.querySelector('.album-panel').animate([{opacity: 1}, {opacity: 0}], {duration: 240, fill: 'forwards'});
+      await flyCover(detailArt.getBoundingClientRect(), cover.getBoundingClientRect());
+    }
+    dialog.close();
+    infoAnimation?.cancel();
+    closing = false;
+    button.focus({preventScroll: true});
+  }
+
+  function moveAlbum(step) {
+    const next = detailIndex + step;
+    if (!dialog.open || closing || next < 0 || next >= albums.length) return;
+    coverAnimation?.cancel();
+    infoAnimation?.cancel();
+    detailIndex = next;
+    showAlbum();
+    if (motionAllowed()) detailArt.animate([{opacity: .45}, {opacity: 1}], {duration: 200});
+  }
+  closeButton.onclick = closeAlbum;
+  dialog.addEventListener('cancel', event => { event.preventDefault(); closeAlbum(); });
+  dialog.addEventListener('click', event => { if (event.target === dialog) closeAlbum(); });
+  dialog.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      moveAlbum(event.key === 'ArrowLeft' ? -1 : 1);
+    }
   });
+  albumPrev.onclick = () => moveAlbum(-1);
+  albumNext.onclick = () => moveAlbum(1);
+  addSwipe(detailArt, () => moveAlbum(-1), () => moveAlbum(1));
 
-  var resizeTimer;
-  window.addEventListener('resize', function(){
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(function(){
-      if(albums.length && !document.getElementById('music-shelf').hidden) renderCluster();
-      if(!vDetail.hidden) fillDetail();
-    }, 150);
-  });
-
-  async function loadMusicData(){
-    try{
-      var res = await fetch('music-data.json', {cache:'no-store'});
-      if(!res.ok) throw new Error('missing');
-      var raw = await res.json();
-      if(!raw || !raw.length) throw new Error('empty');
-      setupLiveAlbums(raw.map(function(e){
-        return {title:e.title, artist:e.artist, cover:e.cover, spotifyUrl:e.spotifyUrl, dayLabel: dayLabelFor(e.playedAt)};
-      }));
-      document.getElementById('music-empty').hidden = true;
-      document.getElementById('music-shelf').hidden = false;
-      renderCluster();
-    } catch(e){
-      document.getElementById('music-empty').hidden = false;
-      document.getElementById('music-shelf').hidden = true;
+  async function loadMusicData() {
+    try {
+      const response = await fetch('music-data.json', {cache: 'no-store'});
+      if (!response.ok) throw new Error('Music data unavailable');
+      const records = await response.json();
+      if (!Array.isArray(records) || !records.length) throw new Error('No recent records');
+      albums = records;
+      collectSongs(records);
+      byId('music-empty').hidden = true;
+      shelf.hidden = false;
+      renderShelf();
+    } catch (error) {
+      byId('music-empty').hidden = false;
+      shelf.hidden = true;
     }
   }
   loadMusicData();
