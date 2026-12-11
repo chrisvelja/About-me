@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=album-view-2">
+<link rel="stylesheet" href="styles.css">
 <style>
 .video-card {display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);align-items:start;gap:1rem}
 .video-card .video-cover {display:block;max-width:100%;margin:0}
@@ -243,39 +243,25 @@
     </div>
 
     <div id="music-shelf" hidden>
-      <div class="shelf-controls">
-        <p class="day-label" id="music-day-label" aria-live="polite"></p>
-        <div class="album-arrows" aria-label="Browse the album shelf">
-          <button type="button" id="shelf-prev" aria-label="Previous set of albums">‹</button>
-          <button type="button" id="shelf-next" aria-label="Next set of albums">›</button>
-        </div>
-      </div>
-      <div class="vinyl-stage"><div class="album-grid" id="vinyl-track"></div></div>
+      <p class="day-label" id="music-day-label">Today</p>
+      <div class="vinyl-stage"><div class="vinyl-track" id="vinyl-track"></div></div>
+      <p class="hint">Drag left or right to see other sets of 4 — click a record to open it.</p>
     </div>
 
-    <dialog class="album-dialog" id="vinyl-detail" aria-labelledby="vinyl-title">
-      <div class="album-panel">
-        <button type="button" class="album-close" id="vinyl-back" aria-label="Close album">×</button>
-        <div class="album-art" id="vinyl-disc-pop" aria-hidden="true"></div>
-        <div class="album-copy">
-          <p class="album-date" id="vinyl-played"></p>
-          <h3 id="vinyl-title"></h3>
-          <p id="vinyl-artist"></p>
-          <section class="album-songs" aria-labelledby="album-songs-heading">
-            <h4 id="album-songs-heading">Tracks I’ve played</h4>
-            <ol id="played-tracks"></ol>
-            <p id="tracks-empty" hidden>Track names weren’t saved for this album yet.</p>
-          </section>
-          <div class="album-actions">
-            <a id="vinyl-play" target="_blank" rel="noopener"></a>
-            <div class="album-arrows" aria-label="Browse albums">
-              <button type="button" id="album-prev" aria-label="Previous album">‹</button>
-              <button type="button" id="album-next" aria-label="Next album">›</button>
-            </div>
-          </div>
+    <div class="vinyl-detail" id="vinyl-detail" hidden>
+      <button class="back-chevron" id="vinyl-back" aria-label="Back to shelf">‹</button>
+      <div class="vinyl-disc-pop" id="vinyl-disc-pop"></div>
+      <div class="vinyl-info">
+        <p class="vinyl-played" id="vinyl-played"></p>
+        <h3 id="vinyl-title"></h3>
+        <p id="vinyl-artist"></p>
+        <div class="play-row">
+          <button class="play-circle" id="vinyl-play" aria-label="Play">▶</button>
+          <span class="waveform" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span>
         </div>
+        <p class="hint">Drag left or right to flip through the other records.</p>
       </div>
-    </dialog>
+    </div>
   </section>
 
   <section class="page" id="page-books" hidden>
@@ -333,6 +319,6 @@
   </button>
 </nav>
 
-<script src="script.js?v=album-view-1"></script>
+<script src="script.js?v=20261204-books"></script>
 </body>
 </html>
