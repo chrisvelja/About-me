@@ -79,7 +79,7 @@ body:has(.album-dialog[open]) { overflow: hidden; }
 .album-dialog { inset: 0; padding: 0; margin: 0; width: 100%; max-width: none; height: 100%; max-height: none; border: 0; color: var(--ink); background: transparent; overflow: auto; overscroll-behavior: contain; }
 .album-dialog[open] { display: grid; align-items: safe center; justify-items: center; padding: max(1rem, env(safe-area-inset-top)) 1rem max(1rem, env(safe-area-inset-bottom)); }
 .album-dialog::backdrop { background: rgb(16 18 20 / .22); }
-.album-panel { position: relative; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; gap: clamp(1.8rem, 4vw, 4.5rem); width: min(100%, 78rem); padding: clamp(2.5rem, 4vw, 4rem); border-radius: 1.1rem; border: 1px solid color-mix(in srgb, var(--ink) 15%, transparent); background: var(--bg); background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(14px); box-shadow: 0 1.4rem 5rem rgb(0 0 0 / .17); }
+.album-panel { position: relative; display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); align-items: center; gap: clamp(1.8rem, 4vw, 4.5rem); width: min(100%, 78rem); padding: clamp(2.5rem, 4vw, 4rem); border-radius: 1.1rem; border: 1px solid color-mix(in srgb, var(--ink) 15%, transparent); background: var(--bg); background: linear-gradient(110deg, color-mix(in srgb, var(--bg) 28%, transparent) 0%, color-mix(in srgb, var(--bg) 44%, transparent) 44%, color-mix(in srgb, var(--bg) 84%, transparent) 60%); backdrop-filter: blur(4px); box-shadow: 0 1.4rem 5rem rgb(0 0 0 / .17); }
 .album-close { position: absolute; top: .8rem; right: .8rem; z-index: 1; }
 .album-copy { min-width: 0; overflow-wrap: anywhere; }
 .album-date { margin: 0 0 .65rem; font-size: .92rem; color: var(--muted); }
@@ -92,7 +92,7 @@ body:has(.album-dialog[open]) { overflow: hidden; }
 .album-actions { margin-top: 1.4rem; flex-wrap: wrap; }
 #vinyl-play { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1rem; background: var(--ink); color: var(--bg); font-size: 1rem; border-radius: 99px; text-decoration: none; }
 .album-flying-cover { position: fixed; z-index: 3; pointer-events: none; margin: 0; transform-origin: 0 0; }
-@media (max-width: 700px) { .album-panel { grid-template-columns: minmax(0, 1fr); gap: 1.15rem; width: min(100%, 28rem); padding: 3.5rem 1.2rem 1.2rem; } .album-art { width: min(100%, 34svh); justify-self: center; } .album-close { top: .4rem; right: .5rem; } #played-tracks { max-height: 22svh; } }
+@media (max-width: 700px) { .album-panel { background: linear-gradient(to bottom, color-mix(in srgb, var(--bg) 35%, transparent), color-mix(in srgb, var(--bg) 84%, transparent) 55%); grid-template-columns: minmax(0, 1fr); gap: 1.15rem; width: min(100%, 28rem); padding: 3.5rem 1.2rem 1.2rem; } .album-art { width: min(100%, 34svh); justify-self: center; } .album-close { top: .4rem; right: .5rem; } #played-tracks { max-height: 22svh; } }
 @media (prefers-reduced-motion: reduce) { .album-thumbnail { transition: none; } }
 .book-spread{position:relative;display:flex;border:1px solid var(--line);border-radius:10px;min-height:260px;touch-action:pan-y;user-select:none;animation:fade .4s ease;}
 .book-side{flex:1;padding:22px 20px;}
