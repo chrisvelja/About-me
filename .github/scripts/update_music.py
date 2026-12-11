@@ -60,18 +60,33 @@ def main():
     by_key = {(e["albumId"], e["playedAt"][:10]): e for e in existing}
 
     for item in recent.get("items", []):
-        track = item["track"]
-        album = track["album"]
-        played_at = item["played_at"]
+        track = item.get("track") or {}
+        album = track.get("album") or {}
+        played_at = item.get("played_at")
+        if not (album.get("id") and played_at and track.get("name")):
+            continue
         key = (album["id"], played_at[:10])
-        by_key[key] = {
-            "albumId": album["id"],
-            "title": album["name"],
-            "artist": ", ".join(a["name"] for a in track["artists"]),
-            "cover": (album["images"][0]["url"] if album.get("images") else ""),
-            "spotifyUrl": album.get("external_urls", {}).get("spotify", ""),
-            "playedAt": played_at,
-        }
+        entry = by_key.setdefault(key, {})
+        if played_at >= entry.get("playedAt", ""):
+            entry.update({
+                "albumId": album["id"],
+                "title": album["name"],
+                "artist": ", ".join(a["name"] for a in album.get("artists") or track["artists"]),
+                "cover": album["images"][0]["url"] if album.get("images") else "",
+                "spotifyUrl": album.get("external_urls", {}).get("spotify", ""),
+                "playedAt": played_at,
+            })
+        songs = entry.setdefault("tracks", [])
+        song_id = track.get("id") or track["name"]
+        previous = next((s for s in songs if s["id"] == song_id), None)
+        if previous is None:
+            songs.append({"id": song_id, "name": track["name"], "playedAt": played_at})
+        elif played_at > previous["playedAt"]:
+            previous.update(name=track["name"], playedAt=played_at)
+
+    for entry in by_key.values():
+        if "tracks" in entry:
+            entry["tracks"].sort(key=lambda song: song["playedAt"], reverse=True)
 
     merged = list(by_key.values())
     merged.sort(key=lambda e: e["playedAt"], reverse=True)
