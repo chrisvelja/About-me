@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261212-records">
 <style>
 .video-card {display:grid;grid-template-columns:minmax(0,14rem) minmax(0,1fr);align-items:start;gap:1rem}
 .video-card .video-cover {display:block;max-width:100%;margin:0}
@@ -48,6 +48,7 @@
       <div class="item">
         <h3>Internship at Infineon Technologies</h3>
         <p>Characterised a SEPIC-based DC-DC converter for an automotive lighting system and validated its switching behaviour on the bench.</p>
+        <a href="Infineon_Adaptive_Driving_Beam_Thesis.pdf" target="_blank" rel="noopener">View thesis (PDF)</a>
       </div>
     </div>
 
@@ -109,6 +110,7 @@
       <div class="item">
         <h3>Internship at Infineon Technologies</h3>
         <p>Engineering intern, Power Electronics &amp; Embedded Firmware (Mar–Jun 2025). Characterised a SEPIC-based DC-DC converter for an automotive Adaptive Driving Beam system, extended its embedded firmware (C, DAvE&nbsp;IDE), and validated switching behaviour on the bench.</p>
+        <a href="Infineon_Adaptive_Driving_Beam_Thesis.pdf" target="_blank" rel="noopener">View thesis (PDF)</a>
       </div>
     </div>
 
@@ -238,30 +240,52 @@
       </div>
     </div>
 
-    <div class="spotify-connect" id="music-empty">
+    <div class="spotify-connect" id="music-empty" hidden>
       <p>No listening data yet — check back soon.</p>
     </div>
 
     <div id="music-shelf" hidden>
-      <p class="day-label" id="music-day-label">Today</p>
-      <div class="vinyl-stage"><div class="vinyl-track" id="vinyl-track"></div></div>
-      <p class="hint">Drag left or right to see other sets of 4 — click a record to open it.</p>
-    </div>
-
-    <div class="vinyl-detail" id="vinyl-detail" hidden>
-      <button class="back-chevron" id="vinyl-back" aria-label="Back to shelf">‹</button>
-      <div class="vinyl-disc-pop" id="vinyl-disc-pop"></div>
-      <div class="vinyl-info">
-        <p class="vinyl-played" id="vinyl-played"></p>
-        <h3 id="vinyl-title"></h3>
-        <p id="vinyl-artist"></p>
-        <div class="play-row">
-          <button class="play-circle" id="vinyl-play" aria-label="Play">▶</button>
-          <span class="waveform" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span>
+      <div class="vinyl-stage" role="group" aria-label="Recently played albums">
+        <div class="vinyl-track" id="vinyl-track"></div>
+        <div class="shelf-center">
+          <div class="shelf-caption">
+            <h3 id="shelf-title">Recently played</h3>
+            <p id="shelf-subtitle"></p>
+          </div>
+          <div class="record-nav" id="set-nav">
+            <button type="button" class="flip-arrow" id="set-prev" aria-label="Previous set of albums">‹</button>
+            <span id="set-count" aria-live="polite"></span>
+            <button type="button" class="flip-arrow" id="set-next" aria-label="Next set of albums">›</button>
+          </div>
         </div>
-        <p class="hint">Drag left or right to flip through the other records.</p>
       </div>
     </div>
+
+    <dialog class="vinyl-detail" id="vinyl-detail" aria-labelledby="vinyl-title">
+      <div class="vinyl-sleeve">
+        <div class="vinyl-disc-pop" id="vinyl-disc-pop"></div>
+      </div>
+      <div class="vinyl-info">
+        <div class="detail-controls">
+          <button type="button" id="vinyl-back" aria-label="Close and return to all albums" autofocus>×</button>
+        </div>
+        <p class="vinyl-played" id="vinyl-played"></p>
+        <h3 id="vinyl-title" aria-live="polite"></h3>
+        <p id="vinyl-artist"></p>
+        <div class="play-row">
+          <a class="play-circle" id="vinyl-play" target="_blank" rel="noopener noreferrer" aria-label="Play album">▶</a>
+          <span class="waveform" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></span>
+          <div class="record-nav">
+            <button type="button" class="flip-arrow" id="album-prev" aria-label="Previous album">‹</button>
+            <button type="button" class="flip-arrow" id="album-next" aria-label="Next album">›</button>
+          </div>
+        </div>
+        <div id="played-tracks" hidden>
+          <h4>Tracks I played</h4>
+          <ol id="track-list"></ol>
+        </div>
+      </div>
+    </dialog>
   </section>
 
   <section class="page" id="page-books" hidden>
@@ -319,6 +343,6 @@
   </button>
 </nav>
 
-<script src="script.js?v=20261204-books"></script>
+<script src="script.js?v=20261212-records"></script>
 </body>
 </html>

@@ -44,7 +44,13 @@
       if(dx > 40) onPrev(); else if(dx < -40) onNext();
       sx = null;
     });
-    el.wasDragged = function(){ return dragged; };
+    window.addEventListener('pointercancel', function(){ sx = null; });
+    el.addEventListener('click', function(e){
+      if(dragged && e.detail){
+        e.stopPropagation();
+        e.preventDefault();
+      }
+    }, true);
 
     var wheelAccum = 0, wheelTimer = null, wheelLocked = false;
     el.addEventListener('wheel', function(e){
@@ -67,9 +73,14 @@
   try { currentSvc = localStorage.getItem('musicSvc') || 'spotify'; } catch(e){}
   document.querySelectorAll('.svc-btn').forEach(function(b){
     b.classList.toggle('is-active', b.dataset.svc === currentSvc);
+    b.setAttribute('aria-pressed', b.dataset.svc === currentSvc);
     b.addEventListener('click', function(){
       currentSvc = b.dataset.svc;
-      document.querySelectorAll('.svc-btn').forEach(function(x){ x.classList.toggle('is-active', x === b); });
+      document.querySelectorAll('.svc-btn').forEach(function(x){
+        x.classList.toggle('is-active', x === b);
+        x.setAttribute('aria-pressed', x === b);
+      });
+      updateMusicLinks();
       try { localStorage.setItem('musicSvc', currentSvc); } catch(e){}
     });
   });
@@ -89,112 +100,210 @@
     return diff + ' days ago';
   }
 
-  function vinylCardSize(){ return Math.max(140, Math.min(200, window.innerWidth * 0.17)); }
-  function discPopSize(){ return Math.max(155, Math.min(230, window.innerWidth * 0.2)); }
-  var positionRatios = [
-    {x:0, y:-0.34, r:-3, s:1.08},
-    {x:0.68, y:0.20, r:6, s:0.96},
-    {x:0, y:0.68, r:-5, s:0.94},
-    {x:-0.68, y:0.20, r:5, s:0.96}
+  // Positions are relative to one sleeve, clockwise from the top.
+  var oval = [
+    [0,-116,-3], [90,-104,5], [171,-68,9], [212,0,4], [171,68,-7], [90,104,-4],
+    [0,116,3], [-90,104,6], [-171,68,8], [-212,0,-4], [-171,-68,-9], [-90,-104,-5]
   ];
-  var albums = [], groups = [], groupIndex = 0, detailIndex = 0;
-  var vTrack = document.getElementById('vinyl-track');
-  var vStage = document.querySelector('.vinyl-stage');
-  var dayLabelEl = document.getElementById('music-day-label');
-  var vDetail = document.getElementById('vinyl-detail');
+  var circle = [[0,-59,-4], [68,0,6], [0,59,-5], [-68,0,5]];
+  var phone = matchMedia('(max-width: 700px), (max-width: 960px) and (pointer: coarse) and (orientation: landscape)');
+  var reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  var albums = [], groupIndex = 0, detailIndex = 0;
+  var shelf = document.getElementById('music-shelf');
+  var stage = shelf.querySelector('.vinyl-stage');
+  var covers = document.getElementById('vinyl-track');
+  var detail = document.getElementById('vinyl-detail');
+  var art = document.getElementById('vinyl-disc-pop');
+  var serviceToggle = document.querySelector('.service-toggle');
+  var back = document.getElementById('vinyl-back');
+  var play = document.getElementById('vinyl-play');
+  var trackList = document.getElementById('track-list');
 
-  function setupLiveAlbums(items){
-    albums = items;
-    groups = [];
-    for(var i = 0; i < albums.length; i += 4){
-      var idxs = [];
-      for(var j = i; j < Math.min(i + 4, albums.length); j++) idxs.push(j);
-      groups.push({label: albums[i].dayLabel, indices: idxs});
-    }
-    groupIndex = 0;
-  }
-  function renderCluster(){
-    vTrack.style.opacity = '0';
-    setTimeout(function(){
-      vTrack.innerHTML = '';
-      var grp = groups[groupIndex];
-      dayLabelEl.textContent = grp.label;
-      var size = vinylCardSize();
-      vStage.style.height = Math.round(size * 2.1) + 'px';
-      grp.indices.forEach(function(flatIdx, pos){
-        var p = positionRatios[pos] || positionRatios[positionRatios.length - 1];
-        var a = albums[flatIdx];
-        var el = document.createElement('div');
-        el.className = 'vinyl-card';
-        el.style.width = size + 'px';
-        el.style.height = size + 'px';
-        if(a.cover){ el.style.backgroundImage = "url('" + a.cover + "')"; el.style.backgroundSize = 'cover'; el.style.backgroundPosition = 'center'; }
-        else { el.style.background = 'linear-gradient(135deg,var(--accent),#7C8A6E)'; el.innerHTML = '<span class="cover-label">' + a.title + '</span>'; }
-        el.style.transform = 'translate(-50%,-50%) translate(' + (p.x * size) + 'px,' + (p.y * size) + 'px) rotate(' + p.r + 'deg) scale(' + p.s + ')';
-        el.style.zIndex = String(10 - pos);
-        el.addEventListener('click', function(){ if(vStage.wasDragged()) return; openDetail(flatIdx); });
-        vTrack.appendChild(el);
+  // The listening feed can include the same album on several days.
+  function collectAlbums(rows){
+    var byAlbum = new Map();
+    rows.sort(function(a,b){ return Date.parse(b.playedAt) - Date.parse(a.playedAt); });
+    rows.forEach(function(row){
+      var key = row.albumId || row.spotifyUrl || JSON.stringify([row.artist, row.title]);
+      if(!byAlbum.has(key)) byAlbum.set(key, Object.assign({}, row, {tracks:new Map()}));
+      var tracks = byAlbum.get(key).tracks;
+      (row.tracks || []).forEach(function(t){
+        var id = t.id || t.name;
+        if(t.name && !tracks.has(id)) tracks.set(id, t);
       });
-      vTrack.style.opacity = '1';
-    }, 140);
+    });
+    return Array.from(byAlbum.values());
   }
-  addSwipe(vStage, function(){ if(groupIndex > 0){ groupIndex--; renderCluster(); } }, function(){ if(groupIndex < groups.length - 1){ groupIndex++; renderCluster(); } });
 
-  function fillDetail(){
-    var a = albums[detailIndex];
-    document.getElementById('vinyl-played').textContent = 'Played ' + a.dayLabel.toLowerCase();
-    document.getElementById('vinyl-title').textContent = a.title;
-    document.getElementById('vinyl-artist').textContent = a.artist;
-    var pop = document.getElementById('vinyl-disc-pop');
-    var dSize = discPopSize();
-    pop.style.width = dSize + 'px';
-    pop.style.height = dSize + 'px';
-    if(a.cover){ pop.style.backgroundImage = "url('" + a.cover + "')"; pop.style.backgroundSize = 'cover'; pop.style.backgroundPosition = 'center'; }
-    else { pop.style.background = 'linear-gradient(135deg,var(--accent),#7C8A6E)'; }
-    document.getElementById('vinyl-play').onclick = function(){ window.open(playUrl(a), '_blank', 'noopener'); };
+  function showCover(el, album){
+    el.textContent = album.title;
+    if(!album.cover) return;
+    var img = document.createElement('img');
+    img.alt = '';
+    img.draggable = false;
+    img.onerror = function(){ if(img.parentNode === el) el.textContent = album.title; };
+    img.src = album.cover;
+    el.replaceChildren(img);
   }
-  function openDetail(i){
-    detailIndex = i;
-    document.getElementById('music-shelf').hidden = true;
-    vDetail.hidden = false;
-    fillDetail();
-    var pop = document.getElementById('vinyl-disc-pop');
-    pop.classList.remove('is-out');
-    requestAnimationFrame(function(){ requestAnimationFrame(function(){ pop.classList.add('is-out'); }); });
+
+  function pageSize(){ return phone.matches ? circle.length : oval.length; }
+  function pageCount(){ return Math.ceil(albums.length / pageSize()); }
+  // Fill the last set with preceding records if necessary.
+  function firstIndex(){ return Math.min(groupIndex * pageSize(), Math.max(0, albums.length - pageSize())); }
+
+  function caption(album){
+    document.getElementById('shelf-title').textContent = album ? album.title : 'Recently played';
+    var first = albums[firstIndex()];
+    var last = albums[Math.min(firstIndex() + pageSize(), albums.length) - 1];
+    var from = dayLabelFor(first.playedAt);
+    var to = dayLabelFor(last.playedAt);
+    document.getElementById('shelf-subtitle').textContent = album ? album.artist : from === to ? from : from + ' – ' + to.toLowerCase();
   }
-  addSwipe(vDetail, function(){ if(detailIndex > 0){ detailIndex--; fillDetail(); } }, function(){ if(detailIndex < albums.length - 1){ detailIndex++; fillDetail(); } });
-  document.getElementById('vinyl-back').addEventListener('click', function(){
-    vDetail.hidden = true;
-    var lbl = albums[detailIndex].dayLabel;
-    for(var g = 0; g < groups.length; g++){ if(groups[g].label === lbl){ groupIndex = g; break; } }
-    document.getElementById('music-shelf').hidden = false;
-    renderCluster();
+
+  function renderShelf(){
+    var start = firstIndex();
+    var items = albums.slice(start, start + pageSize());
+    var positions = phone.matches || items.length <= 4 ? circle : oval;
+    stage.classList.toggle('is-compact', positions === circle);
+    covers.replaceChildren();
+    caption();
+    document.getElementById('set-nav').hidden = pageCount() <= 1;
+    document.getElementById('set-count').textContent = (groupIndex + 1) + ' / ' + pageCount();
+    items.forEach(function(album, n){
+      var pos = positions[Math.round(n * positions.length / items.length)];
+      var card = document.createElement('button');
+      card.type = 'button';
+      card.className = 'vinyl-card';
+      card.setAttribute('aria-label', album.title + ' by ' + album.artist);
+      card.style.setProperty('--x', (items.length === 1 ? 0 : pos[0]) + '%');
+      card.style.setProperty('--y', (items.length === 1 ? 0 : pos[1]) + '%');
+      card.style.setProperty('--tilt', pos[2] + 'deg');
+      card.style.setProperty('--order', items.length - n);
+      showCover(card, album);
+      card.addEventListener('mouseenter', function(){ if(!phone.matches) caption(album); });
+      card.addEventListener('mouseleave', function(){ caption(); });
+      card.addEventListener('focus', function(){ if(card.matches(':focus-visible')) caption(album); });
+      card.addEventListener('blur', function(){ caption(); });
+      card.addEventListener('click', function(){ openAlbum(start + n, card); });
+      covers.appendChild(card);
+    });
+  }
+
+  function changeSet(delta){
+    groupIndex = (groupIndex + delta + pageCount()) % pageCount();
+    renderShelf();
+  }
+
+  function updateMusicLinks(){
+    if(!detail.open) return;
+    var album = albums[detailIndex];
+    var service = currentSvc === 'apple' ? 'Apple Music' : 'Spotify';
+    play.href = playUrl(album);
+    play.setAttribute('aria-label', 'Play ' + album.title + ' on ' + service);
+    document.getElementById('played-tracks').hidden = !album.tracks.size;
+    trackList.replaceChildren();
+    album.tracks.forEach(function(track){
+      var row = document.createElement('li');
+      var link = document.createElement('a');
+      var spotify = /^[a-zA-Z0-9]{22}$/.test(track.id) ? 'https://open.spotify.com/track/' + track.id : '';
+      link.href = playUrl({title:track.name, artist:album.artist, spotifyUrl:spotify});
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = track.name;
+      link.setAttribute('aria-label', track.name + ' on ' + service);
+      row.appendChild(link);
+      trackList.appendChild(row);
+    });
+  }
+
+  function openAlbum(index, card){
+    var source = card && card.getBoundingClientRect();
+    var sourceSize = card && card.offsetWidth;
+    detailIndex = index;
+    var album = albums[index];
+
+    document.getElementById('vinyl-played').textContent = 'Played ' + dayLabelFor(album.playedAt).toLowerCase();
+    document.getElementById('vinyl-title').textContent = album.title;
+    document.getElementById('vinyl-artist').textContent = album.artist;
+    detail.querySelector('.record-nav').hidden = albums.length < 2;
+    showCover(art, album);
+    if(!detail.open){
+      detail.querySelector('.detail-controls').prepend(serviceToggle);
+      detail.showModal();
+    }
+    updateMusicLinks();
+    trackList.scrollTop = 0;
+    detail.scrollTop = 0;
+    if(reducedMotion.matches || !art.animate) return;
+    var transform = 'scale(.9)';
+    if(source){
+      var target = art.getBoundingClientRect();
+      var dx = source.left + source.width / 2 - target.left - target.width / 2;
+      var dy = source.top + source.height / 2 - target.top - target.height / 2;
+      transform = 'translate(' + dx + 'px,' + dy + 'px) rotate(' + card.style.getPropertyValue('--tilt') + ') scale(' + sourceSize / target.width + ')';
+    }
+    art.animate([{transform:transform}, {transform:'none'}], {
+      duration:card ? 480 : 250, easing:'cubic-bezier(.22,.8,.24,1)'
+    });
+  }
+
+  function changeAlbum(delta){
+    openAlbum((detailIndex + delta + albums.length) % albums.length);
+  }
+
+  function closeAlbum(){
+    detail.close();
+    document.querySelector('.music-head').appendChild(serviceToggle);
+    if(detailIndex < firstIndex() || detailIndex >= firstIndex() + pageSize()){
+      groupIndex = Math.floor(detailIndex / pageSize());
+      renderShelf();
+    }
+    covers.children[detailIndex - firstIndex()].focus({preventScroll:true});
+  }
+
+  function enableBrowsing(container, prefix, change){
+    function prev(){ change(-1); }
+    function next(){ change(1); }
+    document.getElementById(prefix + '-prev').addEventListener('click', prev);
+    document.getElementById(prefix + '-next').addEventListener('click', next);
+    addSwipe(container, prev, next);
+  }
+  enableBrowsing(stage, 'set', changeSet);
+  enableBrowsing(detail, 'album', changeAlbum);
+  back.addEventListener('click', closeAlbum);
+  detail.addEventListener('cancel', function(e){
+    e.preventDefault();
+    closeAlbum();
   });
-
-  var resizeTimer;
-  window.addEventListener('resize', function(){
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(function(){
-      if(albums.length && !document.getElementById('music-shelf').hidden) renderCluster();
-      if(!vDetail.hidden) fillDetail();
-    }, 150);
+  detail.addEventListener('click', function(e){
+    if(e.target === detail) closeAlbum();
+  });
+  document.addEventListener('keydown', function(e){
+    if(!albums.length || document.getElementById('page-music').hidden || e.altKey || e.ctrlKey || e.metaKey) return;
+    if(e.key === 'ArrowLeft' || e.key === 'ArrowRight'){
+      e.preventDefault();
+      var change = detail.open ? changeAlbum : changeSet;
+      change(e.key === 'ArrowLeft' ? -1 : 1);
+    }
+  });
+  phone.addEventListener('change', function(){
+    if(!albums.length) return;
+    var oldSize = phone.matches ? oval.length : circle.length;
+    var index = detail.open ? detailIndex : groupIndex * oldSize;
+    groupIndex = Math.floor(index / pageSize());
+    renderShelf();
   });
 
   async function loadMusicData(){
     try{
       var res = await fetch('music-data.json', {cache:'no-store'});
       if(!res.ok) throw new Error('missing');
-      var raw = await res.json();
-      if(!raw || !raw.length) throw new Error('empty');
-      setupLiveAlbums(raw.map(function(e){
-        return {title:e.title, artist:e.artist, cover:e.cover, spotifyUrl:e.spotifyUrl, dayLabel: dayLabelFor(e.playedAt)};
-      }));
-      document.getElementById('music-empty').hidden = true;
-      document.getElementById('music-shelf').hidden = false;
-      renderCluster();
+      albums = collectAlbums(await res.json());
+      if(!albums.length) throw new Error('empty');
+      renderShelf();
+      shelf.hidden = false;
     } catch(e){
       document.getElementById('music-empty').hidden = false;
-      document.getElementById('music-shelf').hidden = true;
     }
   }
   loadMusicData();
