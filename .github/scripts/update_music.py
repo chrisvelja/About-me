@@ -18,7 +18,6 @@ from datetime import datetime, timedelta, timezone
 CLIENT_ID = os.environ["SPOTIFY_CLIENT_ID"]
 REFRESH_TOKEN = os.environ["SPOTIFY_REFRESH_TOKEN"]
 DATA_FILE = pathlib.Path("music-data.json")
-MAX_ENTRIES = 48
 MAX_AGE_DAYS = 21
 
 
@@ -92,7 +91,7 @@ def main():
     merged.sort(key=lambda e: e["playedAt"], reverse=True)
 
     cutoff = (datetime.now(timezone.utc) - timedelta(days=MAX_AGE_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    merged = [e for e in merged if e["playedAt"] >= cutoff][:MAX_ENTRIES]
+    merged = [e for e in merged if e["playedAt"] >= cutoff]
 
     DATA_FILE.write_text(json.dumps(merged, indent=2) + "\n")
     print("wrote", len(merged), "entries")
