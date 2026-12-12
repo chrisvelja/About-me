@@ -25,6 +25,7 @@
     if(!document.getElementById('page-' + id)) id = 'me';
     pages.forEach(function(p){ p.hidden = p.id !== 'page-' + id; });
     navBtns.forEach(function(b){ b.classList.toggle('is-active', b.dataset.page === id); });
+    if(id === 'books') showBook(-1);
     window.scrollTo(0, 0);
   }
   navBtns.forEach(function(b){
@@ -317,21 +318,167 @@
     {title:'The Moon and the Bonfire', author:'Cesare Pavese', about:'A man returns to his Piedmont village after years in America, piecing together what the war left behind.', link:'https://www.amazon.it/dp/024137054X', cover:'covers/moon-and-bonfire.jpg'},
     {title:'Portrait in Jazz', author:'Haruki Murakami & Wada Makoto', about:"Short essays pairing Murakami's favorite jazz records with Wada's illustrations \u2014 never officially published in English.", link:'https://www.amazon.it/dp/8806225294', cover:'covers/portrait-in-jazz.jpg'}
   ];
-  var bookCovers = ['#B8783C','#4C6FA5','#A55C7A','#5C8F6B','#B8963C'];
-  var bookIndex = 0;
-  function renderBook(){
-    var b = books[bookIndex];
-    document.getElementById('book-title').textContent = b.title;
-    document.getElementById('book-author').textContent = 'by ' + b.author;
-    document.getElementById('book-about').textContent = b.about;
-    document.getElementById('book-link').href = b.link;
-    var cover = document.getElementById('book-cover');
-    cover.style.backgroundImage = "url('" + b.cover + "'), linear-gradient(135deg," + bookCovers[bookIndex % bookCovers.length] + ",#2A2E32)";
+  var bookStage = document.getElementById('book-spread');
+  var volume = bookStage.querySelector('.volume');
+  var leftHalf = volume.querySelector('.verso');
+  var rightHalf = volume.querySelector('.recto');
+  var leaf = volume.querySelector('.turning-leaf');
+  var front = leaf.querySelector('.leaf-front');
+  var reverse = leaf.querySelector('.leaf-back');
+  var previousBook = document.getElementById('book-prev');
+  var nextBook = document.getElementById('book-next');
+  var bookIndex = -1, turn = null, drag = null, frame = 0, ignoreTap = false;
+
+  function bookFace(index, left){
+    if(index < 0){
+      return left ? document.createDocumentFragment() : document.getElementById('jacket').content.cloneNode(true);
+    }
+    var book = books[index];
+    var page = document.createElement('div');
+    page.className = 'paper ' + (left ? 'paper-left' : 'paper-right');
+    if(left){
+      var img = document.createElement('img');
+      img.className = 'book-cover';
+      img.src = book.cover;
+      img.alt = 'Cover of ' + book.title;
+      img.draggable = false;
+      page.appendChild(img);
+    }else{
+      var notes = document.getElementById('book-notes').content.cloneNode(true);
+      notes.querySelector('h3').textContent = book.title;
+      notes.querySelector('.book-author').textContent = 'by ' + book.author;
+      notes.querySelector('.book-about').textContent = book.about;
+      notes.querySelector('a').href = book.link;
+      page.appendChild(notes);
+    }
+    var number = document.createElement('span');
+    number.className = 'folio';
+    number.setAttribute('aria-hidden', 'true');
+    number.textContent = 2 * index + (left ? 1 : 2);
+    page.appendChild(number);
+    return page;
   }
-  document.getElementById('book-prev').addEventListener('click', function(){ if(bookIndex > 0){ bookIndex--; renderBook(); } });
-  document.getElementById('book-next').addEventListener('click', function(){ if(bookIndex < books.length - 1){ bookIndex++; renderBook(); } });
-  addSwipe(document.getElementById('book-spread'), function(){ if(bookIndex > 0){ bookIndex--; renderBook(); } }, function(){ if(bookIndex < books.length - 1){ bookIndex++; renderBook(); } });
-  renderBook();
+
+  function showBook(index){
+    cancelAnimationFrame(frame);
+    frame = 0;
+    turn = drag = null;
+    bookIndex = index;
+    var closed = index < 0;
+    volume.style.setProperty('--open', closed ? 0 : 1);
+    leftHalf.replaceChildren(bookFace(index, true));
+    rightHalf.replaceChildren(bookFace(index, false));
+    front.replaceChildren();
+    reverse.replaceChildren();
+    leaf.hidden = true;
+    bookStage.classList.remove('in-motion');
+    previousBook.disabled = closed;
+    nextBook.disabled = index === books.length - 1;
+    previousBook.setAttribute('aria-label', index === 0 ? 'Close book' : 'Previous book');
+    nextBook.setAttribute('aria-label', closed ? 'Open book' : 'Next book');
+    var position = document.getElementById('book-position');
+    position.textContent = closed ? 'Cover' : (index + 1) + ' / ' + books.length;
+    position.setAttribute('aria-label', closed ? 'Cover' : books[index].title + ', ' + (index + 1) + ' of ' + books.length);
+    document.getElementById('book-hint').textContent = closed ? 'Swipe left or tap the cover to open.' : 'Swipe or use the arrows to turn the pages.';
+  }
+
+  // The right page of one spread and the next cover are opposite sides of the same sheet.
+  function beginTurn(direction){
+    var target = bookIndex + direction;
+    if(turn || target < -1 || target >= books.length) return false;
+    var before = Math.min(bookIndex, target);
+    var after = before + 1;
+    turn = {target:target, direction:direction, opening:before === -1, progress:0};
+    leftHalf.replaceChildren(bookFace(before, true));
+    rightHalf.replaceChildren(bookFace(after, false));
+    front.replaceChildren(bookFace(before, false));
+    reverse.replaceChildren(bookFace(after, true));
+    bookStage.classList.add('in-motion');
+    leaf.hidden = false;
+    drawTurn(0);
+    return true;
+  }
+
+  function drawTurn(progress){
+    turn.progress = progress;
+    var angle = turn.direction > 0 ? progress : 1 - progress;
+    if(turn.opening) volume.style.setProperty('--open', angle);
+    var lift = Math.sin(angle * Math.PI);
+    leaf.style.transform = 'rotateY(' + (-180 * angle) + 'deg)';
+    leaf.style.setProperty('--shade', lift * .3);
+    leaf.style.setProperty('--curl', (turn.opening ? 0 : lift * 9) + '%');
+  }
+
+  function settleTurn(finish){
+    var from = turn.progress, to = finish ? 1 : 0;
+    var dest = finish ? turn.target : bookIndex;
+    var duration = (turn.opening ? 870 : 740) * Math.abs(to - from);
+    var start = performance.now();
+    function tick(now){
+      var t = Math.min(1, Math.max(0, now - start) / duration);
+      if(t >= 1){ showBook(dest); return; }
+      drawTurn(from + (to - from) * (t * t * (3 - 2 * t)));
+      frame = requestAnimationFrame(tick);
+    }
+    if(reducedMotion.matches || duration < 12) showBook(dest);
+    else frame = requestAnimationFrame(tick);
+  }
+
+  function flipBook(direction){
+    if(!turn && !drag && beginTurn(direction)) settleTurn(true);
+  }
+  previousBook.addEventListener('click', function(){ flipBook(-1); });
+  nextBook.addEventListener('click', function(){ flipBook(1); });
+  bookStage.addEventListener('click', function(e){
+    if(ignoreTap && e.detail){ e.preventDefault(); return; }
+    if(bookIndex < 0 && (e.target.closest('.cloth-cover') || e.target === bookStage)) flipBook(1);
+  });
+
+  // Keep the gesture on the book when the underlying page is replaced.
+  bookStage.addEventListener('pointerdown', function(e){
+    if(!e.isPrimary || e.button !== 0 || turn) return;
+    ignoreTap = false;
+    drag = {x:e.clientX, y:e.clientY, id:e.pointerId};
+    if(e.pointerType === 'touch' && !e.target.closest('a')) bookStage.setPointerCapture(e.pointerId);
+  });
+  bookStage.addEventListener('pointermove', function(e){
+    if(!drag || drag.id !== e.pointerId) return;
+    var dx = drag.x - e.clientX;
+    if(!turn){
+      if(Math.abs(dx) < 8 || Math.abs(dx) < Math.abs(drag.y - e.clientY)) return;
+      ignoreTap = true;
+      if(!beginTurn(dx > 0 ? 1 : -1)) return;
+      bookStage.setPointerCapture(e.pointerId);
+    }
+    if(!reducedMotion.matches){
+      var p = dx * turn.direction / (bookStage.clientWidth * .66);
+      drawTurn(Math.min(1, Math.max(0, p)));
+    }
+  });
+  function releasePage(e){
+    if(!drag || drag.id !== e.pointerId) return;
+    var delta = drag.x - e.clientX;
+    drag = null;
+    if(turn) settleTurn(e.type === 'pointerup' && delta * turn.direction > 34);
+  }
+  bookStage.addEventListener('pointerup', releasePage);
+  bookStage.addEventListener('pointercancel', releasePage);
+  bookStage.addEventListener('lostpointercapture', function(e){
+    if(e.target === bookStage) releasePage(e);
+  });
+  bookStage.addEventListener('wheel', function(e){
+    if(Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+    e.preventDefault();
+    if(Math.abs(e.deltaX) > 18) flipBook(e.deltaX > 0 ? 1 : -1);
+  }, {passive:false});
+  document.addEventListener('keydown', function(e){
+    if(document.getElementById('page-books').hidden || e.altKey || e.ctrlKey || e.metaKey) return;
+    if(e.key === 'ArrowLeft' || e.key === 'ArrowRight'){
+      e.preventDefault();
+      flipBook(e.key === 'ArrowRight' ? 1 : -1);
+    }
+    if(e.key === 'Escape' && !turn) showBook(-1);
+  });
 
   showPage((location.hash || '#me').slice(1));
 })();
