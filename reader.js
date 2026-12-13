@@ -151,7 +151,7 @@
   async function open(link) {
     dispose();
     const session = current = { active: new Map(), zoom: normal, page: 1 };
-    const title = link.closest('.item, .sheet-row').querySelector('h3, h2').textContent.trim();
+    const title = link.dataset.pdfTitle || link.closest('.item, .sheet-row')?.querySelector('h3, h2')?.textContent.trim() || link.textContent.trim();
     reader.querySelector('h2').textContent = title;
     reader.querySelector('.pdf-heading span').textContent = link.dataset.pdf + ' · PDF';
     reader.querySelector('a').href = link.href;

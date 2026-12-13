@@ -35,6 +35,28 @@
     el.addEventListener('click', function(){ showPage(el.dataset.goto); history.replaceState(null, '', '#' + el.dataset.goto); });
   });
 
+  document.querySelectorAll('.email-copy').forEach(function(button){
+    var row = button.closest('.contact-row');
+    var address = row.querySelector('a small');
+    var feedback = row.querySelector('.copy-feedback');
+    var timer;
+    button.addEventListener('click', async function(){
+      clearTimeout(timer);
+      try {
+        await navigator.clipboard.writeText(address.textContent.trim());
+        feedback.textContent = 'Copied';
+      } catch (error) {
+        var selection = window.getSelection();
+        var range = document.createRange();
+        range.selectNodeContents(address);
+        selection.removeAllRanges();
+        selection.addRange(range);
+        feedback.textContent = 'Select Copy to copy the address';
+      }
+      timer = setTimeout(function(){ feedback.textContent = ''; }, 2300);
+    });
+  });
+
   function addSwipe(el, onPrev, onNext){
     var sx = null, dragged = false;
     el.addEventListener('pointerdown', function(e){ sx = e.clientX; dragged = false; });
