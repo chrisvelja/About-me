@@ -1,5 +1,480 @@
 [
   {
+    "albumId": "06bEzCN3GmgK2lnFi83sh6",
+    "title": "felice s\u00ec, ma tutto sbagliato",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739d8669c5b6ae576b70508e1f",
+    "spotifyUrl": "https://open.spotify.com/album/06bEzCN3GmgK2lnFi83sh6",
+    "playedAt": "2026-12-14T18:25:09.116Z",
+    "tracks": [
+      {
+        "id": "0kfBoZH0AIQsIx20YWJ1qr",
+        "name": "Fammi sapere",
+        "playedAt": "2026-12-14T18:25:09.116Z"
+      },
+      {
+        "id": "2WRbm2VLcS5l28EL8renNp",
+        "name": "Ancora respiro (feat. nayt)",
+        "playedAt": "2026-12-14T18:21:19.611Z"
+      },
+      {
+        "id": "3s9jsgkrXddPEdTv1C7Tcg",
+        "name": "Giornate perse",
+        "playedAt": "2026-12-14T18:17:55.188Z"
+      },
+      {
+        "id": "3IZGR5e9cYHGFN131pBn8a",
+        "name": "Filo sottile",
+        "playedAt": "2026-12-14T18:07:57.356Z"
+      },
+      {
+        "id": "7FVL9ZHnam7qRkBmN0ZZi5",
+        "name": "Le ore",
+        "playedAt": "2026-12-14T18:04:20.947Z"
+      },
+      {
+        "id": "5cqvve3SIYJjBIHvtGClAJ",
+        "name": "Mi dimentico come si fa",
+        "playedAt": "2026-12-14T18:01:34.312Z"
+      },
+      {
+        "id": "3mRbaqodKmS76yT5z6V29V",
+        "name": "Niente di pi\u00f9",
+        "playedAt": "2026-12-14T17:57:42.007Z"
+      },
+      {
+        "id": "2HGaZwORyeDp3U9n1PxdgQ",
+        "name": "Non vale (feat. Bresh)",
+        "playedAt": "2026-12-14T17:53:46.586Z"
+      },
+      {
+        "id": "1YquCqJwH5MXbYRRdJYraN",
+        "name": "Distrattamente (feat. Ernia)",
+        "playedAt": "2026-12-14T17:50:02.184Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4aNjXVkVKGFfr2HRkVM302",
+    "title": "MATERIA (TERRA)",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732c1950d7fdf0bbe6d6e4dd4f",
+    "spotifyUrl": "https://open.spotify.com/album/4aNjXVkVKGFfr2HRkVM302",
+    "playedAt": "2026-12-14T18:10:53.513Z",
+    "tracks": [
+      {
+        "id": "7iIlaNuBQKlUokPGJlFnWE",
+        "name": "Un Fiore Contro Il Diluvio",
+        "playedAt": "2026-12-14T18:10:53.513Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1wD2xMSjGRFSVX8zkFEuMo",
+    "title": "Victory Lap",
+    "artist": "Fred again.., Skepta, PlaqueBoyMax",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273bf705b821b031cefe91d7b90",
+    "spotifyUrl": "https://open.spotify.com/album/1wD2xMSjGRFSVX8zkFEuMo",
+    "playedAt": "2026-12-14T17:33:00.195Z",
+    "tracks": [
+      {
+        "id": "1lbNgoJ5iMrMluCyhI4OQP",
+        "name": "Victory Lap",
+        "playedAt": "2026-12-14T17:33:00.195Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
+    "title": "9 months & 50 hours",
+    "artist": "Fred again.., LATIN MAFIA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
+    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
+    "playedAt": "2026-12-14T17:30:13.842Z",
+    "tracks": [
+      {
+        "id": "5B579RUazOpBcuxjTZWnMs",
+        "name": "Te Estoy Correteando",
+        "playedAt": "2026-12-14T17:30:13.842Z"
+      },
+      {
+        "id": "5PE1xJ7cIpJbVqqrKtQxJJ",
+        "name": "Alvafro",
+        "playedAt": "2026-12-14T14:47:44.105Z"
+      },
+      {
+        "id": "5p8diKLl1u9ALp50p7LP6h",
+        "name": "Piensas En Mi",
+        "playedAt": "2026-12-14T14:28:14.203Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7K3BWpksmH4L7BoqUdhZrL",
+    "title": "adore u",
+    "artist": "Fred again.., Obongjayar",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734479a11bdcb4f531702459a4",
+    "spotifyUrl": "https://open.spotify.com/album/7K3BWpksmH4L7BoqUdhZrL",
+    "playedAt": "2026-12-14T17:23:03.515Z",
+    "tracks": [
+      {
+        "id": "3YgtkOxZsTuaZdL8McA1FQ",
+        "name": "adore u",
+        "playedAt": "2026-12-14T17:23:03.515Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2ClZ9xWAYg1BH8zkR96dJo",
+    "title": "USB",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
+    "spotifyUrl": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo",
+    "playedAt": "2026-12-14T17:00:53.449Z",
+    "tracks": [
+      {
+        "id": "1Xwmm4J0BYmSRush63By5y",
+        "name": "Jungle",
+        "playedAt": "2026-12-14T17:00:53.449Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0CkBYPmr1j7EEWSQMHDBLg",
+    "title": "Sexy Magic (from GTAVI: The Album)",
+    "artist": "CA7RIEL & Paco Amoroso, PinkPantheress, Fred again.., Etienne de Cr\u00e9cy ",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273428173abda5ff463c0a8c27d",
+    "spotifyUrl": "https://open.spotify.com/album/0CkBYPmr1j7EEWSQMHDBLg",
+    "playedAt": "2026-12-14T16:57:29.899Z",
+    "tracks": [
+      {
+        "id": "62hqNk13CuFLOpCw1cPMAF",
+        "name": "Sexy Magic (from GTAVI: The Album)",
+        "playedAt": "2026-12-14T16:57:29.899Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5q2iMctlDvEMYVIawF6Vop",
+    "title": "Actual Life 3 (January 1 - September 9 2022)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737f8859341a395010424f106b",
+    "spotifyUrl": "https://open.spotify.com/album/5q2iMctlDvEMYVIawF6Vop",
+    "playedAt": "2026-12-14T16:23:07.587Z",
+    "tracks": [
+      {
+        "id": "1halfbhGjFShZwxmnbWE8u",
+        "name": "Clara (the night is dark)",
+        "playedAt": "2026-12-14T16:23:07.587Z"
+      },
+      {
+        "id": "1tOEEEM8DFyZq3CxSHeq5f",
+        "name": "Kammy (like i do)",
+        "playedAt": "2026-12-14T14:51:43.504Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0SFtIrRytNI4kcf93Tbhdf",
+    "title": "Actual Life 2 (February 2 - October 15 2021)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c506dbc3f05d3ce4daf355c4",
+    "spotifyUrl": "https://open.spotify.com/album/0SFtIrRytNI4kcf93Tbhdf",
+    "playedAt": "2026-12-14T16:18:28.576Z",
+    "tracks": [
+      {
+        "id": "521n5wagIZ1522mA2ynHDL",
+        "name": "Tate (how i feel)",
+        "playedAt": "2026-12-14T16:18:28.576Z"
+      },
+      {
+        "id": "1uyQNwG1sFl7etjFTEHlQp",
+        "name": "Faisal (envelops me)",
+        "playedAt": "2026-12-14T14:32:34.668Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1FJVbtVFLARPKbn1HepNh1",
+    "title": "Secret Life",
+    "artist": "Fred again.., Brian Eno",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a9b0cf4827dd4bc73f2f0699",
+    "spotifyUrl": "https://open.spotify.com/album/1FJVbtVFLARPKbn1HepNh1",
+    "playedAt": "2026-12-14T14:43:45.571Z",
+    "tracks": [
+      {
+        "id": "1leXj0r8M0dMFNWbRxq2Xe",
+        "name": "Follow",
+        "playedAt": "2026-12-14T14:43:45.571Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7tWP3OG5dWphctKg4NMACt",
+    "title": "Quest For Fire",
+    "artist": "Skrillex",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732a7e34a68952017d900c6bb8",
+    "spotifyUrl": "https://open.spotify.com/album/7tWP3OG5dWphctKg4NMACt",
+    "playedAt": "2026-12-14T14:42:05.172Z",
+    "tracks": [
+      {
+        "id": "74fmYjFwt9CqEFAh8ybeBD",
+        "name": "Rumble",
+        "playedAt": "2026-12-14T14:42:05.172Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3DQueEd1Ft9PHWgovDzPKh",
+    "title": "ten days",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739574df129a4a2f4fa4990286",
+    "spotifyUrl": "https://open.spotify.com/album/3DQueEd1Ft9PHWgovDzPKh",
+    "playedAt": "2026-12-14T14:36:21.862Z",
+    "tracks": [
+      {
+        "id": "1qfJ6OvxrspQTmcvdIEoX6",
+        "name": "places to be",
+        "playedAt": "2026-12-14T14:36:21.862Z"
+      },
+      {
+        "id": "3i9QKRl5Ql3pgUfNdYBVTc",
+        "name": "glow",
+        "playedAt": "2026-12-14T14:24:55.645Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1sPQsHQSjYQh2aSpEG2u6B",
+    "title": "Blade x Into The Void x Speed is life",
+    "artist": "Pablo.Nix",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27332eed8e78df2d222977c3536",
+    "spotifyUrl": "https://open.spotify.com/album/1sPQsHQSjYQh2aSpEG2u6B",
+    "playedAt": "2026-12-14T14:11:48.403Z",
+    "tracks": [
+      {
+        "id": "5ybEwUJO3dSY3eBAxvul1g",
+        "name": "Blade x Into The Void x Speed is life",
+        "playedAt": "2026-12-14T14:11:48.403Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3c8nR3ZTPn4cUDMdFcfY1x",
+    "title": "Lullabies",
+    "artist": "Evgeny Grinko",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738cfcf2eb08eca89ffc7200d8",
+    "spotifyUrl": "https://open.spotify.com/album/3c8nR3ZTPn4cUDMdFcfY1x",
+    "playedAt": "2026-12-14T14:06:46.774Z",
+    "tracks": [
+      {
+        "id": "3sBxh59ZK7HcYjczb0uCv5",
+        "name": "Lullaby for Erik",
+        "playedAt": "2026-12-14T14:06:46.774Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5zRko7Vd1kyEy6UwgTCGNw",
+    "title": "a lovestory",
+    "artist": "checkpoint",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733a60a584e941bdaa2589a382",
+    "spotifyUrl": "https://open.spotify.com/album/5zRko7Vd1kyEy6UwgTCGNw",
+    "playedAt": "2026-12-14T14:03:24.848Z",
+    "tracks": [
+      {
+        "id": "6mGNvcIK8b5CtyIh3XCnfb",
+        "name": "the new year's ball",
+        "playedAt": "2026-12-14T14:03:24.848Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7i1gAHANga8qJHaV124lNF",
+    "title": "OBSESSION: Love is in the Air, Pt. 1 (Piano Version)",
+    "artist": "Gabriel Piano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733194a5010b27a143643ae90e",
+    "spotifyUrl": "https://open.spotify.com/album/7i1gAHANga8qJHaV124lNF",
+    "playedAt": "2026-12-14T14:00:01.095Z",
+    "tracks": [
+      {
+        "id": "3xNUesGSTyFhE7fyMOcGO1",
+        "name": "OBSESSION: Love is in the Air, Pt. 1 - Piano Version",
+        "playedAt": "2026-12-14T14:00:01.095Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6ooqfUuCxigB5bzSMiZ3Sh",
+    "title": "Pluto Projector",
+    "artist": "REMY, emptiness, remyboi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273fa6b835392b6be9cdd947502",
+    "spotifyUrl": "https://open.spotify.com/album/6ooqfUuCxigB5bzSMiZ3Sh",
+    "playedAt": "2026-12-14T13:57:46.647Z",
+    "tracks": [
+      {
+        "id": "2uZnpd3vnUrWGpK3rrTIkx",
+        "name": "Pluto Projector",
+        "playedAt": "2026-12-14T13:57:46.647Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6iCHbnkN44sstvV6i4cDrI",
+    "title": "Venus and Flower",
+    "artist": "Austin Farwell",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ecf19a72e24184168d48f521",
+    "spotifyUrl": "https://open.spotify.com/album/6iCHbnkN44sstvV6i4cDrI",
+    "playedAt": "2026-12-14T13:56:34.447Z",
+    "tracks": [
+      {
+        "id": "6QrkTCHubOKfyBek1P0mMx",
+        "name": "Venus and Flower",
+        "playedAt": "2026-12-14T13:56:34.447Z"
+      }
+    ]
+  },
+  {
+    "albumId": "02Tt9pomZu9yquSOMQ6sjg",
+    "title": "The Great Divide: Piano Instrumentals",
+    "artist": "Minnz Piano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273796a89550fa6fe85eed05582",
+    "spotifyUrl": "https://open.spotify.com/album/02Tt9pomZu9yquSOMQ6sjg",
+    "playedAt": "2026-12-14T13:52:52.487Z",
+    "tracks": [
+      {
+        "id": "6qqOW5Hp5FPgehwz1RZ6u8",
+        "name": "End of August",
+        "playedAt": "2026-12-14T13:52:52.487Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2uEMIxWZXqUoGdHtTD7Tom",
+    "title": "CHAINSAW MAN THE MOVIE: REZE ARC original soundtrack -summer's end-",
+    "artist": "kensuke ushio",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735bf8b362e97fdbfbb8ea4685",
+    "spotifyUrl": "https://open.spotify.com/album/2uEMIxWZXqUoGdHtTD7Tom",
+    "playedAt": "2026-12-14T13:46:32.830Z",
+    "tracks": [
+      {
+        "id": "6hShfxTdYcC7YQ3AhfRedv",
+        "name": "in the sea",
+        "playedAt": "2026-12-14T13:46:32.830Z"
+      },
+      {
+        "id": "1AvuBt1hrjsHeBxFX91Rn6",
+        "name": "in the pool",
+        "playedAt": "2026-12-14T13:40:31.226Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4eiBX3XtccIJZypfj6mXmz",
+    "title": "If I Am With You",
+    "artist": "Penguin Piano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738d3cf8c1346f833143dffc54",
+    "spotifyUrl": "https://open.spotify.com/album/4eiBX3XtccIJZypfj6mXmz",
+    "playedAt": "2026-12-14T13:45:26.137Z",
+    "tracks": [
+      {
+        "id": "5k8vaqNZt4aLVKvBIpCawm",
+        "name": "If I Am With You (From \"Jujutsu Kaisen\")",
+        "playedAt": "2026-12-14T13:45:26.137Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1SArn5fpO5rtZNpkJXxyHz",
+    "title": "Mrs Magic (Piano Version)",
+    "artist": "Clavier",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b158a4acfa5057dec9c3c734",
+    "spotifyUrl": "https://open.spotify.com/album/1SArn5fpO5rtZNpkJXxyHz",
+    "playedAt": "2026-12-14T13:43:39.633Z",
+    "tracks": [
+      {
+        "id": "7pjhNJLkrDINJwU023KV2R",
+        "name": "Mrs Magic - Piano Version",
+        "playedAt": "2026-12-14T13:43:39.633Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0Uv83rRhY5QvHKkQoULRKk",
+    "title": "Hozier",
+    "artist": "Hozier",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737a9bf5f82e32d33d4503fe7b",
+    "spotifyUrl": "https://open.spotify.com/album/0Uv83rRhY5QvHKkQoULRKk",
+    "playedAt": "2026-12-14T13:32:15.361Z",
+    "tracks": [
+      {
+        "id": "35PKfoynRpVFoAUE3D5Kc6",
+        "name": "Work Song",
+        "playedAt": "2026-12-14T13:32:15.361Z"
+      }
+    ]
+  },
+  {
+    "albumId": "46LE2xR4e92aVvo1QlUiS3",
+    "title": "Disco",
+    "artist": "Surf Curse",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a7060ab3ca5dc05fc9552e66",
+    "spotifyUrl": "https://open.spotify.com/album/46LE2xR4e92aVvo1QlUiS3",
+    "playedAt": "2026-12-14T13:16:08.206Z",
+    "tracks": [
+      {
+        "id": "2Lumsra3kuU61wXkEKzKaK",
+        "name": "Disco",
+        "playedAt": "2026-12-14T13:16:08.206Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6ofJrAZaaX0iWTXYXObUxE",
+    "title": "Thee Sacred Souls",
+    "artist": "Thee Sacred Souls",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734bc05e5b1e506a6acea17148",
+    "spotifyUrl": "https://open.spotify.com/album/6ofJrAZaaX0iWTXYXObUxE",
+    "playedAt": "2026-12-14T13:13:34.944Z",
+    "tracks": [
+      {
+        "id": "6IAuH3hgTRpUUdmOGubXGS",
+        "name": "Can I Call You Rose?",
+        "playedAt": "2026-12-14T13:13:34.944Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0dmvkvTV6y5J58ejixsOQH",
+    "title": "F Song & Mrs Magic (Strings Versions)",
+    "artist": "Strawberry Guy",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273534aa32cffc253c433d99e7c",
+    "spotifyUrl": "https://open.spotify.com/album/0dmvkvTV6y5J58ejixsOQH",
+    "playedAt": "2026-12-14T13:10:23.872Z",
+    "tracks": [
+      {
+        "id": "4iVj0UxqLlgrFWNdOnCwFS",
+        "name": "Mrs Magic (Strings Version)",
+        "playedAt": "2026-12-14T13:10:23.872Z"
+      }
+    ]
+  },
+  {
+    "albumId": "03guxdOi12XJbnvxvxbpwG",
+    "title": "Submarine",
+    "artist": "The Mar\u00edas",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738aa339341a0b0c813909c831",
+    "spotifyUrl": "https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG",
+    "playedAt": "2026-12-14T13:06:41.460Z",
+    "tracks": [
+      {
+        "id": "3siwsiaEoU4Kuuc9WKMUy5",
+        "name": "No One Noticed",
+        "playedAt": "2026-12-14T13:06:41.460Z"
+      }
+    ]
+  },
+  {
     "albumId": "7craqx50glaGWMusQ9Ay1O",
     "title": "Close to Paradise",
     "artist": "Patrick Watson",
@@ -9158,189 +9633,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273a9f6c04ba168640b48aa5795",
     "spotifyUrl": "https://open.spotify.com/album/7fRrTyKvE4Skh93v97gtcU",
     "playedAt": "2026-11-23T21:47:10.722Z"
-  },
-  {
-    "albumId": "1iyEom0qQiZ4NneGNuwhnW",
-    "title": "Pictures of Mountains",
-    "artist": "Cody Fry",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27333cd2e093667b29a2f11d0f5",
-    "spotifyUrl": "https://open.spotify.com/album/1iyEom0qQiZ4NneGNuwhnW",
-    "playedAt": "2026-11-23T17:15:20.282Z"
-  },
-  {
-    "albumId": "766a5fKJYFy9ii4Kz2bQy9",
-    "title": "Spirited Away Soundtrack",
-    "artist": "Joe Hisaishi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fd220b07117400ccbc85ed96",
-    "spotifyUrl": "https://open.spotify.com/album/766a5fKJYFy9ii4Kz2bQy9",
-    "playedAt": "2026-11-23T17:03:41.934Z"
-  },
-  {
-    "albumId": "0nQJa9mRvan1HnkwbYuxAN",
-    "title": "La La Land (Original Motion Picture Score)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739387dbc2b28a455d6995d1ff",
-    "spotifyUrl": "https://open.spotify.com/album/0nQJa9mRvan1HnkwbYuxAN",
-    "playedAt": "2026-11-23T16:57:50.268Z"
-  },
-  {
-    "albumId": "5gEbcmOBaa2q8Tr670bFR7",
-    "title": "Piano Stories Best '88-'08",
-    "artist": "Joe Hisaishi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273060033347b2f252119f700bc",
-    "spotifyUrl": "https://open.spotify.com/album/5gEbcmOBaa2q8Tr670bFR7",
-    "playedAt": "2026-11-23T15:39:51.256Z"
-  },
-  {
-    "albumId": "7nMexBA71PdwPnfqS5Yji5",
-    "title": "Coco (Original Motion Picture Soundtrack)",
-    "artist": "Gael Garcia Bernal, Gabriella Flores, Libertad Garc\u00eda Fonzi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731f062b7159e8f230120512bf",
-    "spotifyUrl": "https://open.spotify.com/album/7nMexBA71PdwPnfqS5Yji5",
-    "playedAt": "2026-11-23T15:27:27.991Z"
-  },
-  {
-    "albumId": "7I6d6PkjEJE50fnxhCwQ8M",
-    "title": "Bad Contestant",
-    "artist": "Matt Maltese",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730180c5f180f4d69298a02543",
-    "spotifyUrl": "https://open.spotify.com/album/7I6d6PkjEJE50fnxhCwQ8M",
-    "playedAt": "2026-11-23T15:26:17.685Z"
-  },
-  {
-    "albumId": "1v33wXqwYm3A0cv7iiZw9m",
-    "title": "La La Land (The Piano Medley): Mia & Sebastian's Theme / Another Day of Sun / City of Stars",
-    "artist": "Costantino Carrara",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273bfa4299c57fe6f74730d6f5d",
-    "spotifyUrl": "https://open.spotify.com/album/1v33wXqwYm3A0cv7iiZw9m",
-    "playedAt": "2026-11-23T15:22:38.517Z"
-  },
-  {
-    "albumId": "3fzjXU2SSKero9gVMcPivX",
-    "title": "The Shepherd's Dog",
-    "artist": "Iron & Wine",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273816243514f01ac30d0932622",
-    "spotifyUrl": "https://open.spotify.com/album/3fzjXU2SSKero9gVMcPivX",
-    "playedAt": "2026-11-23T15:18:13.010Z"
-  },
-  {
-    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
-    "title": "La La Land (Original Motion Picture Soundtrack)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
-    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
-    "playedAt": "2026-11-23T15:10:41.223Z"
-  },
-  {
-    "albumId": "0PT5m6hwPRrpBwIHVnvbFX",
-    "title": "Help! (Remastered 2009)",
-    "artist": "The Beatles",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e3e3b64cea45265469d4cafa",
-    "spotifyUrl": "https://open.spotify.com/album/0PT5m6hwPRrpBwIHVnvbFX",
-    "playedAt": "2026-11-23T15:00:57.579Z"
-  },
-  {
-    "albumId": "02VRifrsiTM73hPGjXduRQ",
-    "title": "The Theory of Everything (Original Motion Picture Soundtrack)",
-    "artist": "J\u00f3hann J\u00f3hannsson",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27335f29c49f7e47f24df12eeb9",
-    "spotifyUrl": "https://open.spotify.com/album/02VRifrsiTM73hPGjXduRQ",
-    "playedAt": "2026-11-23T14:58:51.483Z"
-  },
-  {
-    "albumId": "5xBSLM0TdY49Uqe5XDf971",
-    "title": "Rio: Music From The Motion Picture",
-    "artist": "Jamie Foxx",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f25b998db684f31e5b700a53",
-    "spotifyUrl": "https://open.spotify.com/album/5xBSLM0TdY49Uqe5XDf971",
-    "playedAt": "2026-11-23T14:57:08.391Z"
-  },
-  {
-    "albumId": "18mso9k7h5CuhwZjeJDaoW",
-    "title": "In the Wind",
-    "artist": "Million Eyes",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734a9c3e5ff022dbad1e549465",
-    "spotifyUrl": "https://open.spotify.com/album/18mso9k7h5CuhwZjeJDaoW",
-    "playedAt": "2026-11-23T14:22:56.669Z"
-  },
-  {
-    "albumId": "1sNK9vLvzIo626GznCEsBN",
-    "title": "Inside Out (Original Motion Picture Soundtrack)",
-    "artist": "Michael Giacchino",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e14e94354488d0b825ce716c",
-    "spotifyUrl": "https://open.spotify.com/album/1sNK9vLvzIo626GznCEsBN",
-    "playedAt": "2026-11-23T14:18:37.824Z"
-  },
-  {
-    "albumId": "3yAze8PaTdWwS8nc5LQHAc",
-    "title": "One Day (Motion Picture Soundtrack)",
-    "artist": "Rachel Portman",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b802a1c9e83a360d47ce55c4",
-    "spotifyUrl": "https://open.spotify.com/album/3yAze8PaTdWwS8nc5LQHAc",
-    "playedAt": "2026-11-23T14:17:09.104Z"
-  },
-  {
-    "albumId": "6a5ooTImBgwYbkDaQz1gkf",
-    "title": "How To Train Your Dragon (Deluxe Edition)",
-    "artist": "John Powell",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27331eeb313fb6fb6b175afd5fc",
-    "spotifyUrl": "https://open.spotify.com/album/6a5ooTImBgwYbkDaQz1gkf",
-    "playedAt": "2026-11-23T14:15:09.906Z"
-  },
-  {
-    "albumId": "7ayBZIe1FHkNv0T5xFCX6F",
-    "title": "The Greatest Showman (Original Motion Picture Soundtrack)",
-    "artist": "Loren Allred",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273128057b40732c042c86de1dd",
-    "spotifyUrl": "https://open.spotify.com/album/7ayBZIe1FHkNv0T5xFCX6F",
-    "playedAt": "2026-11-23T14:13:13.271Z"
-  },
-  {
-    "albumId": "7Dr08Oi3zxdCzmFulSXSs2",
-    "title": "Ratatouille (Original Motion Picture Soundtrack)",
-    "artist": "Camille, Michael Giacchino",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273da96ceef85aba33d1e68b773",
-    "spotifyUrl": "https://open.spotify.com/album/7Dr08Oi3zxdCzmFulSXSs2",
-    "playedAt": "2026-11-23T14:09:45.053Z"
-  },
-  {
-    "albumId": "0dZaHQ0OJlIyVrEuvnXmS9",
-    "title": "You Don't Mess Around With Jim",
-    "artist": "Jim Croce",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735b7a6cabbcb9fe150966563c",
-    "spotifyUrl": "https://open.spotify.com/album/0dZaHQ0OJlIyVrEuvnXmS9",
-    "playedAt": "2026-11-23T14:05:43.262Z"
-  },
-  {
-    "albumId": "4Bz2SosHKpUoQknNNOfrwI",
-    "title": "Clair de Lune",
-    "artist": "Johann Debussy",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c21a36e9f0e28c8c60eb502a",
-    "spotifyUrl": "https://open.spotify.com/album/4Bz2SosHKpUoQknNNOfrwI",
-    "playedAt": "2026-11-23T14:03:14.192Z"
-  },
-  {
-    "albumId": "12dibv9fIuUC7IvMdSMgJY",
-    "title": "Mia & Sebastian\u2019s Theme (10th Anniversary Version)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733ff93a6f5b3e17b80c89e13a",
-    "spotifyUrl": "https://open.spotify.com/album/12dibv9fIuUC7IvMdSMgJY",
-    "playedAt": "2026-11-23T10:47:42.311Z"
-  },
-  {
-    "albumId": "6tUj8nIuyAasA7UrUOPpz0",
-    "title": "Chainsaw Man: Reze Arc Piano Collection",
-    "artist": "The Dreamer Piano",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735d03a3c538d03127723486e1",
-    "spotifyUrl": "https://open.spotify.com/album/6tUj8nIuyAasA7UrUOPpz0",
-    "playedAt": "2026-11-23T07:20:46.082Z"
-  },
-  {
-    "albumId": "2uEMIxWZXqUoGdHtTD7Tom",
-    "title": "CHAINSAW MAN THE MOVIE: REZE ARC original soundtrack -summer's end-",
-    "artist": "kensuke ushio",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735bf8b362e97fdbfbb8ea4685",
-    "spotifyUrl": "https://open.spotify.com/album/2uEMIxWZXqUoGdHtTD7Tom",
-    "playedAt": "2026-11-23T07:12:24.191Z"
   }
 ]
