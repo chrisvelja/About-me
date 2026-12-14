@@ -1,5 +1,365 @@
 [
   {
+    "albumId": "7craqx50glaGWMusQ9Ay1O",
+    "title": "Close to Paradise",
+    "artist": "Patrick Watson",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735039f4c87a6583d206c8bc64",
+    "spotifyUrl": "https://open.spotify.com/album/7craqx50glaGWMusQ9Ay1O",
+    "playedAt": "2026-12-13T23:45:31.494Z",
+    "tracks": [
+      {
+        "id": "40ALUAPznjcGK26OezRJcK",
+        "name": "The Great Escape",
+        "playedAt": "2026-12-13T23:45:31.494Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3AafSrFIbJPH6BJHiJm1Cd",
+    "title": "What Was I Made For? [From The Motion Picture \"Barbie\"]",
+    "artist": "Billie Eilish",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ed317ec13d3de9e01fb99c9e",
+    "spotifyUrl": "https://open.spotify.com/album/3AafSrFIbJPH6BJHiJm1Cd",
+    "playedAt": "2026-12-13T23:42:23.620Z",
+    "tracks": [
+      {
+        "id": "6wf7Yu7cxBSPrRlWeSeK0Q",
+        "name": "What Was I Made For? [From The Motion Picture \"Barbie\"]",
+        "playedAt": "2026-12-13T23:42:23.620Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4wB3cRpb4YfnNyJORQe3Om",
+    "title": "Mystery of Love",
+    "artist": "Sufjan Stevens",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733fc1588803d1887f11d660cc",
+    "spotifyUrl": "https://open.spotify.com/album/4wB3cRpb4YfnNyJORQe3Om",
+    "playedAt": "2026-12-13T23:38:40.722Z",
+    "tracks": [
+      {
+        "id": "5GbVzc6Ex5LYlLJqzRQhuy",
+        "name": "Mystery of Love",
+        "playedAt": "2026-12-13T23:38:40.722Z"
+      }
+    ]
+  },
+  {
+    "albumId": "64xtjfsPHNHch0CZ7fPTjS",
+    "title": "Carrie & Lowell",
+    "artist": "Sufjan Stevens",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273820e2ac14772ae3162c6d479",
+    "spotifyUrl": "https://open.spotify.com/album/64xtjfsPHNHch0CZ7fPTjS",
+    "playedAt": "2026-12-13T23:34:31.398Z",
+    "tracks": [
+      {
+        "id": "5Qnrgqy1pAm9GyNQOgyVFz",
+        "name": "Fourth of July",
+        "playedAt": "2026-12-13T23:34:31.398Z"
+      }
+    ]
+  },
+  {
+    "albumId": "20r762YmB5HeofjMCiPMLv",
+    "title": "My Beautiful Dark Twisted Fantasy",
+    "artist": "Kanye West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
+    "spotifyUrl": "https://open.spotify.com/album/20r762YmB5HeofjMCiPMLv",
+    "playedAt": "2026-12-13T23:22:55.065Z",
+    "tracks": [
+      {
+        "id": "1ZHYJ2Wwgxes4m8Ba88PeK",
+        "name": "Monster",
+        "playedAt": "2026-12-13T23:22:55.065Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0hvT3yIEysuuvkK73vgdcW",
+    "title": "GNX",
+    "artist": "Kendrick Lamar",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e2a0a166493a2bde5480a420",
+    "spotifyUrl": "https://open.spotify.com/album/0hvT3yIEysuuvkK73vgdcW",
+    "playedAt": "2026-12-13T22:46:03.337Z",
+    "tracks": [
+      {
+        "id": "0aB0v4027ukVziUGwVGYpG",
+        "name": "tv off (feat. lefty gunplay)",
+        "playedAt": "2026-12-13T22:46:03.337Z"
+      }
+    ]
+  },
+  {
+    "albumId": "15Id9Jrqab8IwHFirdrrLp",
+    "title": "MUDBOY",
+    "artist": "Sheck Wes",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27359cd47039c5b10ed919fbaa8",
+    "spotifyUrl": "https://open.spotify.com/album/15Id9Jrqab8IwHFirdrrLp",
+    "playedAt": "2026-12-13T22:42:22.118Z",
+    "tracks": [
+      {
+        "id": "1xzBco0xcoJEDXktl7Jxrr",
+        "name": "Mo Bamba",
+        "playedAt": "2026-12-13T22:42:22.118Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7wmeALlMQDyo4HeNwf5EVV",
+    "title": "BIANCA",
+    "artist": "BIA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732506b29a57194007e5e6ae68",
+    "spotifyUrl": "https://open.spotify.com/album/7wmeALlMQDyo4HeNwf5EVV",
+    "playedAt": "2026-12-13T22:39:17.765Z",
+    "tracks": [
+      {
+        "id": "4M0jSlN1MOaVRbA3Shr0FV",
+        "name": "WE ON GO II (feat. Denzel Curry)",
+        "playedAt": "2026-12-13T22:39:17.765Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1qsQOC4Jn0fnaUZLAbs4dz",
+    "title": "SKINS",
+    "artist": "XXXTENTACION",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273da9e59639a9759d8952890c6",
+    "spotifyUrl": "https://open.spotify.com/album/1qsQOC4Jn0fnaUZLAbs4dz",
+    "playedAt": "2026-12-13T22:36:01.733Z",
+    "tracks": [
+      {
+        "id": "0T6RSXxFhW8dRTWHI604ld",
+        "name": "One Minute (feat. Kanye West & Travis Barker)",
+        "playedAt": "2026-12-13T22:36:01.733Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1sPQsHQSjYQh2aSpEG2u6B",
+    "title": "Blade x Into The Void x Speed is life",
+    "artist": "Pablo.Nix",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27332eed8e78df2d222977c3536",
+    "spotifyUrl": "https://open.spotify.com/album/1sPQsHQSjYQh2aSpEG2u6B",
+    "playedAt": "2026-12-13T22:29:18.106Z",
+    "tracks": [
+      {
+        "id": "5ybEwUJO3dSY3eBAxvul1g",
+        "name": "Blade x Into The Void x Speed is life",
+        "playedAt": "2026-12-13T22:29:18.106Z"
+      }
+    ]
+  },
+  {
+    "albumId": "43JfFH8IVf0q2jRzzE9JNG",
+    "title": "Voglia di vivere",
+    "artist": "Angelina Mango",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730cf5d6ed59bd6749ede5cb5d",
+    "spotifyUrl": "https://open.spotify.com/album/43JfFH8IVf0q2jRzzE9JNG",
+    "playedAt": "2026-12-13T22:27:20.803Z",
+    "tracks": [
+      {
+        "id": "3Pje8Tr7nUzjJ9rO4PpuWe",
+        "name": "Mani vuote",
+        "playedAt": "2026-12-13T22:27:20.803Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7ceTb7CCbuwKuPwk8f68ZA",
+    "title": "Malika Ayane (Deluxe Edition)",
+    "artist": "Malika Ayane",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273542e1fd5e3005ab1b31fdc38",
+    "spotifyUrl": "https://open.spotify.com/album/7ceTb7CCbuwKuPwk8f68ZA",
+    "playedAt": "2026-12-13T21:04:21.126Z",
+    "tracks": [
+      {
+        "id": "62lJ2gqTN4JQf3pftLw9UG",
+        "name": "Come Foglie",
+        "playedAt": "2026-12-13T21:04:21.126Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2epZi9msVLcyAaoVVzexzv",
+    "title": "TUTTO BENE GRAZIE",
+    "artist": "sangiovanni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273caf819f311a9e53d9ff45cdc",
+    "spotifyUrl": "https://open.spotify.com/album/2epZi9msVLcyAaoVVzexzv",
+    "playedAt": "2026-12-13T21:00:35.431Z",
+    "tracks": [
+      {
+        "id": "1Ofgimg2K2iF8ziQyzuGaW",
+        "name": "casa",
+        "playedAt": "2026-12-13T21:00:35.431Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4RVfbFT2GfDqhmaMT0ro75",
+    "title": "MATERIA (PRISMA)",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27391543ddbf5df0343632b1254",
+    "spotifyUrl": "https://open.spotify.com/album/4RVfbFT2GfDqhmaMT0ro75",
+    "playedAt": "2026-12-13T20:57:44.143Z",
+    "tracks": [
+      {
+        "id": "122YPs34CjwuiLqc5gORdl",
+        "name": "Incenso",
+        "playedAt": "2026-12-13T20:57:44.143Z"
+      }
+    ]
+  },
+  {
+    "albumId": "06bEzCN3GmgK2lnFi83sh6",
+    "title": "felice s\u00ec, ma tutto sbagliato",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739d8669c5b6ae576b70508e1f",
+    "spotifyUrl": "https://open.spotify.com/album/06bEzCN3GmgK2lnFi83sh6",
+    "playedAt": "2026-12-13T20:54:25.928Z",
+    "tracks": [
+      {
+        "id": "3IZGR5e9cYHGFN131pBn8a",
+        "name": "Filo sottile",
+        "playedAt": "2026-12-13T20:54:25.928Z"
+      },
+      {
+        "id": "7FVL9ZHnam7qRkBmN0ZZi5",
+        "name": "Le ore",
+        "playedAt": "2026-12-13T20:50:49.527Z"
+      },
+      {
+        "id": "5cqvve3SIYJjBIHvtGClAJ",
+        "name": "Mi dimentico come si fa",
+        "playedAt": "2026-12-13T20:48:02.865Z"
+      },
+      {
+        "id": "3mRbaqodKmS76yT5z6V29V",
+        "name": "Niente di pi\u00f9",
+        "playedAt": "2026-12-13T20:44:10.598Z"
+      },
+      {
+        "id": "2HGaZwORyeDp3U9n1PxdgQ",
+        "name": "Non vale (feat. Bresh)",
+        "playedAt": "2026-12-13T20:40:15.200Z"
+      },
+      {
+        "id": "1YquCqJwH5MXbYRRdJYraN",
+        "name": "Distrattamente (feat. Ernia)",
+        "playedAt": "2026-12-13T20:36:30.724Z"
+      },
+      {
+        "id": "0kfBoZH0AIQsIx20YWJ1qr",
+        "name": "Fammi sapere",
+        "playedAt": "2026-12-13T20:32:43.887Z"
+      },
+      {
+        "id": "2WRbm2VLcS5l28EL8renNp",
+        "name": "Ancora respiro (feat. nayt)",
+        "playedAt": "2026-12-13T20:28:54.322Z"
+      },
+      {
+        "id": "3s9jsgkrXddPEdTv1C7Tcg",
+        "name": "Giornate perse",
+        "playedAt": "2026-12-13T20:25:29.929Z"
+      },
+      {
+        "id": "7uzCi15lO7ULKw5gSg2BHt",
+        "name": "Felice s\u00ec, ma tutto sbagliato",
+        "playedAt": "2026-12-13T20:21:50.837Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2uEMIxWZXqUoGdHtTD7Tom",
+    "title": "CHAINSAW MAN THE MOVIE: REZE ARC original soundtrack -summer's end-",
+    "artist": "kensuke ushio",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735bf8b362e97fdbfbb8ea4685",
+    "spotifyUrl": "https://open.spotify.com/album/2uEMIxWZXqUoGdHtTD7Tom",
+    "playedAt": "2026-12-13T20:17:33.747Z",
+    "tracks": [
+      {
+        "id": "1AvuBt1hrjsHeBxFX91Rn6",
+        "name": "in the pool",
+        "playedAt": "2026-12-13T20:17:33.747Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7qjrNDFT178bazNZiASRBU",
+    "title": "Talk of the Town",
+    "artist": "Fred again.., Sammy Virji, Reggie",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273230ac2e6b2aed68a8f8373fe",
+    "spotifyUrl": "https://open.spotify.com/album/7qjrNDFT178bazNZiASRBU",
+    "playedAt": "2026-12-13T18:54:06.083Z",
+    "tracks": [
+      {
+        "id": "0Y2QAFRdkzrNAJDPJ5lATF",
+        "name": "Talk of the Town",
+        "playedAt": "2026-12-13T18:54:06.083Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0yWqQ0rlCTkvp9kDLg9WtJ",
+    "title": "Rain Piano Covers",
+    "artist": "goated.",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27342d6e8cfe0e6092617f04f37",
+    "spotifyUrl": "https://open.spotify.com/album/0yWqQ0rlCTkvp9kDLg9WtJ",
+    "playedAt": "2026-12-13T17:57:58.362Z",
+    "tracks": [
+      {
+        "id": "0DGWKMzgYXKwuRKOrH3X7N",
+        "name": "Congratulations (Piano Version)",
+        "playedAt": "2026-12-13T17:57:58.362Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3rwy1T1fPjuryI6xkH5ZQ0",
+    "title": "Elfe",
+    "artist": "Dario Lessing",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d81952a288c54c8c685ed2bc",
+    "spotifyUrl": "https://open.spotify.com/album/3rwy1T1fPjuryI6xkH5ZQ0",
+    "playedAt": "2026-12-13T17:55:46.668Z",
+    "tracks": [
+      {
+        "id": "0fuDtIouiW40gOzyaFzsoB",
+        "name": "Elfe",
+        "playedAt": "2026-12-13T17:55:46.668Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
+    "title": "La La Land (Original Motion Picture Soundtrack)",
+    "artist": "Justin Hurwitz, Justin Paul, Benj Pasek",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
+    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
+    "playedAt": "2026-12-13T17:52:07.286Z",
+    "tracks": [
+      {
+        "id": "762K1h8yVV5IgAVuEMpqfZ",
+        "name": "Epilogue",
+        "playedAt": "2026-12-13T17:52:07.286Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6Hvhg2DNn8ECerbfhHpDXe",
+    "title": "Half Brothers (Original Motion Picture Soundtrack)",
+    "artist": "Jordan Seigel",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27393d584c9bfae9bd3232e6647",
+    "spotifyUrl": "https://open.spotify.com/album/6Hvhg2DNn8ECerbfhHpDXe",
+    "playedAt": "2026-12-13T17:32:39.955Z",
+    "tracks": [
+      {
+        "id": "2ro1HWV6SK7r6c6PhRSEpj",
+        "name": "San Miguel",
+        "playedAt": "2026-12-13T17:32:39.955Z"
+      }
+    ]
+  },
+  {
     "albumId": "2g1UKV8THjSEhJjmCqOoWd",
     "title": "Nord Sud Ovest Est",
     "artist": "883",
@@ -8982,117 +9342,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2735bf8b362e97fdbfbb8ea4685",
     "spotifyUrl": "https://open.spotify.com/album/2uEMIxWZXqUoGdHtTD7Tom",
     "playedAt": "2026-11-23T07:12:24.191Z"
-  },
-  {
-    "albumId": "5KsrpADyPgZQA4f67KmuGz",
-    "title": "INTERNET",
-    "artist": "Giuse The Lizia",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737e774a46632edec684142565",
-    "spotifyUrl": "https://open.spotify.com/album/5KsrpADyPgZQA4f67KmuGz",
-    "playedAt": "2026-11-22T18:43:46.474Z"
-  },
-  {
-    "albumId": "4Uk3RkkDCBBY1jv9UAY2mk",
-    "title": "Finestra",
-    "artist": "43.Nove, Oh Baro",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734c6bf838a1e3851b79cf2909",
-    "spotifyUrl": "https://open.spotify.com/album/4Uk3RkkDCBBY1jv9UAY2mk",
-    "playedAt": "2026-11-22T18:40:38.173Z"
-  },
-  {
-    "albumId": "5vU1aPRtYOS3wUkitPGbWV",
-    "title": "Avete ragione tutti",
-    "artist": "Canova",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734faf0f1c533513c1989413d6",
-    "spotifyUrl": "https://open.spotify.com/album/5vU1aPRtYOS3wUkitPGbWV",
-    "playedAt": "2026-11-22T18:37:19.563Z"
-  },
-  {
-    "albumId": "2m33e1OEmG910lKRklRVxg",
-    "title": "s.martino",
-    "artist": "Drast",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e42e41508231a318992294f5",
-    "spotifyUrl": "https://open.spotify.com/album/2m33e1OEmG910lKRklRVxg",
-    "playedAt": "2026-11-22T18:33:28.276Z"
-  },
-  {
-    "albumId": "5hh1odXn1r2tBlDlFxQHfh",
-    "title": "Scudetto",
-    "artist": "Galeffi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273259cff90282d8850e723415a",
-    "spotifyUrl": "https://open.spotify.com/album/5hh1odXn1r2tBlDlFxQHfh",
-    "playedAt": "2026-11-22T18:31:01.369Z"
-  },
-  {
-    "albumId": "2M7u83RMx2Ik19hRljAxbw",
-    "title": "MILLENNIUM BUG",
-    "artist": "PSICOLOGI, ARIETE",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b89f63c32fe6043a5e884ef4",
-    "spotifyUrl": "https://open.spotify.com/album/2M7u83RMx2Ik19hRljAxbw",
-    "playedAt": "2026-11-22T17:52:09.801Z"
-  },
-  {
-    "albumId": "4wHhG6HrDfmZGUQFezaWKn",
-    "title": "MILLENNIUM BUG",
-    "artist": "PSICOLOGI",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f04811becd540840ea73f952",
-    "spotifyUrl": "https://open.spotify.com/album/4wHhG6HrDfmZGUQFezaWKn",
-    "playedAt": "2026-11-22T17:49:03.375Z"
-  },
-  {
-    "albumId": "4yIRhOu3cXwjCCLsdvMCAe",
-    "title": "TRAUMA",
-    "artist": "PSICOLOGI",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27307cc0817eec051cfed4fc67e",
-    "spotifyUrl": "https://open.spotify.com/album/4yIRhOu3cXwjCCLsdvMCAe",
-    "playedAt": "2026-11-22T17:46:15.170Z"
-  },
-  {
-    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
-    "title": "9 months & 50 hours",
-    "artist": "Fred again.., LATIN MAFIA",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
-    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
-    "playedAt": "2026-11-22T15:48:24.070Z"
-  },
-  {
-    "albumId": "1xn54DMo2qIqBuMqHtUsFd",
-    "title": "x (Deluxe Edition)",
-    "artist": "Ed Sheeran",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27313b3e37318a0c247b550bccd",
-    "spotifyUrl": "https://open.spotify.com/album/1xn54DMo2qIqBuMqHtUsFd",
-    "playedAt": "2026-11-22T11:43:04.186Z"
-  },
-  {
-    "albumId": "6s84u2TUpR3wdUv4NgKA2j",
-    "title": "SOUR",
-    "artist": "Olivia Rodrigo",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
-    "spotifyUrl": "https://open.spotify.com/album/6s84u2TUpR3wdUv4NgKA2j",
-    "playedAt": "2026-11-22T11:38:22.111Z"
-  },
-  {
-    "albumId": "4m8XN9CKqve1ExYBnNu5kt",
-    "title": "Tell Me It's Real (Expanded Edition)",
-    "artist": "Seafret",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e11e851e3e7e9b09f2fe79be",
-    "spotifyUrl": "https://open.spotify.com/album/4m8XN9CKqve1ExYBnNu5kt",
-    "playedAt": "2026-11-22T11:35:12.600Z"
-  },
-  {
-    "albumId": "36azJR65BLNOng9MkKAtxE",
-    "title": "Glimpse of Us",
-    "artist": "Joji",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f3f7d2ea2ad435b57d6697df",
-    "spotifyUrl": "https://open.spotify.com/album/36azJR65BLNOng9MkKAtxE",
-    "playedAt": "2026-11-22T11:31:10.014Z"
-  },
-  {
-    "albumId": "7D2NdGvBHIavgLhmcwhluK",
-    "title": "Yeezus",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
-    "spotifyUrl": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK",
-    "playedAt": "2026-11-22T11:27:07.280Z"
   }
 ]
