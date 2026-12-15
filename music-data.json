@@ -1,5 +1,680 @@
 [
   {
+    "albumId": "0E2PgtXRUHCslZ7gRselUq",
+    "title": "Come Around and Love Me",
+    "artist": "Jalen Ngonda",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273753a720a9845b697d8a120f6",
+    "spotifyUrl": "https://open.spotify.com/album/0E2PgtXRUHCslZ7gRselUq",
+    "playedAt": "2026-12-15T15:03:38.237Z",
+    "tracks": [
+      {
+        "id": "4Egu9NllrAbdpNjW5ys8CM",
+        "name": "So Glad I Found You",
+        "playedAt": "2026-12-15T15:03:38.237Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5nQff1e9q2Tcsa4bEyWXMa",
+    "title": "1998",
+    "artist": "Coez",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27353bfae2747ebc6cc8ea0b5a3",
+    "spotifyUrl": "https://open.spotify.com/album/5nQff1e9q2Tcsa4bEyWXMa",
+    "playedAt": "2026-12-15T15:00:20.681Z",
+    "tracks": [
+      {
+        "id": "4LpWQ7pNWbIN86JLpQdXFM",
+        "name": "Non dire no",
+        "playedAt": "2026-12-15T15:00:20.681Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4ezcDzdWP6orRlN3ft2eCs",
+    "title": "Volevo essere un duro",
+    "artist": "Lucio Corsi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e87cca753cf7cee75a3c5c34",
+    "spotifyUrl": "https://open.spotify.com/album/4ezcDzdWP6orRlN3ft2eCs",
+    "playedAt": "2026-12-15T14:57:20.426Z",
+    "tracks": [
+      {
+        "id": "1oyzSZbxeJWYfPFwMzn2Y2",
+        "name": "Tu sei il mattino",
+        "playedAt": "2026-12-15T14:57:20.426Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2nbjV1C5kjFsPQ7LThEaRi",
+    "title": "Belvedere",
+    "artist": "Galeffi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733316884e3878a12d182c2b0b",
+    "spotifyUrl": "https://open.spotify.com/album/2nbjV1C5kjFsPQ7LThEaRi",
+    "playedAt": "2026-12-15T14:53:24.211Z",
+    "tracks": [
+      {
+        "id": "0WjMFtKvf1nxp1GX8Hwrej",
+        "name": "Un Sogno",
+        "playedAt": "2026-12-15T14:53:24.211Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2xkZV2Hl1Omi8rk2D7t5lN",
+    "title": "The New Abnormal",
+    "artist": "The Strokes",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e3f1ba3de4659708c25d0f39",
+    "spotifyUrl": "https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN",
+    "playedAt": "2026-12-15T14:48:57.318Z",
+    "tracks": [
+      {
+        "id": "6IRzBP4gVoV4D2zHmocoWy",
+        "name": "Eternal Summer",
+        "playedAt": "2026-12-15T14:48:57.318Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4mZ1qdi8t1Sd8fnvH0Qlc4",
+    "title": "Un errore di distrazione (Tratto dal film \u201cL\u2019ospite\u201d)",
+    "artist": "Brunori Sas",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d839049da9437f6c537fb7bf",
+    "spotifyUrl": "https://open.spotify.com/album/4mZ1qdi8t1Sd8fnvH0Qlc4",
+    "playedAt": "2026-12-15T14:41:36.464Z",
+    "tracks": [
+      {
+        "id": "0NByF75EXNIt434QIVDal1",
+        "name": "Un errore di distrazione - Tratto dal film \u201cL\u2019ospite\u201d",
+        "playedAt": "2026-12-15T14:41:36.464Z"
+      }
+    ]
+  },
+  {
+    "albumId": "18qJgKH8dyYe2RRp6TbnNY",
+    "title": "you seem pretty sad for a girl so in love",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736949b83f85d782b21ce70583",
+    "spotifyUrl": "https://open.spotify.com/album/18qJgKH8dyYe2RRp6TbnNY",
+    "playedAt": "2026-12-15T14:33:30.039Z",
+    "tracks": [
+      {
+        "id": "49j6SvuvWfbEKZKzsHCdLJ",
+        "name": "stupid song",
+        "playedAt": "2026-12-15T14:33:30.039Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4gcFGGL9fEyC6lNrKB3sMS",
+    "title": "From The Rooftop 3",
+    "artist": "Coez",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736807e3c40bfc28244a72db21",
+    "spotifyUrl": "https://open.spotify.com/album/4gcFGGL9fEyC6lNrKB3sMS",
+    "playedAt": "2026-12-15T14:29:59.829Z",
+    "tracks": [
+      {
+        "id": "5Ya5FdFdY0g9N90wx3IslN",
+        "name": "Blatte (con Colombre)",
+        "playedAt": "2026-12-15T14:29:59.829Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2vJDycXrYXtGIpwV6DeCx0",
+    "title": "Multisala",
+    "artist": "Franco126",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731654abae086466e12fe944d9",
+    "spotifyUrl": "https://open.spotify.com/album/2vJDycXrYXtGIpwV6DeCx0",
+    "playedAt": "2026-12-15T14:25:59.387Z",
+    "tracks": [
+      {
+        "id": "2oCVP9C4zHngjyP1Js0HnC",
+        "name": "Blue Jeans (feat. Calcutta)",
+        "playedAt": "2026-12-15T14:25:59.387Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0hBRqPYPXhr1RkTDG3n4Mk",
+    "title": "The Secret of Us (Deluxe)",
+    "artist": "Gracie Abrams",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731dac3694b3289cd903cb3acf",
+    "spotifyUrl": "https://open.spotify.com/album/0hBRqPYPXhr1RkTDG3n4Mk",
+    "playedAt": "2026-12-15T14:21:58.851Z",
+    "tracks": [
+      {
+        "id": "7ne4VBA60CxGM75vw0EYad",
+        "name": "That\u2019s So True",
+        "playedAt": "2026-12-15T14:21:58.851Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6Q2Udysxg0bNVYU7lWxLo3",
+    "title": "to love and to lose",
+    "artist": "Dylan",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27322f14f47106a59f5478f7a22",
+    "spotifyUrl": "https://open.spotify.com/album/6Q2Udysxg0bNVYU7lWxLo3",
+    "playedAt": "2026-12-15T14:19:12.092Z",
+    "tracks": [
+      {
+        "id": "25KmVoAJzApNxuj6CDDwR5",
+        "name": "to love and to lose",
+        "playedAt": "2026-12-15T14:19:12.092Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6cunQQ7YZisYOoiFu2ywIq",
+    "title": "Up All Night",
+    "artist": "One Direction",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734a5584795dc73860653a9a3e",
+    "spotifyUrl": "https://open.spotify.com/album/6cunQQ7YZisYOoiFu2ywIq",
+    "playedAt": "2026-12-15T14:10:05.139Z",
+    "tracks": [
+      {
+        "id": "5G2c6FsfTzgYUzageCmfXY",
+        "name": "One Thing",
+        "playedAt": "2026-12-15T14:10:05.139Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1rQpraYqsFMzwTOJ3RPL0h",
+    "title": "PAPARAZZI HARDTEKK",
+    "artist": "TOPCHAD",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ad2a7e26407838d4a0c71f39",
+    "spotifyUrl": "https://open.spotify.com/album/1rQpraYqsFMzwTOJ3RPL0h",
+    "playedAt": "2026-12-15T14:05:02.474Z",
+    "tracks": [
+      {
+        "id": "50i11rzeJTbRiIzEeoP6J9",
+        "name": "PAPARAZZI HARDTEKK",
+        "playedAt": "2026-12-15T14:05:02.474Z"
+      }
+    ]
+  },
+  {
+    "albumId": "32rbtAOFQQXxxhlahQYJaa",
+    "title": "MONSTER (HARDSTYLE)",
+    "artist": "prodArvee",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736de5ff889f81a69e40c95e70",
+    "spotifyUrl": "https://open.spotify.com/album/32rbtAOFQQXxxhlahQYJaa",
+    "playedAt": "2026-12-15T14:03:17.678Z",
+    "tracks": [
+      {
+        "id": "06RxBloCoWJWshQKa4bdjN",
+        "name": "MONSTER (HARDSTYLE)",
+        "playedAt": "2026-12-15T14:03:17.678Z"
+      }
+    ]
+  },
+  {
+    "albumId": "56KejGFLhc1BOgOOzhhiIO",
+    "title": "BAD PIGGIES (FRENCHCORE)",
+    "artist": "Kale Toeter, MiniPool14",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ecb6ed020b30b30ae6858570",
+    "spotifyUrl": "https://open.spotify.com/album/56KejGFLhc1BOgOOzhhiIO",
+    "playedAt": "2026-12-15T14:00:25.543Z",
+    "tracks": [
+      {
+        "id": "2s4HjpFoWH2qHtrbcnNb4J",
+        "name": "BAD PIGGIES (FRENCHCORE)",
+        "playedAt": "2026-12-15T14:00:25.543Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3NCWqGIdbF0TGVCdwjgdVk",
+    "title": "On The Dance (Versions)",
+    "artist": "DAYV\u00d8NE1, Human Resource 404, YONCE, Rozer_rev",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27373152e71ea6584ad042d90ec",
+    "spotifyUrl": "https://open.spotify.com/album/3NCWqGIdbF0TGVCdwjgdVk",
+    "playedAt": "2026-12-15T13:59:11.556Z",
+    "tracks": [
+      {
+        "id": "5GL4SvM4eIjKV1qExnsWp5",
+        "name": "On The Dance",
+        "playedAt": "2026-12-15T13:59:11.556Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2ofnC4tYJzMHOyIXGRXI2P",
+    "title": "massacre",
+    "artist": "juno",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c7d57a8ac04ba0f6d4948f77",
+    "spotifyUrl": "https://open.spotify.com/album/2ofnC4tYJzMHOyIXGRXI2P",
+    "playedAt": "2026-12-15T13:58:00.983Z",
+    "tracks": [
+      {
+        "id": "623ksTnhULpynmoBs58Zig",
+        "name": "massacre",
+        "playedAt": "2026-12-15T13:58:00.983Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3R6LyqKqPRSJfXyUQbg9ET",
+    "title": "H4TE666",
+    "artist": "STAKILLAZ",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27319a3539e1af52a04d481e080",
+    "spotifyUrl": "https://open.spotify.com/album/3R6LyqKqPRSJfXyUQbg9ET",
+    "playedAt": "2026-12-15T13:56:05.987Z",
+    "tracks": [
+      {
+        "id": "3qI02NlJC5k9dUHh48TW3k",
+        "name": "H4TE666",
+        "playedAt": "2026-12-15T13:56:05.987Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5HwnmcDMLFqGQmBlXVNKUq",
+    "title": "FINAL ROUND",
+    "artist": "grindgwap",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27379b08f4763df2c0f39d236fe",
+    "spotifyUrl": "https://open.spotify.com/album/5HwnmcDMLFqGQmBlXVNKUq",
+    "playedAt": "2026-12-15T13:54:53.648Z",
+    "tracks": [
+      {
+        "id": "3cYNFmUBriW6Sn7DzLcqj3",
+        "name": "FINAL ROUND - SUPER SLOWED",
+        "playedAt": "2026-12-15T13:54:53.648Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1aUiGOSLtZ0Nn1xcCkX8NO",
+    "title": "I'm an Albatraoz",
+    "artist": "Amero, JUMPO, LLENES, UNDERGARDEN",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27383c45364ac9c0a63f96b0ff4",
+    "spotifyUrl": "https://open.spotify.com/album/1aUiGOSLtZ0Nn1xcCkX8NO",
+    "playedAt": "2026-12-15T13:53:04.086Z",
+    "tracks": [
+      {
+        "id": "0s3M6QAeKRGVdXDdQal2NN",
+        "name": "I'm an Albatraoz",
+        "playedAt": "2026-12-15T13:53:04.086Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5d1kkm20Ml6qvzwYobBLWF",
+    "title": "Cool For The Summer (Versions)",
+    "artist": "Enmity, LXMINAL",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733b30a8209354748dea0310c7",
+    "spotifyUrl": "https://open.spotify.com/album/5d1kkm20Ml6qvzwYobBLWF",
+    "playedAt": "2026-12-15T13:50:33.222Z",
+    "tracks": [
+      {
+        "id": "57DSdDI5AWXufUbFyRUHbI",
+        "name": "Cool For The Summer",
+        "playedAt": "2026-12-15T13:50:33.222Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3z8ZTNw28EC6ayqhkXc0LS",
+    "title": "ONYX HAVOC (Versions)",
+    "artist": "B4RDO",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f114ff349e3e37334649bb17",
+    "spotifyUrl": "https://open.spotify.com/album/3z8ZTNw28EC6ayqhkXc0LS",
+    "playedAt": "2026-12-15T13:37:06.144Z",
+    "tracks": [
+      {
+        "id": "2sAAAVROVzcKr4fJiP4Pw1",
+        "name": "ONYX HAVOC",
+        "playedAt": "2026-12-15T13:37:06.144Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7bU1coihoiSemXICiKe3Fr",
+    "title": "I SAW A DREAM THAT WOULDN\u2019T END",
+    "artist": "C18H22O2",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27305c499accfe4fe193053357b",
+    "spotifyUrl": "https://open.spotify.com/album/7bU1coihoiSemXICiKe3Fr",
+    "playedAt": "2026-12-15T13:35:05.570Z",
+    "tracks": [
+      {
+        "id": "0rZ9CVKF7X7vqJSxpLHQsy",
+        "name": "I SAW A DREAM THAT WOULDN\u2019T END",
+        "playedAt": "2026-12-15T13:35:05.570Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7riE9MawyjE0PGY6fKa5nq",
+    "title": "I Give You One Second Move!",
+    "artist": "lxews",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735f72493aa052ed725d8fb24b",
+    "spotifyUrl": "https://open.spotify.com/album/7riE9MawyjE0PGY6fKa5nq",
+    "playedAt": "2026-12-15T13:07:52.108Z",
+    "tracks": [
+      {
+        "id": "4Yfu1ivYRo8WHvYJD8WmA5",
+        "name": "I Give You One Second Move!",
+        "playedAt": "2026-12-15T13:07:52.108Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7zVaIUTtPrZXKnrNst07Ne",
+    "title": "XXXTEKK",
+    "artist": "thrubones",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27361c7a11b10b1f169c8e777b2",
+    "spotifyUrl": "https://open.spotify.com/album/7zVaIUTtPrZXKnrNst07Ne",
+    "playedAt": "2026-12-15T13:05:01.437Z",
+    "tracks": [
+      {
+        "id": "5El2YHSOQoiX1PHkw3rh2I",
+        "name": "XXXTEKK",
+        "playedAt": "2026-12-15T13:05:01.437Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5I5TQxjo552sdvcYbg6H2T",
+    "title": "RAGE",
+    "artist": "Adryx-G, Popcorn!",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a8fe9c62ecea6bfba75244f6",
+    "spotifyUrl": "https://open.spotify.com/album/5I5TQxjo552sdvcYbg6H2T",
+    "playedAt": "2026-12-15T13:03:28.733Z",
+    "tracks": [
+      {
+        "id": "7jYR9NimanFT8dxqlo7lES",
+        "name": "RAGE",
+        "playedAt": "2026-12-15T13:03:28.733Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0Q2EkNLQlR8HK3XWKsCjEe",
+    "title": "MEGALOVANIA (Hardtekk)",
+    "artist": "Auren, VLNCRSH",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733c442c3e28e4ba6441d83f04",
+    "spotifyUrl": "https://open.spotify.com/album/0Q2EkNLQlR8HK3XWKsCjEe",
+    "playedAt": "2026-12-15T13:00:53.253Z",
+    "tracks": [
+      {
+        "id": "0hp8XjP9Ej30kP43McMDQr",
+        "name": "MEGALOVANIA (Hardtekk) - Slowed + Low Honor",
+        "playedAt": "2026-12-15T13:00:53.253Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2Log0FskZyPg4YCwwcyNKs",
+    "title": "I WILL SURVIVE - HARDSTYLE",
+    "artist": "POSEIDON, ZYZZMODE",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735e0aa1cbb8bc584c149e81f0",
+    "spotifyUrl": "https://open.spotify.com/album/2Log0FskZyPg4YCwwcyNKs",
+    "playedAt": "2026-12-15T12:59:16.327Z",
+    "tracks": [
+      {
+        "id": "0VUrYfCTAg2pCP88xaVmvz",
+        "name": "I WILL SURVIVE - HARDSTYLE",
+        "playedAt": "2026-12-15T12:59:16.327Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0k0owH6ddwDW7TjbSVF9bd",
+    "title": "Domino (Hardstyle Agartha Versions)",
+    "artist": "Whito",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27323944d4f1979f3da624c308b",
+    "spotifyUrl": "https://open.spotify.com/album/0k0owH6ddwDW7TjbSVF9bd",
+    "playedAt": "2026-12-15T12:58:02.185Z",
+    "tracks": [
+      {
+        "id": "11uFt3Ma1RtSViywVfrzbj",
+        "name": "Domino",
+        "playedAt": "2026-12-15T12:58:02.185Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2yGmWV92ZllBmPxwfCC3bs",
+    "title": "XXX (HARDSTYLE)",
+    "artist": "YXMI",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27343e5c18f9255b76e1439887a",
+    "spotifyUrl": "https://open.spotify.com/album/2yGmWV92ZllBmPxwfCC3bs",
+    "playedAt": "2026-12-15T12:55:26.340Z",
+    "tracks": [
+      {
+        "id": "2809J6TCBF4aXVSmRijpPp",
+        "name": "XXX (HARDSTYLE) - SUPER SLOWED",
+        "playedAt": "2026-12-15T12:55:26.340Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1cnN7HScZKJJ1su5Tx8vBu",
+    "title": "S0N6F0RMYD34TH",
+    "artist": "STAKILLAZ, DISGRACEMODE",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e484e3b7bd1a8d92439187af",
+    "spotifyUrl": "https://open.spotify.com/album/1cnN7HScZKJJ1su5Tx8vBu",
+    "playedAt": "2026-12-15T12:52:50.549Z",
+    "tracks": [
+      {
+        "id": "5wxHA7uSqaGDwjzR0whxmr",
+        "name": "S0N6F0RMYD34TH - Super Slowed",
+        "playedAt": "2026-12-15T12:52:50.549Z"
+      }
+    ]
+  },
+  {
+    "albumId": "59dh4dMi0ULiIiTIbaO0lm",
+    "title": "Bang Bang Bang (Chainsaw Man) - Hardstyle Remix",
+    "artist": "Enmity",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d98fffd38b2d2969c7d77c4f",
+    "spotifyUrl": "https://open.spotify.com/album/59dh4dMi0ULiIiTIbaO0lm",
+    "playedAt": "2026-12-15T12:51:10.373Z",
+    "tracks": [
+      {
+        "id": "2sTasB8REYHfuknWxjPOBH",
+        "name": "BANG BANG BANG - Hardstyle",
+        "playedAt": "2026-12-15T12:51:10.373Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7mOP9sJ1JPGYJdfSdDxxFq",
+    "title": "AINSI BAS LA VIDA - HARDTEKK",
+    "artist": "Riogeovn",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27387f0c37ac84020f46cd015e7",
+    "spotifyUrl": "https://open.spotify.com/album/7mOP9sJ1JPGYJdfSdDxxFq",
+    "playedAt": "2026-12-15T12:49:17.026Z",
+    "tracks": [
+      {
+        "id": "6WHzaFvAlIWZm8uQAHOle3",
+        "name": "AINSI BAS LA VIDA - HARDTEKK",
+        "playedAt": "2026-12-15T12:49:17.026Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1sPQsHQSjYQh2aSpEG2u6B",
+    "title": "Blade x Into The Void x Speed is life",
+    "artist": "Pablo.Nix",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27332eed8e78df2d222977c3536",
+    "spotifyUrl": "https://open.spotify.com/album/1sPQsHQSjYQh2aSpEG2u6B",
+    "playedAt": "2026-12-15T12:46:50.473Z",
+    "tracks": [
+      {
+        "id": "5ybEwUJO3dSY3eBAxvul1g",
+        "name": "Blade x Into The Void x Speed is life",
+        "playedAt": "2026-12-15T12:46:50.473Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6SIlGA4woT5JXieMAvmyyp",
+    "title": "Jane! (Hoodtrap)",
+    "artist": "Qura, pipenpodol",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c1fc9ff610b60103bbd4491a",
+    "spotifyUrl": "https://open.spotify.com/album/6SIlGA4woT5JXieMAvmyyp",
+    "playedAt": "2026-12-15T12:27:49.536Z",
+    "tracks": [
+      {
+        "id": "22Iq5VFebuytraxL3rWSYu",
+        "name": "Jane! - Hoodtrap",
+        "playedAt": "2026-12-15T12:27:49.536Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1rTHmwhZwhhvivx3pdXXdo",
+    "title": "The Blue Notebooks (15 Years)",
+    "artist": "Max Richter",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e2821b1458ab996fdf2c47ad",
+    "spotifyUrl": "https://open.spotify.com/album/1rTHmwhZwhhvivx3pdXXdo",
+    "playedAt": "2026-12-15T11:43:41.316Z",
+    "tracks": [
+      {
+        "id": "56oReVXIfUO9xkX7pHmEU0",
+        "name": "On the Nature of Daylight",
+        "playedAt": "2026-12-15T11:43:41.316Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1TtdtRpeNYliHviOnhWdL7",
+    "title": "Minecraft - Volume Alpha",
+    "artist": "C418",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
+    "spotifyUrl": "https://open.spotify.com/album/1TtdtRpeNYliHviOnhWdL7",
+    "playedAt": "2026-12-15T11:37:29.049Z",
+    "tracks": [
+      {
+        "id": "2hLRXbh7TwezpksciMibG1",
+        "name": "Subwoofer Lullaby",
+        "playedAt": "2026-12-15T11:37:29.049Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3B61kSKTxlY36cYgzvf3cP",
+    "title": "Interstellar (Original Motion Picture Soundtrack) [Expanded Edition]",
+    "artist": "Hans Zimmer",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27381f04c407e0ec68e3dea6b2c",
+    "spotifyUrl": "https://open.spotify.com/album/3B61kSKTxlY36cYgzvf3cP",
+    "playedAt": "2026-12-15T11:33:59.932Z",
+    "tracks": [
+      {
+        "id": "6pWgRkpqVfxnj3WuIcJ7WP",
+        "name": "Cornfield Chase",
+        "playedAt": "2026-12-15T11:33:59.932Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3UQeJmHIKTmw7tYjgE0Cou",
+    "title": "I Saw a Condor Once",
+    "artist": "Murr",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e63debac06d9849dccedc78e",
+    "spotifyUrl": "https://open.spotify.com/album/3UQeJmHIKTmw7tYjgE0Cou",
+    "playedAt": "2026-12-15T11:31:52.452Z",
+    "tracks": [
+      {
+        "id": "2Qhg78OlOiqod94S0FvyU9",
+        "name": "Into the Sun",
+        "playedAt": "2026-12-15T11:31:52.452Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2ZNfnu3FxssHcv8voZtcoN",
+    "title": "Lifestream",
+    "artist": "friqtao",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737d03909beea3759dda7a567c",
+    "spotifyUrl": "https://open.spotify.com/album/2ZNfnu3FxssHcv8voZtcoN",
+    "playedAt": "2026-12-15T11:25:21.356Z",
+    "tracks": [
+      {
+        "id": "4h8ZyCqGdaDoyrXbO3mKGj",
+        "name": "Woke up in Japan",
+        "playedAt": "2026-12-15T11:25:21.356Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3BgSqHycLkevz25f9xyyC3",
+    "title": "Prison Realm Theme (from Jujutsu Kaisen) [Epic Version]",
+    "artist": "Paul Drew",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273767f7ec54760e4b6d16feae4",
+    "spotifyUrl": "https://open.spotify.com/album/3BgSqHycLkevz25f9xyyC3",
+    "playedAt": "2026-12-15T11:22:38.356Z",
+    "tracks": [
+      {
+        "id": "6n2lwAeqK0LWMEEfSlx3Ss",
+        "name": "Prison Realm Theme (from Jujutsu Kaisen) - Epic Version",
+        "playedAt": "2026-12-15T11:22:38.356Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2T8GtaQ5gtrDKUVrnK8RBm",
+    "title": "Twins",
+    "artist": "Elia Lo Monaco",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27361019071e1eefb78cc52f759",
+    "spotifyUrl": "https://open.spotify.com/album/2T8GtaQ5gtrDKUVrnK8RBm",
+    "playedAt": "2026-12-15T11:18:06.771Z",
+    "tracks": [
+      {
+        "id": "2opZeNOAXqoi0DNlvWMsO8",
+        "name": "Twins",
+        "playedAt": "2026-12-15T11:18:06.771Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6tUj8nIuyAasA7UrUOPpz0",
+    "title": "Chainsaw Man: Reze Arc Piano Collection",
+    "artist": "The Dreamer Piano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735d03a3c538d03127723486e1",
+    "spotifyUrl": "https://open.spotify.com/album/6tUj8nIuyAasA7UrUOPpz0",
+    "playedAt": "2026-12-15T11:15:44.259Z",
+    "tracks": [
+      {
+        "id": "4cB89mvYb4huiqxxsAD7mV",
+        "name": "the city mouse and the country mouse",
+        "playedAt": "2026-12-15T11:15:44.259Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0Upf93Xj5cfyCGWy9nnEq6",
+    "title": "The World Falls Apart When You're Not Here",
+    "artist": "Eric Christian",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738af58063974b2db6f82534c7",
+    "spotifyUrl": "https://open.spotify.com/album/0Upf93Xj5cfyCGWy9nnEq6",
+    "playedAt": "2026-12-15T11:13:04.556Z",
+    "tracks": [
+      {
+        "id": "0iNxzcF1DbGfssIqkzquxO",
+        "name": "The World Falls Apart When You're Not Here",
+        "playedAt": "2026-12-15T11:13:04.556Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2YenwC8BpVxNLQaCUuobF1",
+    "title": "1999",
+    "artist": "Gede Yudis",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273526add334d8080732f0e8677",
+    "spotifyUrl": "https://open.spotify.com/album/2YenwC8BpVxNLQaCUuobF1",
+    "playedAt": "2026-12-15T11:09:22.371Z",
+    "tracks": [
+      {
+        "id": "04lTKUcsfeXzzUULRtn4Iq",
+        "name": "growth",
+        "playedAt": "2026-12-15T11:09:22.371Z"
+      }
+    ]
+  },
+  {
     "albumId": "06bEzCN3GmgK2lnFi83sh6",
     "title": "felice s\u00ec, ma tutto sbagliato",
     "artist": "Marco Mengoni",
@@ -9601,37 +10276,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
     "spotifyUrl": "https://open.spotify.com/album/6s84u2TUpR3wdUv4NgKA2j",
     "playedAt": "2026-11-24T16:31:02.400Z"
-  },
-  {
-    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
-    "title": "La La Land (Original Motion Picture Soundtrack)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
-    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
-    "playedAt": "2026-11-24T07:14:17.129Z"
-  },
-  {
-    "albumId": "0HYwlr4Y6ZSIV4gvHw4xX8",
-    "title": "Little Miss Sunshine (Original Motion Picture Soundtrack)",
-    "artist": "DeVotchKa, Mychael Danna",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27336f2b6337e5ba290f2f6134d",
-    "spotifyUrl": "https://open.spotify.com/album/0HYwlr4Y6ZSIV4gvHw4xX8",
-    "playedAt": "2026-11-23T23:31:36.885Z"
-  },
-  {
-    "albumId": "2TRV3QngI7thvdTGbjo65J",
-    "title": "Graveyard",
-    "artist": "Lucy Blue",
-    "cover": "https://i.scdn.co/image/ab6742d3000053b7edeef31f149b83a66736fc3f",
-    "spotifyUrl": "https://open.spotify.com/album/2TRV3QngI7thvdTGbjo65J",
-    "playedAt": "2026-11-23T22:15:05.624Z"
-  },
-  {
-    "albumId": "7fRrTyKvE4Skh93v97gtcU",
-    "title": "dont smile at me",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a9f6c04ba168640b48aa5795",
-    "spotifyUrl": "https://open.spotify.com/album/7fRrTyKvE4Skh93v97gtcU",
-    "playedAt": "2026-11-23T21:47:10.722Z"
   }
 ]
