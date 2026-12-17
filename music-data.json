@@ -1,5 +1,195 @@
 [
   {
+    "albumId": "1FJVbtVFLARPKbn1HepNh1",
+    "title": "Secret Life",
+    "artist": "Fred again.., Brian Eno",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a9b0cf4827dd4bc73f2f0699",
+    "spotifyUrl": "https://open.spotify.com/album/1FJVbtVFLARPKbn1HepNh1",
+    "playedAt": "2026-12-17T01:38:43.812Z",
+    "tracks": [
+      {
+        "id": "1leXj0r8M0dMFNWbRxq2Xe",
+        "name": "Follow",
+        "playedAt": "2026-12-17T01:38:43.812Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
+    "title": "9 months & 50 hours",
+    "artist": "Fred again.., LATIN MAFIA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
+    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
+    "playedAt": "2026-12-17T01:37:03.438Z",
+    "tracks": [
+      {
+        "id": "16WxbPKGXnphCK8UsilodJ",
+        "name": "Quiereme",
+        "playedAt": "2026-12-17T01:37:03.438Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3DQueEd1Ft9PHWgovDzPKh",
+    "title": "ten days",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739574df129a4a2f4fa4990286",
+    "spotifyUrl": "https://open.spotify.com/album/3DQueEd1Ft9PHWgovDzPKh",
+    "playedAt": "2026-12-17T01:34:07.839Z",
+    "tracks": [
+      {
+        "id": "3DzWFxyzsAVblVNndiU9CW",
+        "name": "i saw you",
+        "playedAt": "2026-12-17T01:34:07.839Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2lbCB2zwGvqqn7IkRQGaEo",
+    "title": "FREE SPIRITS",
+    "artist": "CA7RIEL & Paco Amoroso",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733823175f775778367d5665d3",
+    "spotifyUrl": "https://open.spotify.com/album/2lbCB2zwGvqqn7IkRQGaEo",
+    "playedAt": "2026-12-17T01:30:26.731Z",
+    "tracks": [
+      {
+        "id": "2UpI3u7oR5cHrHPAaH46hf",
+        "name": "Lo Quiero Ya !",
+        "playedAt": "2026-12-17T01:30:26.731Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5q2iMctlDvEMYVIawF6Vop",
+    "title": "Actual Life 3 (January 1 - September 9 2022)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737f8859341a395010424f106b",
+    "spotifyUrl": "https://open.spotify.com/album/5q2iMctlDvEMYVIawF6Vop",
+    "playedAt": "2026-12-17T01:27:09.025Z",
+    "tracks": [
+      {
+        "id": "09Rv6ctDE0t9z8zk5FINg8",
+        "name": "Danielle (smile on my face)",
+        "playedAt": "2026-12-17T01:27:09.025Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0SFtIrRytNI4kcf93Tbhdf",
+    "title": "Actual Life 2 (February 2 - October 15 2021)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c506dbc3f05d3ce4daf355c4",
+    "spotifyUrl": "https://open.spotify.com/album/0SFtIrRytNI4kcf93Tbhdf",
+    "playedAt": "2026-12-17T01:23:47.342Z",
+    "tracks": [
+      {
+        "id": "4AGwu2Zn3sYmR2s2y3vfft",
+        "name": "Hannah (the sun)",
+        "playedAt": "2026-12-17T01:23:47.342Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1P3t63miBEpa4OqlIipdSB",
+    "title": "solo (KETTAMA remix)",
+    "artist": "KETTAMA, Fred again.., Blanco",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ebd4b3c3d576795cd4eda368",
+    "spotifyUrl": "https://open.spotify.com/album/1P3t63miBEpa4OqlIipdSB",
+    "playedAt": "2026-12-17T01:20:30.032Z",
+    "tracks": [
+      {
+        "id": "2cmtyqW7yIflk6OEQDH2G6",
+        "name": "solo - KETTAMA remix",
+        "playedAt": "2026-12-17T01:20:30.032Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1P3t63miBEpa4OqlIipdSB",
+    "title": "solo (KETTAMA remix)",
+    "artist": "KETTAMA, Fred again.., Blanco",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ebd4b3c3d576795cd4eda368",
+    "spotifyUrl": "https://open.spotify.com/album/1P3t63miBEpa4OqlIipdSB",
+    "playedAt": "2026-12-16T19:41:45.278Z",
+    "tracks": [
+      {
+        "id": "2cmtyqW7yIflk6OEQDH2G6",
+        "name": "solo - KETTAMA remix",
+        "playedAt": "2026-12-16T19:41:45.278Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6o86bV7TAt5x4exc2qLDqC",
+    "title": "Actual Life (April 14 - December 17 2020)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273723d4df900fd02eff83579d9",
+    "spotifyUrl": "https://open.spotify.com/album/6o86bV7TAt5x4exc2qLDqC",
+    "playedAt": "2026-12-16T19:36:10.315Z",
+    "tracks": [
+      {
+        "id": "24CoUR3GwPXeWJzGizLzhR",
+        "name": "Angie (i\u2019ve been lost) [feat. Angie McMahon]",
+        "playedAt": "2026-12-16T19:36:10.315Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3DQueEd1Ft9PHWgovDzPKh",
+    "title": "ten days",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739574df129a4a2f4fa4990286",
+    "spotifyUrl": "https://open.spotify.com/album/3DQueEd1Ft9PHWgovDzPKh",
+    "playedAt": "2026-12-16T19:29:28.471Z",
+    "tracks": [
+      {
+        "id": "6twB0uYXJYW9t5GHfYaQ3i",
+        "name": "ten",
+        "playedAt": "2026-12-16T19:29:28.471Z"
+      },
+      {
+        "id": "3DzWFxyzsAVblVNndiU9CW",
+        "name": "i saw you",
+        "playedAt": "2026-12-16T14:40:11.790Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2ClZ9xWAYg1BH8zkR96dJo",
+    "title": "USB",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
+    "spotifyUrl": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo",
+    "playedAt": "2026-12-16T19:26:26.378Z",
+    "tracks": [
+      {
+        "id": "2h8PCZRGBv7ayMVmWidpvd",
+        "name": "leavemealone",
+        "playedAt": "2026-12-16T19:26:26.378Z"
+      },
+      {
+        "id": "5oWijRu5zehcmNRdlO9D7o",
+        "name": "Lights Burn Dimmer",
+        "playedAt": "2026-12-16T15:09:40.194Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
+    "title": "9 months & 50 hours",
+    "artist": "Fred again.., LATIN MAFIA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
+    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
+    "playedAt": "2026-12-16T19:21:24.720Z",
+    "tracks": [
+      {
+        "id": "5B579RUazOpBcuxjTZWnMs",
+        "name": "Te Estoy Correteando",
+        "playedAt": "2026-12-16T19:21:24.720Z"
+      }
+    ]
+  },
+  {
     "albumId": "0o1RGF3A02UN1aVAX1SLuQ",
     "title": "DAISY",
     "artist": "rusowsky",
@@ -11,21 +201,6 @@
         "id": "5jysHNTiZcXz83qaIXl3vf",
         "name": "pink + pink",
         "playedAt": "2026-12-16T18:39:16.237Z"
-      }
-    ]
-  },
-  {
-    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
-    "title": "9 months & 50 hours",
-    "artist": "Fred again.., LATIN MAFIA",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
-    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
-    "playedAt": "2026-12-16T18:36:13.656Z",
-    "tracks": [
-      {
-        "id": "5B579RUazOpBcuxjTZWnMs",
-        "name": "Te Estoy Correteando",
-        "playedAt": "2026-12-16T18:36:13.656Z"
       }
     ]
   },
@@ -380,21 +555,6 @@
     ]
   },
   {
-    "albumId": "2ClZ9xWAYg1BH8zkR96dJo",
-    "title": "USB",
-    "artist": "Fred again..",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
-    "spotifyUrl": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo",
-    "playedAt": "2026-12-16T15:09:40.194Z",
-    "tracks": [
-      {
-        "id": "5oWijRu5zehcmNRdlO9D7o",
-        "name": "Lights Burn Dimmer",
-        "playedAt": "2026-12-16T15:09:40.194Z"
-      }
-    ]
-  },
-  {
     "albumId": "5q2iMctlDvEMYVIawF6Vop",
     "title": "Actual Life 3 (January 1 - September 9 2022)",
     "artist": "Fred again..",
@@ -426,21 +586,6 @@
         "id": "0Y2QAFRdkzrNAJDPJ5lATF",
         "name": "Talk of the Town",
         "playedAt": "2026-12-16T14:48:53.536Z"
-      }
-    ]
-  },
-  {
-    "albumId": "3DQueEd1Ft9PHWgovDzPKh",
-    "title": "ten days",
-    "artist": "Fred again..",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739574df129a4a2f4fa4990286",
-    "spotifyUrl": "https://open.spotify.com/album/3DQueEd1Ft9PHWgovDzPKh",
-    "playedAt": "2026-12-16T14:40:11.790Z",
-    "tracks": [
-      {
-        "id": "3DzWFxyzsAVblVNndiU9CW",
-        "name": "i saw you",
-        "playedAt": "2026-12-16T14:40:11.790Z"
       }
     ]
   },
@@ -10539,37 +10684,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2737a4d8a5b8e0cbd971b208b17",
     "spotifyUrl": "https://open.spotify.com/album/1DNIKipCzMe5lmtph82LGj",
     "playedAt": "2026-11-26T07:29:07.133Z"
-  },
-  {
-    "albumId": "7M1SPtLsl3NDuEN3atMUqw",
-    "title": "Autumn",
-    "artist": "Austin Farwell",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730af2e99ec0fa4ded6193f317",
-    "spotifyUrl": "https://open.spotify.com/album/7M1SPtLsl3NDuEN3atMUqw",
-    "playedAt": "2026-11-26T01:17:33.034Z"
-  },
-  {
-    "albumId": "1ihmMSAGskk24nxkCOdLZX",
-    "title": "J'ai fait une compilation",
-    "artist": "Vulax",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737f36cd706d9426482e527b3a",
-    "spotifyUrl": "https://open.spotify.com/album/1ihmMSAGskk24nxkCOdLZX",
-    "playedAt": "2026-11-26T01:11:40.928Z"
-  },
-  {
-    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
-    "title": "La La Land (Original Motion Picture Soundtrack)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
-    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
-    "playedAt": "2026-11-26T01:09:30.954Z"
-  },
-  {
-    "albumId": "2csFa6zpizG4hDUqQgj95C",
-    "title": "Stand Up (From Harriet)",
-    "artist": "Cynthia Erivo",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f8ba08c8d763767d8186d5b7",
-    "spotifyUrl": "https://open.spotify.com/album/2csFa6zpizG4hDUqQgj95C",
-    "playedAt": "2026-11-25T20:07:45.696Z"
   }
 ]
