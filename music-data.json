@@ -1,5 +1,290 @@
 [
   {
+    "albumId": "3TETVBb6q7S5j53sx2nzoU",
+    "title": "when december comes",
+    "artist": "Liv Romano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27327df641b2a63df289836668b",
+    "spotifyUrl": "https://open.spotify.com/album/3TETVBb6q7S5j53sx2nzoU",
+    "playedAt": "2026-12-17T09:12:57.594Z",
+    "tracks": [
+      {
+        "id": "0mj7MwKARfbNI55PyAJwQO",
+        "name": "when december comes",
+        "playedAt": "2026-12-17T09:12:57.594Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5vmJ1xWkA9gU8IBSn6gAck",
+    "title": "From My Side",
+    "artist": "Karly Bowman",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736f036745ab0e2a1a57710702",
+    "spotifyUrl": "https://open.spotify.com/album/5vmJ1xWkA9gU8IBSn6gAck",
+    "playedAt": "2026-12-17T09:09:49.144Z",
+    "tracks": [
+      {
+        "id": "0PuPIQIsX4RfzWJWjuBtRg",
+        "name": "Rust",
+        "playedAt": "2026-12-17T09:09:49.144Z"
+      }
+    ]
+  },
+  {
+    "albumId": "23rXBo1XOZ1R9NTTqEsAuB",
+    "title": "Home",
+    "artist": "Lucy Blue",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273299a86df94858e49b1ceea31",
+    "spotifyUrl": "https://open.spotify.com/album/23rXBo1XOZ1R9NTTqEsAuB",
+    "playedAt": "2026-12-17T09:05:50.039Z",
+    "tracks": [
+      {
+        "id": "4JgBmGJSE9oiOSiLRQW3Oe",
+        "name": "Home",
+        "playedAt": "2026-12-17T09:05:50.039Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0E2GmI9pfshtMd9OjNVPhj",
+    "title": "My mess",
+    "artist": "Lucy Blue",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27331347bfede7619ad48fda761",
+    "spotifyUrl": "https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj",
+    "playedAt": "2026-12-17T09:02:54.026Z",
+    "tracks": [
+      {
+        "id": "7vWAiI1ApTNL6cWKqOaat2",
+        "name": "My mess",
+        "playedAt": "2026-12-17T09:02:54.026Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5N8OMDkUAP72hONlMHUoGC",
+    "title": "Estilo R'S",
+    "artist": "El De Las R's",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e289b293c83a40ca388a78a3",
+    "spotifyUrl": "https://open.spotify.com/album/5N8OMDkUAP72hONlMHUoGC",
+    "playedAt": "2026-12-17T08:12:17.974Z",
+    "tracks": [
+      {
+        "id": "1aXLwQcE70KET9Qc0wdURd",
+        "name": "La Cheyenne",
+        "playedAt": "2026-12-17T08:12:17.974Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
+    "title": "9 months & 50 hours",
+    "artist": "Fred again.., LATIN MAFIA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
+    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
+    "playedAt": "2026-12-17T08:09:55.244Z",
+    "tracks": [
+      {
+        "id": "5B579RUazOpBcuxjTZWnMs",
+        "name": "Te Estoy Correteando",
+        "playedAt": "2026-12-17T08:09:55.244Z"
+      },
+      {
+        "id": "5PE1xJ7cIpJbVqqrKtQxJJ",
+        "name": "Alvafro",
+        "playedAt": "2026-12-17T02:32:29.014Z"
+      },
+      {
+        "id": "5p8diKLl1u9ALp50p7LP6h",
+        "name": "Piensas En Mi",
+        "playedAt": "2026-12-17T02:13:22.594Z"
+      },
+      {
+        "id": "1kBT6WgdeU7yYwSmYq5Qlx",
+        "name": "casino143 (Rue De La Fortuna Remix)",
+        "playedAt": "2026-12-17T02:02:34.532Z"
+      },
+      {
+        "id": "16WxbPKGXnphCK8UsilodJ",
+        "name": "Quiereme",
+        "playedAt": "2026-12-17T01:37:03.438Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6o86bV7TAt5x4exc2qLDqC",
+    "title": "Actual Life (April 14 - December 17 2020)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273723d4df900fd02eff83579d9",
+    "spotifyUrl": "https://open.spotify.com/album/6o86bV7TAt5x4exc2qLDqC",
+    "playedAt": "2026-12-17T02:44:54.249Z",
+    "tracks": [
+      {
+        "id": "4obJRBmV1AnO09jj03zIqk",
+        "name": "Julia (deep diving)",
+        "playedAt": "2026-12-17T02:44:54.249Z"
+      },
+      {
+        "id": "6Ao5d7TMQ92h87jQqSHGyw",
+        "name": "Kyle (i found you)",
+        "playedAt": "2026-12-17T02:39:56.700Z"
+      },
+      {
+        "id": "1zAIRb8mTj8CcAUXW2FoMd",
+        "name": "Dermot (see yourself in my eyes)",
+        "playedAt": "2026-12-17T02:20:49.718Z"
+      },
+      {
+        "id": "5Z8Dj3LtbyCMiwE86rhg2f",
+        "name": "Marea (we\u2019ve lost dancing)",
+        "playedAt": "2026-12-17T01:59:35.341Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0SFtIrRytNI4kcf93Tbhdf",
+    "title": "Actual Life 2 (February 2 - October 15 2021)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c506dbc3f05d3ce4daf355c4",
+    "spotifyUrl": "https://open.spotify.com/album/0SFtIrRytNI4kcf93Tbhdf",
+    "playedAt": "2026-12-17T02:43:39.444Z",
+    "tracks": [
+      {
+        "id": "521n5wagIZ1522mA2ynHDL",
+        "name": "Tate (how i feel)",
+        "playedAt": "2026-12-17T02:43:39.444Z"
+      },
+      {
+        "id": "1vW12BfxjOQKYElBm9ttW9",
+        "name": "Billie (loving arms)",
+        "playedAt": "2026-12-17T02:17:00.437Z"
+      },
+      {
+        "id": "4AGwu2Zn3sYmR2s2y3vfft",
+        "name": "Hannah (the sun)",
+        "playedAt": "2026-12-17T01:23:47.342Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5q2iMctlDvEMYVIawF6Vop",
+    "title": "Actual Life 3 (January 1 - September 9 2022)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737f8859341a395010424f106b",
+    "spotifyUrl": "https://open.spotify.com/album/5q2iMctlDvEMYVIawF6Vop",
+    "playedAt": "2026-12-17T02:36:40.193Z",
+    "tracks": [
+      {
+        "id": "5w9upngVRHNjdZcRC7Xxr2",
+        "name": "Delilah (pull me out of this)",
+        "playedAt": "2026-12-17T02:36:40.193Z"
+      },
+      {
+        "id": "1tOEEEM8DFyZq3CxSHeq5f",
+        "name": "Kammy (like i do)",
+        "playedAt": "2026-12-17T01:46:00.603Z"
+      },
+      {
+        "id": "7c584s9RZQzkJDoC08VDJB",
+        "name": "Bleu (better with time)",
+        "playedAt": "2026-12-17T01:42:01.242Z"
+      },
+      {
+        "id": "09Rv6ctDE0t9z8zk5FINg8",
+        "name": "Danielle (smile on my face)",
+        "playedAt": "2026-12-17T01:27:09.025Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2ClZ9xWAYg1BH8zkR96dJo",
+    "title": "USB",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
+    "spotifyUrl": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo",
+    "playedAt": "2026-12-17T02:28:30.414Z",
+    "tracks": [
+      {
+        "id": "5oWijRu5zehcmNRdlO9D7o",
+        "name": "Lights Burn Dimmer",
+        "playedAt": "2026-12-17T02:28:30.414Z"
+      },
+      {
+        "id": "1Xwmm4J0BYmSRush63By5y",
+        "name": "Jungle",
+        "playedAt": "2026-12-17T02:24:09.017Z"
+      },
+      {
+        "id": "1O8jgjoGRcRwcD4QPQbz8S",
+        "name": "Talk of the Town",
+        "playedAt": "2026-12-17T01:54:49.501Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3DQueEd1Ft9PHWgovDzPKh",
+    "title": "ten days",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739574df129a4a2f4fa4990286",
+    "spotifyUrl": "https://open.spotify.com/album/3DQueEd1Ft9PHWgovDzPKh",
+    "playedAt": "2026-12-17T02:10:04.042Z",
+    "tracks": [
+      {
+        "id": "4IHblO52meh2jwqES1BA7X",
+        "name": "fear less",
+        "playedAt": "2026-12-17T02:10:04.042Z"
+      },
+      {
+        "id": "3DzWFxyzsAVblVNndiU9CW",
+        "name": "i saw you",
+        "playedAt": "2026-12-17T01:34:07.839Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4feYoBaeQJUrYygOD4A0DF",
+    "title": "Strong",
+    "artist": "Romy, Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27326a6aea50dcd3867253ebcc5",
+    "spotifyUrl": "https://open.spotify.com/album/4feYoBaeQJUrYygOD4A0DF",
+    "playedAt": "2026-12-17T02:06:29.141Z",
+    "tracks": [
+      {
+        "id": "5bF00VrMY3FwnQDgoP4Gnk",
+        "name": "Strong",
+        "playedAt": "2026-12-17T02:06:29.141Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7tWP3OG5dWphctKg4NMACt",
+    "title": "Quest For Fire",
+    "artist": "Skrillex",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732a7e34a68952017d900c6bb8",
+    "spotifyUrl": "https://open.spotify.com/album/7tWP3OG5dWphctKg4NMACt",
+    "playedAt": "2026-12-17T01:51:35.141Z",
+    "tracks": [
+      {
+        "id": "74fmYjFwt9CqEFAh8ybeBD",
+        "name": "Rumble",
+        "playedAt": "2026-12-17T01:51:35.141Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1IEciM4FXTPO7mdfKuOCIB",
+    "title": "light dark light",
+    "artist": "Fred again.., Angie McMahon",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738017c1a5e9b88af1ef620047",
+    "spotifyUrl": "https://open.spotify.com/album/1IEciM4FXTPO7mdfKuOCIB",
+    "playedAt": "2026-12-17T01:49:08.043Z",
+    "tracks": [
+      {
+        "id": "3Vy7CVpqU7QVCkxRV4iV9I",
+        "name": "light dark light",
+        "playedAt": "2026-12-17T01:49:08.043Z"
+      }
+    ]
+  },
+  {
     "albumId": "1FJVbtVFLARPKbn1HepNh1",
     "title": "Secret Life",
     "artist": "Fred again.., Brian Eno",
@@ -15,36 +300,6 @@
     ]
   },
   {
-    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
-    "title": "9 months & 50 hours",
-    "artist": "Fred again.., LATIN MAFIA",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
-    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
-    "playedAt": "2026-12-17T01:37:03.438Z",
-    "tracks": [
-      {
-        "id": "16WxbPKGXnphCK8UsilodJ",
-        "name": "Quiereme",
-        "playedAt": "2026-12-17T01:37:03.438Z"
-      }
-    ]
-  },
-  {
-    "albumId": "3DQueEd1Ft9PHWgovDzPKh",
-    "title": "ten days",
-    "artist": "Fred again..",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739574df129a4a2f4fa4990286",
-    "spotifyUrl": "https://open.spotify.com/album/3DQueEd1Ft9PHWgovDzPKh",
-    "playedAt": "2026-12-17T01:34:07.839Z",
-    "tracks": [
-      {
-        "id": "3DzWFxyzsAVblVNndiU9CW",
-        "name": "i saw you",
-        "playedAt": "2026-12-17T01:34:07.839Z"
-      }
-    ]
-  },
-  {
     "albumId": "2lbCB2zwGvqqn7IkRQGaEo",
     "title": "FREE SPIRITS",
     "artist": "CA7RIEL & Paco Amoroso",
@@ -56,36 +311,6 @@
         "id": "2UpI3u7oR5cHrHPAaH46hf",
         "name": "Lo Quiero Ya !",
         "playedAt": "2026-12-17T01:30:26.731Z"
-      }
-    ]
-  },
-  {
-    "albumId": "5q2iMctlDvEMYVIawF6Vop",
-    "title": "Actual Life 3 (January 1 - September 9 2022)",
-    "artist": "Fred again..",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737f8859341a395010424f106b",
-    "spotifyUrl": "https://open.spotify.com/album/5q2iMctlDvEMYVIawF6Vop",
-    "playedAt": "2026-12-17T01:27:09.025Z",
-    "tracks": [
-      {
-        "id": "09Rv6ctDE0t9z8zk5FINg8",
-        "name": "Danielle (smile on my face)",
-        "playedAt": "2026-12-17T01:27:09.025Z"
-      }
-    ]
-  },
-  {
-    "albumId": "0SFtIrRytNI4kcf93Tbhdf",
-    "title": "Actual Life 2 (February 2 - October 15 2021)",
-    "artist": "Fred again..",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c506dbc3f05d3ce4daf355c4",
-    "spotifyUrl": "https://open.spotify.com/album/0SFtIrRytNI4kcf93Tbhdf",
-    "playedAt": "2026-12-17T01:23:47.342Z",
-    "tracks": [
-      {
-        "id": "4AGwu2Zn3sYmR2s2y3vfft",
-        "name": "Hannah (the sun)",
-        "playedAt": "2026-12-17T01:23:47.342Z"
       }
     ]
   },
@@ -10580,109 +10805,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2733f0031ff68dfe083c344937a",
     "spotifyUrl": "https://open.spotify.com/album/4mQvB7fn6YdSJI2PpIrOTF",
     "playedAt": "2026-11-26T09:18:27.545Z"
-  },
-  {
-    "albumId": "7kFCPjhE8QIALEWQUqSoDT",
-    "title": "In The Heart Of The Sea (Original Motion Picture Soundtrack)",
-    "artist": "Roque Ba\u00f1os",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734a4ac78c851edfbd829559c9",
-    "spotifyUrl": "https://open.spotify.com/album/7kFCPjhE8QIALEWQUqSoDT",
-    "playedAt": "2026-11-26T09:12:40.335Z"
-  },
-  {
-    "albumId": "4Kw7yE7xBZdHrvkTswoQq4",
-    "title": "Love Actually (Original Motion Picture Score)",
-    "artist": "Craig Armstrong",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736daf77eef4db05f3e973fe53",
-    "spotifyUrl": "https://open.spotify.com/album/4Kw7yE7xBZdHrvkTswoQq4",
-    "playedAt": "2026-11-26T09:08:01.330Z"
-  },
-  {
-    "albumId": "1a3bPxqE3iUwRI3Wevzu8I",
-    "title": "Hope Gap (Original Motion Picture Soundtrack)",
-    "artist": "Alex Heffes",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735242a26d9455f8c14a2b6ac9",
-    "spotifyUrl": "https://open.spotify.com/album/1a3bPxqE3iUwRI3Wevzu8I",
-    "playedAt": "2026-11-26T08:56:16.837Z"
-  },
-  {
-    "albumId": "1xacmDkSJr9e32LulfPuF9",
-    "title": "Meet Joe Black",
-    "artist": "Thomas Newman",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f0dbb14f8889f2d82e7d27ee",
-    "spotifyUrl": "https://open.spotify.com/album/1xacmDkSJr9e32LulfPuF9",
-    "playedAt": "2026-11-26T08:54:14.329Z"
-  },
-  {
-    "albumId": "1RHPDIiqVdvY2zIyWJF9IH",
-    "title": "The Bridges Of Madison County Original Sound Track",
-    "artist": "Lennie Niehaus, Clint Eastwood",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c8dd604978f6f757b71c1f81",
-    "spotifyUrl": "https://open.spotify.com/album/1RHPDIiqVdvY2zIyWJF9IH",
-    "playedAt": "2026-11-26T08:52:21.598Z"
-  },
-  {
-    "albumId": "02VRifrsiTM73hPGjXduRQ",
-    "title": "The Theory of Everything (Original Motion Picture Soundtrack)",
-    "artist": "J\u00f3hann J\u00f3hannsson",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27335f29c49f7e47f24df12eeb9",
-    "spotifyUrl": "https://open.spotify.com/album/02VRifrsiTM73hPGjXduRQ",
-    "playedAt": "2026-11-26T08:44:23.851Z"
-  },
-  {
-    "albumId": "5GSdUC9xT8nv0NG7gXV8No",
-    "title": "About Time",
-    "artist": "Nick Laird-Clowes",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27321d2f32ee49927dd948f5a7a",
-    "spotifyUrl": "https://open.spotify.com/album/5GSdUC9xT8nv0NG7gXV8No",
-    "playedAt": "2026-11-26T08:39:17.518Z"
-  },
-  {
-    "albumId": "56tMZpaMFVGHVANtEIJl17",
-    "title": "Lo Imposible (Original Motion Picture Soundtrack)",
-    "artist": "Fernando Vel\u00e1zquez",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27321788d98c759e501a7debf45",
-    "spotifyUrl": "https://open.spotify.com/album/56tMZpaMFVGHVANtEIJl17",
-    "playedAt": "2026-11-26T08:35:18.157Z"
-  },
-  {
-    "albumId": "7unO1Rhkr8bhZaE3y0QRU3",
-    "title": "Op. 1: Multiverse",
-    "artist": "Hikaru Shirosu",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a9db42531698f416ab06e157",
-    "spotifyUrl": "https://open.spotify.com/album/7unO1Rhkr8bhZaE3y0QRU3",
-    "playedAt": "2026-11-26T07:40:37.291Z"
-  },
-  {
-    "albumId": "2uEMIxWZXqUoGdHtTD7Tom",
-    "title": "CHAINSAW MAN THE MOVIE: REZE ARC original soundtrack -summer's end-",
-    "artist": "kensuke ushio",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735bf8b362e97fdbfbb8ea4685",
-    "spotifyUrl": "https://open.spotify.com/album/2uEMIxWZXqUoGdHtTD7Tom",
-    "playedAt": "2026-11-26T07:38:00.744Z"
-  },
-  {
-    "albumId": "0fJDCdcog8975mFnYSCKZT",
-    "title": "If Beale Street Could Talk (Original Motion Picture Score)",
-    "artist": "Nicholas Britell",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d8be3798399b637599dcab05",
-    "spotifyUrl": "https://open.spotify.com/album/0fJDCdcog8975mFnYSCKZT",
-    "playedAt": "2026-11-26T07:33:54.792Z"
-  },
-  {
-    "albumId": "1oMUAeEeA32eaJOhrlbM1a",
-    "title": "Preludes, Book 1 - Streams",
-    "artist": "Yehezkel Raz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27379a6feffee4d1f96bc176d9c",
-    "spotifyUrl": "https://open.spotify.com/album/1oMUAeEeA32eaJOhrlbM1a",
-    "playedAt": "2026-11-26T07:30:58.529Z"
-  },
-  {
-    "albumId": "1DNIKipCzMe5lmtph82LGj",
-    "title": "The Andy Warhol Diaries (Soundtrack from the Netflix Series)",
-    "artist": "Brad Oberhofer, Oberhofer",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737a4d8a5b8e0cbd971b208b17",
-    "spotifyUrl": "https://open.spotify.com/album/1DNIKipCzMe5lmtph82LGj",
-    "playedAt": "2026-11-26T07:29:07.133Z"
   }
 ]
