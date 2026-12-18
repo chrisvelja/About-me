@@ -1,5 +1,435 @@
 [
   {
+    "albumId": "2AgQHiCnhTpiOwZ29rrZ6v",
+    "title": "D.A.N.C.E (From F1\u00ae The Movie)",
+    "artist": "Peggy Gou, F1 The Album",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732ddb97615ce57a303e159b58",
+    "spotifyUrl": "https://open.spotify.com/album/2AgQHiCnhTpiOwZ29rrZ6v",
+    "playedAt": "2026-12-18T17:24:25.410Z",
+    "tracks": [
+      {
+        "id": "15cIdgwfMw0YRunjzxtui9",
+        "name": "D.A.N.C.E (From F1\u00ae The Movie)",
+        "playedAt": "2026-12-18T17:24:25.410Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6iPrb23tXiLrKCCmiAqVTA",
+    "title": "Once",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e56ec6db717dc5c252261f9f",
+    "spotifyUrl": "https://open.spotify.com/album/6iPrb23tXiLrKCCmiAqVTA",
+    "playedAt": "2026-12-18T17:21:09.490Z",
+    "tracks": [
+      {
+        "id": "26oSDKypk0yTVUlCHi5B73",
+        "name": "Hundres Times",
+        "playedAt": "2026-12-18T17:21:09.490Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5pnr4GOQkBuGuYPeiLw1T6",
+    "title": "I Hear You",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b58857b06c0d9ebf76458dc1",
+    "spotifyUrl": "https://open.spotify.com/album/5pnr4GOQkBuGuYPeiLw1T6",
+    "playedAt": "2026-12-18T17:11:35.403Z",
+    "tracks": [
+      {
+        "id": "2iMuxgCe0aR2DYeXkDl43u",
+        "name": "All That",
+        "playedAt": "2026-12-18T17:11:35.403Z"
+      },
+      {
+        "id": "2MQWxF9FTFBHBkU3NcvODv",
+        "name": "Seoulsi Peggygou (\uc11c\uc6b8\uc2dc\ud398\uae30\uad6c)",
+        "playedAt": "2026-12-18T13:40:10.360Z"
+      },
+      {
+        "id": "1xYsgHPHiR3IIdpRzkfKcE",
+        "name": "I Believe In Love Again",
+        "playedAt": "2026-12-18T12:21:39.708Z"
+      },
+      {
+        "id": "3xSdEXX2d1A02U1jaLmGwl",
+        "name": "Your Art",
+        "playedAt": "2026-12-18T11:57:58.261Z"
+      },
+      {
+        "id": "2W3QmPhnMnjUqgYBdG7HsT",
+        "name": "Purple Horizon",
+        "playedAt": "2026-12-18T11:34:31.803Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3hbGmZaqQjrAWrF8X5vna1",
+    "title": "Needs x UN Women Present HeForShe",
+    "artist": "Peggy Gou, Juju & Jordash",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27313cb62110ec9fee1324b601a",
+    "spotifyUrl": "https://open.spotify.com/album/3hbGmZaqQjrAWrF8X5vna1",
+    "playedAt": "2026-12-18T17:06:58.402Z",
+    "tracks": [
+      {
+        "id": "1SCavOqanyTnGotH0xL4b6",
+        "name": "Shero",
+        "playedAt": "2026-12-18T17:06:58.402Z"
+      }
+    ]
+  },
+  {
+    "albumId": "06LftbqN9jVmaHDFq4eitA",
+    "title": "Nabi (feat. Ohhyuk)",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27387ae8ee5a05706f9801270d1",
+    "spotifyUrl": "https://open.spotify.com/album/06LftbqN9jVmaHDFq4eitA",
+    "playedAt": "2026-12-18T16:40:55.975Z",
+    "tracks": [
+      {
+        "id": "6zQ24McTYC36rMWRgEfzqC",
+        "name": "Nabi (feat. OHHYUK)",
+        "playedAt": "2026-12-18T16:40:55.975Z"
+      }
+    ]
+  },
+  {
+    "albumId": "746ZU4riC8a5f4aCrJ5IuE",
+    "title": "DJ-Kicks EP",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27323e1f1d3b297f17521d8171d",
+    "spotifyUrl": "https://open.spotify.com/album/746ZU4riC8a5f4aCrJ5IuE",
+    "playedAt": "2026-12-18T16:37:01.331Z",
+    "tracks": [
+      {
+        "id": "2k9aBWJjIv3onRBIdg7oWm",
+        "name": "Hungboo - DJ-Kicks",
+        "playedAt": "2026-12-18T16:37:01.331Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6KQHrwJdcPIUx1mb97b1Nj",
+    "title": "It Makes You Forget (Itgehane)",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ca6eb064be8e68ec47e621bd",
+    "spotifyUrl": "https://open.spotify.com/album/6KQHrwJdcPIUx1mb97b1Nj",
+    "playedAt": "2026-12-18T16:32:25.335Z",
+    "tracks": [
+      {
+        "id": "1GZJu6ciZ55S8Kp1s8Z5ex",
+        "name": "It Makes You Forget (Itgehane) - Edit",
+        "playedAt": "2026-12-18T16:32:25.335Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6juwIAOIKkN7D9JavrZnSf",
+    "title": "Jigoo (Radio Edit)",
+    "artist": "Maurice Fulton, Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734912e1e3b2b1bebde94f102b",
+    "spotifyUrl": "https://open.spotify.com/album/6juwIAOIKkN7D9JavrZnSf",
+    "playedAt": "2026-12-18T16:28:28.739Z",
+    "tracks": [
+      {
+        "id": "15bJAVsKK8osEoMzYkQB1o",
+        "name": "Jigoo - Radio Edit",
+        "playedAt": "2026-12-18T16:28:28.739Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0bYW9weJ7SXRaBFbWuBQeI",
+    "title": "Starry Night",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739714a3b22d67b58b7f442818",
+    "spotifyUrl": "https://open.spotify.com/album/0bYW9weJ7SXRaBFbWuBQeI",
+    "playedAt": "2026-12-18T16:24:25.138Z",
+    "tracks": [
+      {
+        "id": "6FwPQVdtjwfORrrFkpGhrz",
+        "name": "Starry Night - Edit",
+        "playedAt": "2026-12-18T16:24:25.138Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1roLEv2utEsKhcuKA6DnGc",
+    "title": "Han Jan",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736dc2a20e49bcadbd9f1349b0",
+    "spotifyUrl": "https://open.spotify.com/album/1roLEv2utEsKhcuKA6DnGc",
+    "playedAt": "2026-12-18T16:20:30.678Z",
+    "tracks": [
+      {
+        "id": "0R7KkoK3CRaKwb9gYeH1st",
+        "name": "Han Jan - Edit",
+        "playedAt": "2026-12-18T16:20:30.678Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2GSiOe0Olm5qoWM6jLtxKo",
+    "title": "Art of War EP",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273eba22066af631acda80c33d8",
+    "spotifyUrl": "https://open.spotify.com/album/2GSiOe0Olm5qoWM6jLtxKo",
+    "playedAt": "2026-12-18T16:16:08.470Z",
+    "tracks": [
+      {
+        "id": "7GbhZNoIASAeUjwekiT0sa",
+        "name": "Troop",
+        "playedAt": "2026-12-18T16:16:08.470Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2LVDNOUUy2g8517ZEtQIcK",
+    "title": "(It Goes Like) Nanana [Edit]",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27388d71aadd009fe1a83df88f2",
+    "spotifyUrl": "https://open.spotify.com/album/2LVDNOUUy2g8517ZEtQIcK",
+    "playedAt": "2026-12-18T16:08:15.345Z",
+    "tracks": [
+      {
+        "id": "23RoR84KodL5HWvUTneQ1w",
+        "name": "(It Goes Like) Nanana - Edit",
+        "playedAt": "2026-12-18T16:08:15.345Z"
+      }
+    ]
+  },
+  {
+    "albumId": "13ANf72KYKBlFSwGgiC1Y1",
+    "title": "Moment EP",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27399f46edcdce37f83857dd194",
+    "spotifyUrl": "https://open.spotify.com/album/13ANf72KYKBlFSwGgiC1Y1",
+    "playedAt": "2026-12-18T16:04:23.384Z",
+    "tracks": [
+      {
+        "id": "3KAMgcLxqce9PRkwzbYkHa",
+        "name": "Han Pan",
+        "playedAt": "2026-12-18T16:04:23.384Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5SmaAe7mkfMRyfjw1emgZp",
+    "title": "Lobster Telephone (Edit)",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e40b077a4f607bbdfa008ba3",
+    "spotifyUrl": "https://open.spotify.com/album/5SmaAe7mkfMRyfjw1emgZp",
+    "playedAt": "2026-12-18T15:57:41.123Z",
+    "tracks": [
+      {
+        "id": "6vrsFaISBLBKzQGZmqDnxK",
+        "name": "Lobster Telephone - Edit",
+        "playedAt": "2026-12-18T15:57:41.123Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6fwjLcIzNrgIxhqSVPcPTX",
+    "title": "Seek For Maktoop",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738abe90ad2c4169741705a4ad",
+    "spotifyUrl": "https://open.spotify.com/album/6fwjLcIzNrgIxhqSVPcPTX",
+    "playedAt": "2026-12-18T15:54:06.341Z",
+    "tracks": [
+      {
+        "id": "7iIzRv3H2BtA03xuAmxiOu",
+        "name": "Maktoop",
+        "playedAt": "2026-12-18T15:54:06.341Z"
+      },
+      {
+        "id": "06iR09uUfFS3kVEAJHJyeB",
+        "name": "Rose",
+        "playedAt": "2026-12-18T12:12:44.311Z"
+      },
+      {
+        "id": "2sTP6ghDk046UnBZqsLyyO",
+        "name": "Gou Talk",
+        "playedAt": "2026-12-18T10:03:22.805Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5wKpkXfZE8R4jQzlszOplp",
+    "title": "Art of War (Pt. II) EP",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27304404b27c4d7af48d912c0b3",
+    "spotifyUrl": "https://open.spotify.com/album/5wKpkXfZE8R4jQzlszOplp",
+    "playedAt": "2026-12-18T15:46:11.105Z",
+    "tracks": [
+      {
+        "id": "5a7ukZt5n6y5iyWWXJTEH0",
+        "name": "Jen High",
+        "playedAt": "2026-12-18T15:46:11.105Z"
+      },
+      {
+        "id": "2jcLXice4V8TNsvwE76498",
+        "name": "When Round, They Go - Terekke Remix",
+        "playedAt": "2026-12-18T13:37:32.562Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5ROthns2NsZzi0cx6o0vcs",
+    "title": "I Go (Remixes)",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27336e4b14aaa5f2c37839218b3",
+    "spotifyUrl": "https://open.spotify.com/album/5ROthns2NsZzi0cx6o0vcs",
+    "playedAt": "2026-12-18T13:58:05.801Z",
+    "tracks": [
+      {
+        "id": "75yKhfvUFlPi8niVVmlnHt",
+        "name": "I Go - DJ Koze Remix",
+        "playedAt": "2026-12-18T13:58:05.801Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4uehWsaRaI59i4vZgQKQOB",
+    "title": "Where Do We Go (Peggy Gou Remix)",
+    "artist": "Ayra Starr, Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27368968acba930bfdfbd8ef764",
+    "spotifyUrl": "https://open.spotify.com/album/4uehWsaRaI59i4vZgQKQOB",
+    "playedAt": "2026-12-18T13:52:35.271Z",
+    "tracks": [
+      {
+        "id": "7icTQjIbMxfkOU71InqarB",
+        "name": "Where Do We Go - Peggy Gou Remix",
+        "playedAt": "2026-12-18T13:52:35.271Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4jLAzkokPOXLjGMLaLhryc",
+    "title": "1+1=11",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27329e6bc4461bea38b991a9b35",
+    "spotifyUrl": "https://open.spotify.com/album/4jLAzkokPOXLjGMLaLhryc",
+    "playedAt": "2026-12-18T13:47:19.109Z",
+    "tracks": [
+      {
+        "id": "2HMas4DrtQoPebT1VL52Dr",
+        "name": "1+1=11 - Edit",
+        "playedAt": "2026-12-18T13:47:19.109Z"
+      }
+    ]
+  },
+  {
+    "albumId": "11pq24uahxvbUMhXhmRdcN",
+    "title": "Find The Way",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273182ca67e553ac38fd9a28924",
+    "spotifyUrl": "https://open.spotify.com/album/11pq24uahxvbUMhXhmRdcN",
+    "playedAt": "2026-12-18T13:44:08.030Z",
+    "tracks": [
+      {
+        "id": "0f7ROOquhmSpNgbBeWh0hn",
+        "name": "Find The Way",
+        "playedAt": "2026-12-18T13:44:08.030Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0MihD70HInk2rDaChdAdEy",
+    "title": "Lupe Fiasco's The Cool",
+    "artist": "Lupe Fiasco",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27392ca0c93a0fb7b281e5184d7",
+    "spotifyUrl": "https://open.spotify.com/album/0MihD70HInk2rDaChdAdEy",
+    "playedAt": "2026-12-18T13:32:02.381Z",
+    "tracks": [
+      {
+        "id": "7dltD9eEX7X1zk8JJ9BS0e",
+        "name": "Superstar (feat. Matthew Santos)",
+        "playedAt": "2026-12-18T13:32:02.381Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4Uv86qWpGTxf7fU7lG5X6F",
+    "title": "The College Dropout",
+    "artist": "Kanye West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27325b055377757b3cdd6f26b78",
+    "spotifyUrl": "https://open.spotify.com/album/4Uv86qWpGTxf7fU7lG5X6F",
+    "playedAt": "2026-12-18T13:14:18.723Z",
+    "tracks": [
+      {
+        "id": "5g1vtHqi9uV7xtYeCcFOBx",
+        "name": "Jesus Walks",
+        "playedAt": "2026-12-18T13:14:18.723Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7D2NdGvBHIavgLhmcwhluK",
+    "title": "Yeezus",
+    "artist": "Kanye West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
+    "spotifyUrl": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK",
+    "playedAt": "2026-12-18T13:11:04.434Z",
+    "tracks": [
+      {
+        "id": "3sNVsP50132BTNlImLx70i",
+        "name": "Bound 2",
+        "playedAt": "2026-12-18T13:11:04.434Z"
+      },
+      {
+        "id": "5nIu0VwPOsjkF61zfevLKh",
+        "name": "Hold My Liquor",
+        "playedAt": "2026-12-18T13:05:51.877Z"
+      },
+      {
+        "id": "4cAgkb0ifwn0FSHGXnr4F6",
+        "name": "New Slaves",
+        "playedAt": "2026-12-18T13:00:24.930Z"
+      },
+      {
+        "id": "0HMCdlOPJkAGlB0MlSWIcO",
+        "name": "I Am A God",
+        "playedAt": "2026-12-18T12:56:08.836Z"
+      },
+      {
+        "id": "722tgOgdIbNe3BEyLnejw4",
+        "name": "Black Skinhead",
+        "playedAt": "2026-12-18T12:52:17.333Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6deWiLAKj3Zpb85JrFbvlO",
+    "title": "Travelling Without Arriving",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273da6df5d2f0fb83ade4d6f8fe",
+    "spotifyUrl": "https://open.spotify.com/album/6deWiLAKj3Zpb85JrFbvlO",
+    "playedAt": "2026-12-18T12:18:42.643Z",
+    "tracks": [
+      {
+        "id": "4FiadIuhjYbjq5jkEwCOFF",
+        "name": "Travelling Without Arriving",
+        "playedAt": "2026-12-18T12:18:42.643Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6mVEU0cBrcGxhlE55d96H3",
+    "title": "Day Without Yesterday / Six O Six",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e2bc595409da8d8689b19f9b",
+    "spotifyUrl": "https://open.spotify.com/album/6mVEU0cBrcGxhlE55d96H3",
+    "playedAt": "2026-12-18T12:03:38.173Z",
+    "tracks": [
+      {
+        "id": "0OhEIJc0H8ZbRtQbeVBpaz",
+        "name": "Day Without Yesterday",
+        "playedAt": "2026-12-18T12:03:38.173Z"
+      }
+    ]
+  },
+  {
     "albumId": "4WRWbEYaN1pzFud6NWccqs",
     "title": "CONFESSIONS II: Afterhours Edition",
     "artist": "Madonna",
@@ -45,17 +475,17 @@
     ]
   },
   {
-    "albumId": "5pnr4GOQkBuGuYPeiLw1T6",
-    "title": "I Hear You",
-    "artist": "Peggy Gou",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b58857b06c0d9ebf76458dc1",
-    "spotifyUrl": "https://open.spotify.com/album/5pnr4GOQkBuGuYPeiLw1T6",
-    "playedAt": "2026-12-18T11:34:31.803Z",
+    "albumId": "6tKMQ3udmP1PErZYHKXnqA",
+    "title": "Both Of Us",
+    "artist": "Jayda G",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273158ced5d410610389e5ba8fe",
+    "spotifyUrl": "https://open.spotify.com/album/6tKMQ3udmP1PErZYHKXnqA",
+    "playedAt": "2026-12-18T11:36:31.529Z",
     "tracks": [
       {
-        "id": "2W3QmPhnMnjUqgYBdG7HsT",
-        "name": "Purple Horizon",
-        "playedAt": "2026-12-18T11:34:31.803Z"
+        "id": "75rGONmoi48LLYBFaGiYsv",
+        "name": "Both Of Us - Edit",
+        "playedAt": "2026-12-18T11:36:31.529Z"
       }
     ]
   },
@@ -86,41 +516,6 @@
         "id": "7oklbyYBpXg9Uvl4tMW2iU",
         "name": "Rah That's A Mad Question",
         "playedAt": "2026-12-18T10:18:55.147Z"
-      }
-    ]
-  },
-  {
-    "albumId": "6tKMQ3udmP1PErZYHKXnqA",
-    "title": "Both Of Us",
-    "artist": "Jayda G",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273158ced5d410610389e5ba8fe",
-    "spotifyUrl": "https://open.spotify.com/album/6tKMQ3udmP1PErZYHKXnqA",
-    "playedAt": "2026-12-18T10:15:07.548Z",
-    "tracks": [
-      {
-        "id": "75rGONmoi48LLYBFaGiYsv",
-        "name": "Both Of Us - Edit",
-        "playedAt": "2026-12-18T10:15:07.548Z"
-      }
-    ]
-  },
-  {
-    "albumId": "6fwjLcIzNrgIxhqSVPcPTX",
-    "title": "Seek For Maktoop",
-    "artist": "Peggy Gou",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2738abe90ad2c4169741705a4ad",
-    "spotifyUrl": "https://open.spotify.com/album/6fwjLcIzNrgIxhqSVPcPTX",
-    "playedAt": "2026-12-18T10:11:17.647Z",
-    "tracks": [
-      {
-        "id": "7iIzRv3H2BtA03xuAmxiOu",
-        "name": "Maktoop",
-        "playedAt": "2026-12-18T10:11:17.647Z"
-      },
-      {
-        "id": "2sTP6ghDk046UnBZqsLyyO",
-        "name": "Gou Talk",
-        "playedAt": "2026-12-18T10:03:22.805Z"
       }
     ]
   },
@@ -11525,21 +11920,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2739a9754efa9799615cf6045e9",
     "spotifyUrl": "https://open.spotify.com/album/4QpLnSupGsuYYJYYoj29Q7",
     "playedAt": "2026-11-27T18:09:46.735Z"
-  },
-  {
-    "albumId": "6Fr2rQkZ383FcMqFyT7yPr",
-    "title": "Purpose (Deluxe)",
-    "artist": "Justin Bieber",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f46b9d202509a8f7384b90de",
-    "spotifyUrl": "https://open.spotify.com/album/6Fr2rQkZ383FcMqFyT7yPr",
-    "playedAt": "2026-11-27T12:35:54.213Z"
-  },
-  {
-    "albumId": "1WBZyULtlANBKed7Zf9cDP",
-    "title": "Greatest Hits",
-    "artist": "2Pac, Outlawz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d81a092eb373ded457d94eec",
-    "spotifyUrl": "https://open.spotify.com/album/1WBZyULtlANBKed7Zf9cDP",
-    "playedAt": "2026-11-27T12:31:39.483Z"
   }
 ]
