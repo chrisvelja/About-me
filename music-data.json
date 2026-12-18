@@ -1,5 +1,435 @@
 [
   {
+    "albumId": "37phnoxKPcmDZ0rxmC5hZw",
+    "title": "Pacer",
+    "artist": "Jesper Ryom",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273cc2236e1d7c8c26c47f7249e",
+    "spotifyUrl": "https://open.spotify.com/album/37phnoxKPcmDZ0rxmC5hZw",
+    "playedAt": "2026-12-18T20:34:48.561Z",
+    "tracks": [
+      {
+        "id": "7edXzWL0NdmKOpGe6NKHyO",
+        "name": "Pacer",
+        "playedAt": "2026-12-18T20:34:48.561Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2dGJyJ0z37a16CyDpfNASU",
+    "title": "If Only I Could",
+    "artist": "Fusion Groove Orchestra",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735dd624c9fd0c299889463851",
+    "spotifyUrl": "https://open.spotify.com/album/2dGJyJ0z37a16CyDpfNASU",
+    "playedAt": "2026-12-18T20:27:07.965Z",
+    "tracks": [
+      {
+        "id": "6vquPxrImxrJ2R7q6jeK1K",
+        "name": "If Only I Could - Liem Remix",
+        "playedAt": "2026-12-18T20:27:07.965Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4ScJcQTiKWGikAazvWbepS",
+    "title": "Disco Volante EP",
+    "artist": "Coeo",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27336cd7faa1e8133f801fb9c16",
+    "spotifyUrl": "https://open.spotify.com/album/4ScJcQTiKWGikAazvWbepS",
+    "playedAt": "2026-12-18T20:20:00.552Z",
+    "tracks": [
+      {
+        "id": "72PaeuOiW14HbKoSQPpXPJ",
+        "name": "Like It Is",
+        "playedAt": "2026-12-18T20:20:00.552Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5DlpzmONGJYLOUBcHvjfSM",
+    "title": "Time Spent Away From U",
+    "artist": "DJ Seinfeld",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734a3b5bb808c0b770e1246376",
+    "spotifyUrl": "https://open.spotify.com/album/5DlpzmONGJYLOUBcHvjfSM",
+    "playedAt": "2026-12-18T20:14:04.067Z",
+    "tracks": [
+      {
+        "id": "1lvpyd1lQjutZa6YnAE8aH",
+        "name": "U",
+        "playedAt": "2026-12-18T20:14:04.067Z"
+      }
+    ]
+  },
+  {
+    "albumId": "00GmVNR8FZEak28wOrOHWY",
+    "title": "Uniile 2",
+    "artist": "Leo Pol",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f0fc8bb70baa1318b9f56023",
+    "spotifyUrl": "https://open.spotify.com/album/00GmVNR8FZEak28wOrOHWY",
+    "playedAt": "2026-12-18T20:07:01.456Z",
+    "tracks": [
+      {
+        "id": "53VT3g4fsGYCh4vjcU6Xx3",
+        "name": "This must be illegal",
+        "playedAt": "2026-12-18T20:07:01.456Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2b1eij1R1tHppx4M5ZZTrF",
+    "title": "Fort Bellefleur",
+    "artist": "Folamour",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c358152198f865837b6f4820",
+    "spotifyUrl": "https://open.spotify.com/album/2b1eij1R1tHppx4M5ZZTrF",
+    "playedAt": "2026-12-18T19:59:21.157Z",
+    "tracks": [
+      {
+        "id": "3ZJuEVtiX9GCoJrhCD0WlQ",
+        "name": "When U Came Into My Life",
+        "playedAt": "2026-12-18T19:59:21.157Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1FkRaulfd1pFzkwzB61vgE",
+    "title": "Midnight in Peckham",
+    "artist": "Chaos In The CBD",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f483931349b8f51b5fe10135",
+    "spotifyUrl": "https://open.spotify.com/album/1FkRaulfd1pFzkwzB61vgE",
+    "playedAt": "2026-12-18T19:51:12.853Z",
+    "tracks": [
+      {
+        "id": "1CzfZY7lXaysy84x3a2jix",
+        "name": "Midnight in Peckham",
+        "playedAt": "2026-12-18T19:51:12.853Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0bYW9weJ7SXRaBFbWuBQeI",
+    "title": "Starry Night",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739714a3b22d67b58b7f442818",
+    "spotifyUrl": "https://open.spotify.com/album/0bYW9weJ7SXRaBFbWuBQeI",
+    "playedAt": "2026-12-18T19:44:11.481Z",
+    "tracks": [
+      {
+        "id": "46KG2wmw38sYm1GoRHIsOW",
+        "name": "Starry Night",
+        "playedAt": "2026-12-18T19:44:11.481Z"
+      },
+      {
+        "id": "6FwPQVdtjwfORrrFkpGhrz",
+        "name": "Starry Night - Edit",
+        "playedAt": "2026-12-18T16:24:25.138Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1pidRw3j1dO2bHEWDCR0ep",
+    "title": "Fiorucci Made Me Hardcore",
+    "artist": "Barry Can't Swim",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273623d3760bb1417edae67041b",
+    "spotifyUrl": "https://open.spotify.com/album/1pidRw3j1dO2bHEWDCR0ep",
+    "playedAt": "2026-12-18T19:37:32.352Z",
+    "tracks": [
+      {
+        "id": "4SXZvIjujIcmMtWbjnSwZT",
+        "name": "Fiorucci Made Me Hardcore",
+        "playedAt": "2026-12-18T19:37:32.352Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6fwjLcIzNrgIxhqSVPcPTX",
+    "title": "Seek For Maktoop",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738abe90ad2c4169741705a4ad",
+    "spotifyUrl": "https://open.spotify.com/album/6fwjLcIzNrgIxhqSVPcPTX",
+    "playedAt": "2026-12-18T19:33:40.632Z",
+    "tracks": [
+      {
+        "id": "2sTP6ghDk046UnBZqsLyyO",
+        "name": "Gou Talk",
+        "playedAt": "2026-12-18T19:33:40.632Z"
+      },
+      {
+        "id": "7iIzRv3H2BtA03xuAmxiOu",
+        "name": "Maktoop",
+        "playedAt": "2026-12-18T15:54:06.341Z"
+      },
+      {
+        "id": "06iR09uUfFS3kVEAJHJyeB",
+        "name": "Rose",
+        "playedAt": "2026-12-18T12:12:44.311Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4b7SXaUoICgDvdPAGCFD3v",
+    "title": "titu",
+    "artist": "tiposchegge",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732029db6c7812ea20ffc3afb1",
+    "spotifyUrl": "https://open.spotify.com/album/4b7SXaUoICgDvdPAGCFD3v",
+    "playedAt": "2026-12-18T19:20:02.633Z",
+    "tracks": [
+      {
+        "id": "7x05VXQTFgmBSdbGJhz3dw",
+        "name": "titu",
+        "playedAt": "2026-12-18T19:20:02.633Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6KxhgYk1lf9KKGAnuTE3XY",
+    "title": "INCOMMENTABILE",
+    "artist": "Eddie Brock",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27386542246c7637b4c0f7460fb",
+    "spotifyUrl": "https://open.spotify.com/album/6KxhgYk1lf9KKGAnuTE3XY",
+    "playedAt": "2026-12-18T19:17:20.827Z",
+    "tracks": [
+      {
+        "id": "61a7t0M6n225fWPruuMzEn",
+        "name": "INCOMMENTABILE",
+        "playedAt": "2026-12-18T19:17:20.827Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0JoCJV6PCzZKj4azSqSV3w",
+    "title": "NAVI DISTRUTTE",
+    "artist": "Luigi Strangis",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273029726d8af090da8a5f97869",
+    "spotifyUrl": "https://open.spotify.com/album/0JoCJV6PCzZKj4azSqSV3w",
+    "playedAt": "2026-12-18T19:13:54.028Z",
+    "tracks": [
+      {
+        "id": "5zgo0x5YMHvgUECNiKm2Mi",
+        "name": "NAVI DISTRUTTE",
+        "playedAt": "2026-12-18T19:13:54.028Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4Y59bF2lvZRBY0UKvMpYPc",
+    "title": "Aperitivo x2",
+    "artist": "Peter White",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734b9ee46651f9f9eb45fbe631",
+    "spotifyUrl": "https://open.spotify.com/album/4Y59bF2lvZRBY0UKvMpYPc",
+    "playedAt": "2026-12-18T19:11:22.599Z",
+    "tracks": [
+      {
+        "id": "0dEm0RmTfD2mqpbXhCjJoA",
+        "name": "Occhi verdi",
+        "playedAt": "2026-12-18T19:11:22.599Z"
+      }
+    ]
+  },
+  {
+    "albumId": "77hvvsN4phjkEPKpsfmaua",
+    "title": "MDMA",
+    "artist": "Giuse The Lizia",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a6ffeec4182984f2566b3031",
+    "spotifyUrl": "https://open.spotify.com/album/77hvvsN4phjkEPKpsfmaua",
+    "playedAt": "2026-12-18T19:02:20.497Z",
+    "tracks": [
+      {
+        "id": "2QGWGDQH9nCmRB6ZeyqfCP",
+        "name": "Guardia del corpo",
+        "playedAt": "2026-12-18T19:02:20.497Z"
+      },
+      {
+        "id": "6PeMXrQ2PluHlHQYmdvf0i",
+        "name": "Poveri noi",
+        "playedAt": "2026-12-18T09:47:55.523Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2epZi9msVLcyAaoVVzexzv",
+    "title": "TUTTO BENE GRAZIE",
+    "artist": "sangiovanni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273caf819f311a9e53d9ff45cdc",
+    "spotifyUrl": "https://open.spotify.com/album/2epZi9msVLcyAaoVVzexzv",
+    "playedAt": "2026-12-18T18:58:41.506Z",
+    "tracks": [
+      {
+        "id": "6n7AC2emYpI2M8OHw1aLyx",
+        "name": "soli (\u2605)",
+        "playedAt": "2026-12-18T18:58:41.506Z"
+      },
+      {
+        "id": "4NqUpVDpioiyCUPYnIp8ps",
+        "name": "fallito",
+        "playedAt": "2026-12-18T09:50:48.878Z"
+      }
+    ]
+  },
+  {
+    "albumId": "34qIpAByolQ4c1la1DbA5G",
+    "title": "Vuoi o non vuoi",
+    "artist": "Albe",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736aa4c108dd17074fb7e71c93",
+    "spotifyUrl": "https://open.spotify.com/album/34qIpAByolQ4c1la1DbA5G",
+    "playedAt": "2026-12-18T18:55:44.037Z",
+    "tracks": [
+      {
+        "id": "38MyypRuBHJO6yzSjgZCyZ",
+        "name": "Vuoi o non vuoi",
+        "playedAt": "2026-12-18T18:55:44.037Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0S0KGZnfBGSIssfF54WSJh",
+    "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+    "artist": "Billie Eilish",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27350a3147b4edd7701a876c6ce",
+    "spotifyUrl": "https://open.spotify.com/album/0S0KGZnfBGSIssfF54WSJh",
+    "playedAt": "2026-12-18T18:49:24.230Z",
+    "tracks": [
+      {
+        "id": "0tMSssfxAL2oV8Vri0mFHE",
+        "name": "listen before i go",
+        "playedAt": "2026-12-18T18:49:24.230Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7D2NdGvBHIavgLhmcwhluK",
+    "title": "Yeezus",
+    "artist": "Kanye West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
+    "spotifyUrl": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK",
+    "playedAt": "2026-12-18T18:44:47.204Z",
+    "tracks": [
+      {
+        "id": "722tgOgdIbNe3BEyLnejw4",
+        "name": "Black Skinhead",
+        "playedAt": "2026-12-18T18:44:47.204Z"
+      },
+      {
+        "id": "4cAgkb0ifwn0FSHGXnr4F6",
+        "name": "New Slaves",
+        "playedAt": "2026-12-18T18:24:53.786Z"
+      },
+      {
+        "id": "3sNVsP50132BTNlImLx70i",
+        "name": "Bound 2",
+        "playedAt": "2026-12-18T13:11:04.434Z"
+      },
+      {
+        "id": "5nIu0VwPOsjkF61zfevLKh",
+        "name": "Hold My Liquor",
+        "playedAt": "2026-12-18T13:05:51.877Z"
+      },
+      {
+        "id": "0HMCdlOPJkAGlB0MlSWIcO",
+        "name": "I Am A God",
+        "playedAt": "2026-12-18T12:56:08.836Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5SmaAe7mkfMRyfjw1emgZp",
+    "title": "Lobster Telephone (Edit)",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e40b077a4f607bbdfa008ba3",
+    "spotifyUrl": "https://open.spotify.com/album/5SmaAe7mkfMRyfjw1emgZp",
+    "playedAt": "2026-12-18T18:13:04.080Z",
+    "tracks": [
+      {
+        "id": "6vrsFaISBLBKzQGZmqDnxK",
+        "name": "Lobster Telephone - Edit",
+        "playedAt": "2026-12-18T18:13:04.080Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5pnr4GOQkBuGuYPeiLw1T6",
+    "title": "I Hear You",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b58857b06c0d9ebf76458dc1",
+    "spotifyUrl": "https://open.spotify.com/album/5pnr4GOQkBuGuYPeiLw1T6",
+    "playedAt": "2026-12-18T18:06:15.205Z",
+    "tracks": [
+      {
+        "id": "3xSdEXX2d1A02U1jaLmGwl",
+        "name": "Your Art",
+        "playedAt": "2026-12-18T18:06:15.205Z"
+      },
+      {
+        "id": "2iMuxgCe0aR2DYeXkDl43u",
+        "name": "All That",
+        "playedAt": "2026-12-18T17:11:35.403Z"
+      },
+      {
+        "id": "2MQWxF9FTFBHBkU3NcvODv",
+        "name": "Seoulsi Peggygou (\uc11c\uc6b8\uc2dc\ud398\uae30\uad6c)",
+        "playedAt": "2026-12-18T13:40:10.360Z"
+      },
+      {
+        "id": "1xYsgHPHiR3IIdpRzkfKcE",
+        "name": "I Believe In Love Again",
+        "playedAt": "2026-12-18T12:21:39.708Z"
+      },
+      {
+        "id": "2W3QmPhnMnjUqgYBdG7HsT",
+        "name": "Purple Horizon",
+        "playedAt": "2026-12-18T11:34:31.803Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1UKTx4oagTgTO2PVtoTWf3",
+    "title": "Like The Old Days",
+    "artist": "Barry Can't Swim",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735a423b3ffef7ef06488cee55",
+    "spotifyUrl": "https://open.spotify.com/album/1UKTx4oagTgTO2PVtoTWf3",
+    "playedAt": "2026-12-18T17:56:49.898Z",
+    "tracks": [
+      {
+        "id": "6mfM11rZkoXsU5xAArF4Ix",
+        "name": "Like The Old Days",
+        "playedAt": "2026-12-18T17:56:49.898Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6mVEU0cBrcGxhlE55d96H3",
+    "title": "Day Without Yesterday / Six O Six",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e2bc595409da8d8689b19f9b",
+    "spotifyUrl": "https://open.spotify.com/album/6mVEU0cBrcGxhlE55d96H3",
+    "playedAt": "2026-12-18T17:34:02.631Z",
+    "tracks": [
+      {
+        "id": "01aXWzyH9y5prhVJ2tQLY9",
+        "name": "Six O Six",
+        "playedAt": "2026-12-18T17:34:02.631Z"
+      },
+      {
+        "id": "0OhEIJc0H8ZbRtQbeVBpaz",
+        "name": "Day Without Yesterday",
+        "playedAt": "2026-12-18T12:03:38.173Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2PxwTnSJW1mXpnb1HO2Tsf",
+    "title": "like JENNIE",
+    "artist": "JENNIE, Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273244a9c144cd1d39ae1416d98",
+    "spotifyUrl": "https://open.spotify.com/album/2PxwTnSJW1mXpnb1HO2Tsf",
+    "playedAt": "2026-12-18T17:27:54.208Z",
+    "tracks": [
+      {
+        "id": "41JiYRL2Ahnbjy0WRExDge",
+        "name": "like JENNIE - Peggy Gou Remix",
+        "playedAt": "2026-12-18T17:27:54.208Z"
+      }
+    ]
+  },
+  {
     "albumId": "2AgQHiCnhTpiOwZ29rrZ6v",
     "title": "D.A.N.C.E (From F1\u00ae The Movie)",
     "artist": "Peggy Gou, F1 The Album",
@@ -26,41 +456,6 @@
         "id": "26oSDKypk0yTVUlCHi5B73",
         "name": "Hundres Times",
         "playedAt": "2026-12-18T17:21:09.490Z"
-      }
-    ]
-  },
-  {
-    "albumId": "5pnr4GOQkBuGuYPeiLw1T6",
-    "title": "I Hear You",
-    "artist": "Peggy Gou",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b58857b06c0d9ebf76458dc1",
-    "spotifyUrl": "https://open.spotify.com/album/5pnr4GOQkBuGuYPeiLw1T6",
-    "playedAt": "2026-12-18T17:11:35.403Z",
-    "tracks": [
-      {
-        "id": "2iMuxgCe0aR2DYeXkDl43u",
-        "name": "All That",
-        "playedAt": "2026-12-18T17:11:35.403Z"
-      },
-      {
-        "id": "2MQWxF9FTFBHBkU3NcvODv",
-        "name": "Seoulsi Peggygou (\uc11c\uc6b8\uc2dc\ud398\uae30\uad6c)",
-        "playedAt": "2026-12-18T13:40:10.360Z"
-      },
-      {
-        "id": "1xYsgHPHiR3IIdpRzkfKcE",
-        "name": "I Believe In Love Again",
-        "playedAt": "2026-12-18T12:21:39.708Z"
-      },
-      {
-        "id": "3xSdEXX2d1A02U1jaLmGwl",
-        "name": "Your Art",
-        "playedAt": "2026-12-18T11:57:58.261Z"
-      },
-      {
-        "id": "2W3QmPhnMnjUqgYBdG7HsT",
-        "name": "Purple Horizon",
-        "playedAt": "2026-12-18T11:34:31.803Z"
       }
     ]
   },
@@ -140,21 +535,6 @@
     ]
   },
   {
-    "albumId": "0bYW9weJ7SXRaBFbWuBQeI",
-    "title": "Starry Night",
-    "artist": "Peggy Gou",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739714a3b22d67b58b7f442818",
-    "spotifyUrl": "https://open.spotify.com/album/0bYW9weJ7SXRaBFbWuBQeI",
-    "playedAt": "2026-12-18T16:24:25.138Z",
-    "tracks": [
-      {
-        "id": "6FwPQVdtjwfORrrFkpGhrz",
-        "name": "Starry Night - Edit",
-        "playedAt": "2026-12-18T16:24:25.138Z"
-      }
-    ]
-  },
-  {
     "albumId": "1roLEv2utEsKhcuKA6DnGc",
     "title": "Han Jan",
     "artist": "Peggy Gou",
@@ -211,46 +591,6 @@
         "id": "3KAMgcLxqce9PRkwzbYkHa",
         "name": "Han Pan",
         "playedAt": "2026-12-18T16:04:23.384Z"
-      }
-    ]
-  },
-  {
-    "albumId": "5SmaAe7mkfMRyfjw1emgZp",
-    "title": "Lobster Telephone (Edit)",
-    "artist": "Peggy Gou",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e40b077a4f607bbdfa008ba3",
-    "spotifyUrl": "https://open.spotify.com/album/5SmaAe7mkfMRyfjw1emgZp",
-    "playedAt": "2026-12-18T15:57:41.123Z",
-    "tracks": [
-      {
-        "id": "6vrsFaISBLBKzQGZmqDnxK",
-        "name": "Lobster Telephone - Edit",
-        "playedAt": "2026-12-18T15:57:41.123Z"
-      }
-    ]
-  },
-  {
-    "albumId": "6fwjLcIzNrgIxhqSVPcPTX",
-    "title": "Seek For Maktoop",
-    "artist": "Peggy Gou",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2738abe90ad2c4169741705a4ad",
-    "spotifyUrl": "https://open.spotify.com/album/6fwjLcIzNrgIxhqSVPcPTX",
-    "playedAt": "2026-12-18T15:54:06.341Z",
-    "tracks": [
-      {
-        "id": "7iIzRv3H2BtA03xuAmxiOu",
-        "name": "Maktoop",
-        "playedAt": "2026-12-18T15:54:06.341Z"
-      },
-      {
-        "id": "06iR09uUfFS3kVEAJHJyeB",
-        "name": "Rose",
-        "playedAt": "2026-12-18T12:12:44.311Z"
-      },
-      {
-        "id": "2sTP6ghDk046UnBZqsLyyO",
-        "name": "Gou Talk",
-        "playedAt": "2026-12-18T10:03:22.805Z"
       }
     ]
   },
@@ -365,41 +705,6 @@
     ]
   },
   {
-    "albumId": "7D2NdGvBHIavgLhmcwhluK",
-    "title": "Yeezus",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
-    "spotifyUrl": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK",
-    "playedAt": "2026-12-18T13:11:04.434Z",
-    "tracks": [
-      {
-        "id": "3sNVsP50132BTNlImLx70i",
-        "name": "Bound 2",
-        "playedAt": "2026-12-18T13:11:04.434Z"
-      },
-      {
-        "id": "5nIu0VwPOsjkF61zfevLKh",
-        "name": "Hold My Liquor",
-        "playedAt": "2026-12-18T13:05:51.877Z"
-      },
-      {
-        "id": "4cAgkb0ifwn0FSHGXnr4F6",
-        "name": "New Slaves",
-        "playedAt": "2026-12-18T13:00:24.930Z"
-      },
-      {
-        "id": "0HMCdlOPJkAGlB0MlSWIcO",
-        "name": "I Am A God",
-        "playedAt": "2026-12-18T12:56:08.836Z"
-      },
-      {
-        "id": "722tgOgdIbNe3BEyLnejw4",
-        "name": "Black Skinhead",
-        "playedAt": "2026-12-18T12:52:17.333Z"
-      }
-    ]
-  },
-  {
     "albumId": "6deWiLAKj3Zpb85JrFbvlO",
     "title": "Travelling Without Arriving",
     "artist": "Peggy Gou",
@@ -411,21 +716,6 @@
         "id": "4FiadIuhjYbjq5jkEwCOFF",
         "name": "Travelling Without Arriving",
         "playedAt": "2026-12-18T12:18:42.643Z"
-      }
-    ]
-  },
-  {
-    "albumId": "6mVEU0cBrcGxhlE55d96H3",
-    "title": "Day Without Yesterday / Six O Six",
-    "artist": "Peggy Gou",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e2bc595409da8d8689b19f9b",
-    "spotifyUrl": "https://open.spotify.com/album/6mVEU0cBrcGxhlE55d96H3",
-    "playedAt": "2026-12-18T12:03:38.173Z",
-    "tracks": [
-      {
-        "id": "0OhEIJc0H8ZbRtQbeVBpaz",
-        "name": "Day Without Yesterday",
-        "playedAt": "2026-12-18T12:03:38.173Z"
       }
     ]
   },
@@ -546,51 +836,6 @@
         "id": "71UVcQlJTlbhAkd8S9cWJZ",
         "name": "GIRA IL MONDO GIRA",
         "playedAt": "2026-12-18T09:54:04.124Z"
-      }
-    ]
-  },
-  {
-    "albumId": "2epZi9msVLcyAaoVVzexzv",
-    "title": "TUTTO BENE GRAZIE",
-    "artist": "sangiovanni",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273caf819f311a9e53d9ff45cdc",
-    "spotifyUrl": "https://open.spotify.com/album/2epZi9msVLcyAaoVVzexzv",
-    "playedAt": "2026-12-18T09:50:48.878Z",
-    "tracks": [
-      {
-        "id": "4NqUpVDpioiyCUPYnIp8ps",
-        "name": "fallito",
-        "playedAt": "2026-12-18T09:50:48.878Z"
-      }
-    ]
-  },
-  {
-    "albumId": "77hvvsN4phjkEPKpsfmaua",
-    "title": "MDMA",
-    "artist": "Giuse The Lizia",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a6ffeec4182984f2566b3031",
-    "spotifyUrl": "https://open.spotify.com/album/77hvvsN4phjkEPKpsfmaua",
-    "playedAt": "2026-12-18T09:47:55.523Z",
-    "tracks": [
-      {
-        "id": "6PeMXrQ2PluHlHQYmdvf0i",
-        "name": "Poveri noi",
-        "playedAt": "2026-12-18T09:47:55.523Z"
-      }
-    ]
-  },
-  {
-    "albumId": "34qIpAByolQ4c1la1DbA5G",
-    "title": "Vuoi o non vuoi",
-    "artist": "Albe",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736aa4c108dd17074fb7e71c93",
-    "spotifyUrl": "https://open.spotify.com/album/34qIpAByolQ4c1la1DbA5G",
-    "playedAt": "2026-12-18T09:44:52.005Z",
-    "tracks": [
-      {
-        "id": "38MyypRuBHJO6yzSjgZCyZ",
-        "name": "Vuoi o non vuoi",
-        "playedAt": "2026-12-18T09:44:52.005Z"
       }
     ]
   },
@@ -11704,221 +11949,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2730a00215cf0256e1d75a6c451",
     "spotifyUrl": "https://open.spotify.com/album/3igoyhwEfFPEIqdvU3eXlU",
     "playedAt": "2026-11-27T21:36:31.970Z"
-  },
-  {
-    "albumId": "5YYP98SsNmRZ8CgoFKifSz",
-    "title": "The Great Otis Redding Sings Soul Ballads",
-    "artist": "Otis Redding",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735b76382492fe487d46de4c51",
-    "spotifyUrl": "https://open.spotify.com/album/5YYP98SsNmRZ8CgoFKifSz",
-    "playedAt": "2026-11-27T20:15:35.860Z"
-  },
-  {
-    "albumId": "1rEYwOdpVc2W39d0uxf0va",
-    "title": "Mr. Soul",
-    "artist": "Sam Cooke",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732f792d063e8bfe5058e19922",
-    "spotifyUrl": "https://open.spotify.com/album/1rEYwOdpVc2W39d0uxf0va",
-    "playedAt": "2026-11-27T20:09:17.368Z"
-  },
-  {
-    "albumId": "7rd4PorIOPjPTy7qdUeeCt",
-    "title": "At Last!",
-    "artist": "Etta James",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b2229a8fdf377abaf3652624",
-    "spotifyUrl": "https://open.spotify.com/album/7rd4PorIOPjPTy7qdUeeCt",
-    "playedAt": "2026-11-27T20:06:36.478Z"
-  },
-  {
-    "albumId": "5QL7RNVpZIoIxElgdykaa8",
-    "title": "Don't Play That Song",
-    "artist": "Ben E. King",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273492d1fbc99ce045b8dd63244",
-    "spotifyUrl": "https://open.spotify.com/album/5QL7RNVpZIoIxElgdykaa8",
-    "playedAt": "2026-11-27T20:03:36.277Z"
-  },
-  {
-    "albumId": "0mFH7N9HhSCzJ7Kd0qW29e",
-    "title": "The Genius of Aretha Franklin",
-    "artist": "Aretha Franklin",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273eac6b999cde838c810943737",
-    "spotifyUrl": "https://open.spotify.com/album/0mFH7N9HhSCzJ7Kd0qW29e",
-    "playedAt": "2026-11-27T20:00:40.322Z"
-  },
-  {
-    "albumId": "7aJuG4TFXa2hmE4z1yxc3n",
-    "title": "HIT ME HARD AND SOFT",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62",
-    "spotifyUrl": "https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n",
-    "playedAt": "2026-11-27T19:55:06.040Z"
-  },
-  {
-    "albumId": "3nIxtIMxYqCiD7ZDE0payb",
-    "title": "Soul Queen",
-    "artist": "Aretha Franklin",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733443b2f12a45d9a05b0d7c33",
-    "spotifyUrl": "https://open.spotify.com/album/3nIxtIMxYqCiD7ZDE0payb",
-    "playedAt": "2026-11-27T19:49:43.443Z"
-  },
-  {
-    "albumId": "5FYre0OdHLE1MnJ1bHTx1f",
-    "title": "THE FIRST TIME (DELUXE VERSION)",
-    "artist": "The Kid LAROI, Lil Yachty",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739454d875c64ae0376b4b59bb",
-    "spotifyUrl": "https://open.spotify.com/album/5FYre0OdHLE1MnJ1bHTx1f",
-    "playedAt": "2026-11-27T19:45:28.524Z"
-  },
-  {
-    "albumId": "0OcMap99vLEeGkBCfCwRwS",
-    "title": "Watch The Throne",
-    "artist": "JA\u0178-Z, Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27352e61456aa4995ba48d94e30",
-    "spotifyUrl": "https://open.spotify.com/album/0OcMap99vLEeGkBCfCwRwS",
-    "playedAt": "2026-11-27T19:42:35.639Z"
-  },
-  {
-    "albumId": "01MRGgNbfWrE291tQjw9ta",
-    "title": "Camp",
-    "artist": "Childish Gambino",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736182cfe2e2a090d125c81dc0",
-    "spotifyUrl": "https://open.spotify.com/album/01MRGgNbfWrE291tQjw9ta",
-    "playedAt": "2026-11-27T19:38:55.839Z"
-  },
-  {
-    "albumId": "2Ek1q2haOnxVqhvVKqMvJe",
-    "title": "ye",
-    "artist": "Kanye West, PARTYNEXTDOOR",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730cd942c1a864afa4e92d04f2",
-    "spotifyUrl": "https://open.spotify.com/album/2Ek1q2haOnxVqhvVKqMvJe",
-    "playedAt": "2026-11-27T19:33:38.027Z"
-  },
-  {
-    "albumId": "2QNTqojFg0R17Jn2gj9Yqm",
-    "title": "Born With a Broken Heart",
-    "artist": "Damiano David",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fefce3b585ce141347c0f112",
-    "spotifyUrl": "https://open.spotify.com/album/2QNTqojFg0R17Jn2gj9Yqm",
-    "playedAt": "2026-11-27T19:29:06.168Z"
-  },
-  {
-    "albumId": "79ONNoS4M9tfIA1mYLBYVX",
-    "title": "Mr. Morale & The Big Steppers",
-    "artist": "Kendrick Lamar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732e02117d76426a08ac7c174f",
-    "spotifyUrl": "https://open.spotify.com/album/79ONNoS4M9tfIA1mYLBYVX",
-    "playedAt": "2026-11-27T19:19:47.872Z"
-  },
-  {
-    "albumId": "0P3oVJBFOv3TDXlYRhGL7s",
-    "title": "Beauty Behind The Madness",
-    "artist": "The Weeknd",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737fcead687e99583072cc217b",
-    "spotifyUrl": "https://open.spotify.com/album/0P3oVJBFOv3TDXlYRhGL7s",
-    "playedAt": "2026-11-27T19:14:15.118Z"
-  },
-  {
-    "albumId": "4fPV5OWBxzBVaYRbXduGtj",
-    "title": "RELAX",
-    "artist": "Calcutta ",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c6d348e2dec6b0b302e9e101",
-    "spotifyUrl": "https://open.spotify.com/album/4fPV5OWBxzBVaYRbXduGtj",
-    "playedAt": "2026-11-27T19:10:18.913Z"
-  },
-  {
-    "albumId": "7tdF0W54CrLK0Dxssdpxjq",
-    "title": "MELA MARCIA",
-    "artist": "chiello",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fa29b7210e25f34b0021e76c",
-    "spotifyUrl": "https://open.spotify.com/album/7tdF0W54CrLK0Dxssdpxjq",
-    "playedAt": "2026-11-27T19:06:07.536Z"
-  },
-  {
-    "albumId": "5YhOA7OGN6xFPwQznkfe69",
-    "title": "Triumph",
-    "artist": "The Jacksons",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735a5c8b69704d38b3e4d128da",
-    "spotifyUrl": "https://open.spotify.com/album/5YhOA7OGN6xFPwQznkfe69",
-    "playedAt": "2026-11-27T18:57:43.114Z"
-  },
-  {
-    "albumId": "0atfWEzoZMgo9zCwFd5nEN",
-    "title": "Don't Be Dumb",
-    "artist": "A$AP Rocky, Imogen Heap, Clams Casino",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27327b7133c976e8ae6c3add683",
-    "spotifyUrl": "https://open.spotify.com/album/0atfWEzoZMgo9zCwFd5nEN",
-    "playedAt": "2026-11-27T18:51:58.979Z"
-  },
-  {
-    "albumId": "5K79FLRUCSysQnVESLcTdb",
-    "title": "DeB\u00cd TiRAR M\u00e1S FOToS",
-    "artist": "Bad Bunny",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
-    "spotifyUrl": "https://open.spotify.com/album/5K79FLRUCSysQnVESLcTdb",
-    "playedAt": "2026-11-27T18:48:47.764Z"
-  },
-  {
-    "albumId": "7D2NdGvBHIavgLhmcwhluK",
-    "title": "Yeezus",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
-    "spotifyUrl": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK",
-    "playedAt": "2026-11-27T18:42:39.603Z"
-  },
-  {
-    "albumId": "39VuC5rYQHAnR6xQwm1WDk",
-    "title": "SMITHEREENS",
-    "artist": "Joji",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273cdd1a8a427b3f81f4f4f4f7d",
-    "spotifyUrl": "https://open.spotify.com/album/39VuC5rYQHAnR6xQwm1WDk",
-    "playedAt": "2026-11-27T18:34:16.923Z"
-  },
-  {
-    "albumId": "748dZDqSZy6aPXKcI9H80u",
-    "title": "good kid, m.A.A.d city (Deluxe)",
-    "artist": "Kendrick Lamar, Drake",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27378de8b28de36a74afc0348b5",
-    "spotifyUrl": "https://open.spotify.com/album/748dZDqSZy6aPXKcI9H80u",
-    "playedAt": "2026-11-27T18:30:44.722Z"
-  },
-  {
-    "albumId": "1XqWXTFczDFTgnCWZSV242",
-    "title": "Arc de Triomphe",
-    "artist": "Amin\u00e9",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27354a09c282dd69f5e092f268a",
-    "spotifyUrl": "https://open.spotify.com/album/1XqWXTFczDFTgnCWZSV242",
-    "playedAt": "2026-11-27T18:24:54.886Z"
-  },
-  {
-    "albumId": "0asXGmwf95NCLkA5iETAbq",
-    "title": "Siempre Lo Mismo",
-    "artist": "\u00cd\u00f1igo Quintero",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27378506338ace845e8fd2c836b",
-    "spotifyUrl": "https://open.spotify.com/album/0asXGmwf95NCLkA5iETAbq",
-    "playedAt": "2026-11-27T18:23:06.766Z"
-  },
-  {
-    "albumId": "4Uv86qWpGTxf7fU7lG5X6F",
-    "title": "The College Dropout",
-    "artist": "Kanye West, Syleena Johnson",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27325b055377757b3cdd6f26b78",
-    "spotifyUrl": "https://open.spotify.com/album/4Uv86qWpGTxf7fU7lG5X6F",
-    "playedAt": "2026-11-27T18:15:19.540Z"
-  },
-  {
-    "albumId": "5vD5M5VW62LL78Ko8x0CVZ",
-    "title": "SWAG",
-    "artist": "Justin Bieber",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d65c4773bc5061fd27facc5b",
-    "spotifyUrl": "https://open.spotify.com/album/5vD5M5VW62LL78Ko8x0CVZ",
-    "playedAt": "2026-11-27T18:11:35.599Z"
-  },
-  {
-    "albumId": "4QpLnSupGsuYYJYYoj29Q7",
-    "title": "TUTTA VITA",
-    "artist": "Olly, Juli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739a9754efa9799615cf6045e9",
-    "spotifyUrl": "https://open.spotify.com/album/4QpLnSupGsuYYJYYoj29Q7",
-    "playedAt": "2026-11-27T18:09:46.735Z"
   }
 ]
