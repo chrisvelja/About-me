@@ -1,5 +1,205 @@
 [
   {
+    "albumId": "4WRWbEYaN1pzFud6NWccqs",
+    "title": "CONFESSIONS II: Afterhours Edition",
+    "artist": "Madonna",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27386e3958c6f39b01853d1fb0a",
+    "spotifyUrl": "https://open.spotify.com/album/4WRWbEYaN1pzFud6NWccqs",
+    "playedAt": "2026-12-18T11:46:52.535Z",
+    "tracks": [
+      {
+        "id": "1r6w4GOBuTgzlHdlVkKZOG",
+        "name": "I Feel So Free - Peggy Gou Energy Mix",
+        "playedAt": "2026-12-18T11:46:52.535Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2QTswa6ASdPGZ6DXfQWrax",
+    "title": "Wo, man (Edit)",
+    "artist": "Peggy Gou, Ayra Starr",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273abe678506dae97703f6a4285",
+    "spotifyUrl": "https://open.spotify.com/album/2QTswa6ASdPGZ6DXfQWrax",
+    "playedAt": "2026-12-18T11:42:24.520Z",
+    "tracks": [
+      {
+        "id": "1SF8DK4wmqKcxehSfheLPS",
+        "name": "Wo, man - Edit",
+        "playedAt": "2026-12-18T11:42:24.520Z"
+      }
+    ]
+  },
+  {
+    "albumId": "046ZhN1OxrBDq9KSUQTzm3",
+    "title": "Can't Get You out of My Head (Peggy Gou\u2019s Midnight Remix)",
+    "artist": "Kylie Minogue, Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738d31ceb0eb59bd9444609ce2",
+    "spotifyUrl": "https://open.spotify.com/album/046ZhN1OxrBDq9KSUQTzm3",
+    "playedAt": "2026-12-18T11:39:03.525Z",
+    "tracks": [
+      {
+        "id": "1Rnx52PUuhrLrj306hOZHb",
+        "name": "Can't Get You out of My Head - Peggy Gou\u2019s Midnight Remix",
+        "playedAt": "2026-12-18T11:39:03.525Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5pnr4GOQkBuGuYPeiLw1T6",
+    "title": "I Hear You",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b58857b06c0d9ebf76458dc1",
+    "spotifyUrl": "https://open.spotify.com/album/5pnr4GOQkBuGuYPeiLw1T6",
+    "playedAt": "2026-12-18T11:34:31.803Z",
+    "tracks": [
+      {
+        "id": "2W3QmPhnMnjUqgYBdG7HsT",
+        "name": "Purple Horizon",
+        "playedAt": "2026-12-18T11:34:31.803Z"
+      }
+    ]
+  },
+  {
+    "albumId": "06oVyAYXBM2bz6eJsB3Llb",
+    "title": "Knock Knock",
+    "artist": "DJ Koze",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733eee164aef944fd535df2d65",
+    "spotifyUrl": "https://open.spotify.com/album/06oVyAYXBM2bz6eJsB3Llb",
+    "playedAt": "2026-12-18T10:20:11.978Z",
+    "tracks": [
+      {
+        "id": "7dFvYtokT2xQH1HvaQgbgY",
+        "name": "Pick Up",
+        "playedAt": "2026-12-18T10:20:11.978Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1tCAbCRfFmq6SJjklzryDI",
+    "title": "Rah That's A Mad Question",
+    "artist": "Barry Can't Swim",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273202381c1bf8b671e4f266b74",
+    "spotifyUrl": "https://open.spotify.com/album/1tCAbCRfFmq6SJjklzryDI",
+    "playedAt": "2026-12-18T10:18:55.147Z",
+    "tracks": [
+      {
+        "id": "7oklbyYBpXg9Uvl4tMW2iU",
+        "name": "Rah That's A Mad Question",
+        "playedAt": "2026-12-18T10:18:55.147Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6tKMQ3udmP1PErZYHKXnqA",
+    "title": "Both Of Us",
+    "artist": "Jayda G",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273158ced5d410610389e5ba8fe",
+    "spotifyUrl": "https://open.spotify.com/album/6tKMQ3udmP1PErZYHKXnqA",
+    "playedAt": "2026-12-18T10:15:07.548Z",
+    "tracks": [
+      {
+        "id": "75rGONmoi48LLYBFaGiYsv",
+        "name": "Both Of Us - Edit",
+        "playedAt": "2026-12-18T10:15:07.548Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6fwjLcIzNrgIxhqSVPcPTX",
+    "title": "Seek For Maktoop",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738abe90ad2c4169741705a4ad",
+    "spotifyUrl": "https://open.spotify.com/album/6fwjLcIzNrgIxhqSVPcPTX",
+    "playedAt": "2026-12-18T10:11:17.647Z",
+    "tracks": [
+      {
+        "id": "7iIzRv3H2BtA03xuAmxiOu",
+        "name": "Maktoop",
+        "playedAt": "2026-12-18T10:11:17.647Z"
+      },
+      {
+        "id": "2sTP6ghDk046UnBZqsLyyO",
+        "name": "Gou Talk",
+        "playedAt": "2026-12-18T10:03:22.805Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3aEHFL5QZ98OC6seutMVib",
+    "title": "BAITA NOSTRA (Deluxe)",
+    "artist": "Albe",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b131bb0846689834bedc24b7",
+    "spotifyUrl": "https://open.spotify.com/album/3aEHFL5QZ98OC6seutMVib",
+    "playedAt": "2026-12-18T09:57:21.696Z",
+    "tracks": [
+      {
+        "id": "7Mh67S0VeC0WrRLcuRqMDL",
+        "name": "Oroscopiamo",
+        "playedAt": "2026-12-18T09:57:21.696Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6Ls28haIQ1RAxKWYdPNL4k",
+    "title": "GIRA IL MONDO GIRA",
+    "artist": "Enzo Marcelli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737c6b06bfcb491b0e2b6870ef",
+    "spotifyUrl": "https://open.spotify.com/album/6Ls28haIQ1RAxKWYdPNL4k",
+    "playedAt": "2026-12-18T09:54:04.124Z",
+    "tracks": [
+      {
+        "id": "71UVcQlJTlbhAkd8S9cWJZ",
+        "name": "GIRA IL MONDO GIRA",
+        "playedAt": "2026-12-18T09:54:04.124Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2epZi9msVLcyAaoVVzexzv",
+    "title": "TUTTO BENE GRAZIE",
+    "artist": "sangiovanni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273caf819f311a9e53d9ff45cdc",
+    "spotifyUrl": "https://open.spotify.com/album/2epZi9msVLcyAaoVVzexzv",
+    "playedAt": "2026-12-18T09:50:48.878Z",
+    "tracks": [
+      {
+        "id": "4NqUpVDpioiyCUPYnIp8ps",
+        "name": "fallito",
+        "playedAt": "2026-12-18T09:50:48.878Z"
+      }
+    ]
+  },
+  {
+    "albumId": "77hvvsN4phjkEPKpsfmaua",
+    "title": "MDMA",
+    "artist": "Giuse The Lizia",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a6ffeec4182984f2566b3031",
+    "spotifyUrl": "https://open.spotify.com/album/77hvvsN4phjkEPKpsfmaua",
+    "playedAt": "2026-12-18T09:47:55.523Z",
+    "tracks": [
+      {
+        "id": "6PeMXrQ2PluHlHQYmdvf0i",
+        "name": "Poveri noi",
+        "playedAt": "2026-12-18T09:47:55.523Z"
+      }
+    ]
+  },
+  {
+    "albumId": "34qIpAByolQ4c1la1DbA5G",
+    "title": "Vuoi o non vuoi",
+    "artist": "Albe",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736aa4c108dd17074fb7e71c93",
+    "spotifyUrl": "https://open.spotify.com/album/34qIpAByolQ4c1la1DbA5G",
+    "playedAt": "2026-12-18T09:44:52.005Z",
+    "tracks": [
+      {
+        "id": "38MyypRuBHJO6yzSjgZCyZ",
+        "name": "Vuoi o non vuoi",
+        "playedAt": "2026-12-18T09:44:52.005Z"
+      }
+    ]
+  },
+  {
     "albumId": "3hbGmZaqQjrAWrF8X5vna1",
     "title": "Needs x UN Women Present HeForShe",
     "artist": "Peggy Gou, Juju & Jordash",
@@ -11341,93 +11541,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273d81a092eb373ded457d94eec",
     "spotifyUrl": "https://open.spotify.com/album/1WBZyULtlANBKed7Zf9cDP",
     "playedAt": "2026-11-27T12:31:39.483Z"
-  },
-  {
-    "albumId": "6rzMufuu8sLkIizM4q9c7J",
-    "title": "LONG.LIVE.A$AP (Deluxe Version)",
-    "artist": "A$AP Rocky, Drake, 2 Chainz, Kendrick Lamar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732ae92030b51fb8135d694af9",
-    "spotifyUrl": "https://open.spotify.com/album/6rzMufuu8sLkIizM4q9c7J",
-    "playedAt": "2026-11-27T11:24:04.203Z"
-  },
-  {
-    "albumId": "3AlyvIIMZyT5LjWFeK5LSl",
-    "title": "Sundress",
-    "artist": "A$AP Rocky",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731ae967e4a02c7a39eb3c189b",
-    "spotifyUrl": "https://open.spotify.com/album/3AlyvIIMZyT5LjWFeK5LSl",
-    "playedAt": "2026-11-27T11:20:09.829Z"
-  },
-  {
-    "albumId": "0NBTBo1qrg554sAj79nEqD",
-    "title": "Mura Masa",
-    "artist": "Mura Masa, A$AP Rocky",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736818aa231aa543cf87e1374a",
-    "spotifyUrl": "https://open.spotify.com/album/0NBTBo1qrg554sAj79nEqD",
-    "playedAt": "2026-11-27T11:13:07.670Z"
-  },
-  {
-    "albumId": "7cHvY650WYCDZ6b50fVfkZ",
-    "title": "Hai fatto bene",
-    "artist": "Olly, Juli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736eb690a8df60d1ec30ddbbed",
-    "spotifyUrl": "https://open.spotify.com/album/7cHvY650WYCDZ6b50fVfkZ",
-    "playedAt": "2026-11-27T11:09:54.980Z"
-  },
-  {
-    "albumId": "05KkTlwyI1nwyfIkp5BEqA",
-    "title": "HO SBAGLIATO ANCORA",
-    "artist": "chiello",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e9b07bf25c7603d02f761040",
-    "spotifyUrl": "https://open.spotify.com/album/05KkTlwyI1nwyfIkp5BEqA",
-    "playedAt": "2026-11-27T11:04:02.305Z"
-  },
-  {
-    "albumId": "4BmvCSV4ZqsnyAcQQQnv0S",
-    "title": "Hustle Mixtape Vol. 2",
-    "artist": "Capo Plaza",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27361e1eb765192dae01672b56a",
-    "spotifyUrl": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S",
-    "playedAt": "2026-11-27T10:58:09.199Z"
-  },
-  {
-    "albumId": "4SZko61aMnmgvNhfhgTuD3",
-    "title": "Graduation",
-    "artist": "Kanye West, Chris Martin",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
-    "spotifyUrl": "https://open.spotify.com/album/4SZko61aMnmgvNhfhgTuD3",
-    "playedAt": "2026-11-27T10:54:33.139Z"
-  },
-  {
-    "albumId": "3lY0O6t9fUM6KzMMJJxuL5",
-    "title": "Banzai (Lato arancio)",
-    "artist": "Frah Quintale",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273df705f44b5ce6c720d9815b1",
-    "spotifyUrl": "https://open.spotify.com/album/3lY0O6t9fUM6KzMMJJxuL5",
-    "playedAt": "2026-11-27T08:45:14.688Z"
-  },
-  {
-    "albumId": "7dg4laFCDLBu0Oi2uWyafE",
-    "title": "Voil\u00e0",
-    "artist": "Barbara Pravi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fa511f0d07b9aa8bdab3abe3",
-    "spotifyUrl": "https://open.spotify.com/album/7dg4laFCDLBu0Oi2uWyafE",
-    "playedAt": "2026-11-27T08:33:30.631Z"
-  },
-  {
-    "albumId": "5zatWqIoVTwT3HzHvf1olD",
-    "title": "SANGHA",
-    "artist": "MACE, Gemitaiz, Franco126, Angelica Bove",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "spotifyUrl": "https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD",
-    "playedAt": "2026-11-27T08:30:12.862Z"
-  },
-  {
-    "albumId": "52E4RP7XDzalpIrOgSTgiQ",
-    "title": "Invincible",
-    "artist": "Michael Jackson",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27376bfd700e0c47fae7f2c7b75",
-    "spotifyUrl": "https://open.spotify.com/album/52E4RP7XDzalpIrOgSTgiQ",
-    "playedAt": "2026-11-27T07:09:19.490Z"
   }
 ]
