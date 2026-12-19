@@ -1,5 +1,80 @@
 [
   {
+    "albumId": "6DO00ZDU9c7lPWIVFdod8g",
+    "title": "Channel Tres",
+    "artist": "Channel Tres",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737634f7c2cb5264906f717df5",
+    "spotifyUrl": "https://open.spotify.com/album/6DO00ZDU9c7lPWIVFdod8g",
+    "playedAt": "2026-12-19T01:28:06.043Z",
+    "tracks": [
+      {
+        "id": "17MK2u7iHFpNb3tPuJnUdw",
+        "name": "Topdown",
+        "playedAt": "2026-12-19T01:28:06.043Z"
+      }
+    ]
+  },
+  {
+    "albumId": "07aLEJ68A2wz9em0AwnuS2",
+    "title": "Westside Movements",
+    "artist": "Loure",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273faae2898e5b2bc3d5ee9fca5",
+    "spotifyUrl": "https://open.spotify.com/album/07aLEJ68A2wz9em0AwnuS2",
+    "playedAt": "2026-12-19T01:21:42.935Z",
+    "tracks": [
+      {
+        "id": "4YpCTAZRpNmW1EHLVrq4ur",
+        "name": "Keep It Real",
+        "playedAt": "2026-12-19T01:21:42.935Z"
+      }
+    ]
+  },
+  {
+    "albumId": "73rAUSm45jVN9L5oAtUaIV",
+    "title": "Both Of Us / Are U Down",
+    "artist": "Jayda G",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736aaa59fbbd649e44f853e765",
+    "spotifyUrl": "https://open.spotify.com/album/73rAUSm45jVN9L5oAtUaIV",
+    "playedAt": "2026-12-19T01:14:47.790Z",
+    "tracks": [
+      {
+        "id": "0GyPmdjs3YBPCfWccCBxPD",
+        "name": "Are U Down - Remix",
+        "playedAt": "2026-12-19T01:14:47.790Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6fwjLcIzNrgIxhqSVPcPTX",
+    "title": "Seek For Maktoop",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738abe90ad2c4169741705a4ad",
+    "spotifyUrl": "https://open.spotify.com/album/6fwjLcIzNrgIxhqSVPcPTX",
+    "playedAt": "2026-12-19T01:06:50.326Z",
+    "tracks": [
+      {
+        "id": "2sTP6ghDk046UnBZqsLyyO",
+        "name": "Gou Talk",
+        "playedAt": "2026-12-19T01:06:50.326Z"
+      }
+    ]
+  },
+  {
+    "albumId": "63MKT9hwmiMFFdFp5SdB1p",
+    "title": "Under The Mistletoe (Deluxe Edition)",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
+    "spotifyUrl": "https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p",
+    "playedAt": "2026-12-18T21:38:58.859Z",
+    "tracks": [
+      {
+        "id": "7xapw9Oy21WpfEcib2ErSA",
+        "name": "Mistletoe",
+        "playedAt": "2026-12-18T21:38:58.859Z"
+      }
+    ]
+  },
+  {
     "albumId": "37phnoxKPcmDZ0rxmC5hZw",
     "title": "Pacer",
     "artist": "Jesper Ryom",
@@ -11917,37 +11992,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273f3f7d2ea2ad435b57d6697df",
     "spotifyUrl": "https://open.spotify.com/album/36azJR65BLNOng9MkKAtxE",
     "playedAt": "2026-11-28T12:46:32.637Z"
-  },
-  {
-    "albumId": "780e5rUfJBSlrsjMHjhtzg",
-    "title": "SIENNA SPIRO - Spotify Live Room",
-    "artist": "SIENNA SPIRO",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27346c19035ad425a5f2648ec62",
-    "spotifyUrl": "https://open.spotify.com/album/780e5rUfJBSlrsjMHjhtzg",
-    "playedAt": "2026-11-28T01:46:50.748Z"
-  },
-  {
-    "albumId": "50yFYgKdwJANZ5O9MIbMkg",
-    "title": "Tha Carter V",
-    "artist": "Lil Wayne, Sampha",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273bb1138165ad4ec2306f4e886",
-    "spotifyUrl": "https://open.spotify.com/album/50yFYgKdwJANZ5O9MIbMkg",
-    "playedAt": "2026-11-28T01:43:42.819Z"
-  },
-  {
-    "albumId": "41SHQw9IPneksBkEZkTTeR",
-    "title": "\u304b\u3051\u304c\u3048\u306e\u306a\u3044\u3082\u306e",
-    "artist": "MONO NO AWARE",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735b2ee8013231a26176a60878",
-    "spotifyUrl": "https://open.spotify.com/album/41SHQw9IPneksBkEZkTTeR",
-    "playedAt": "2026-11-28T01:11:04.789Z"
-  },
-  {
-    "albumId": "3igoyhwEfFPEIqdvU3eXlU",
-    "title": "Loved by You",
-    "artist": "KIRBY",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730a00215cf0256e1d75a6c451",
-    "spotifyUrl": "https://open.spotify.com/album/3igoyhwEfFPEIqdvU3eXlU",
-    "playedAt": "2026-11-27T21:36:31.970Z"
   }
 ]
