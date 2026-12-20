@@ -1,5 +1,140 @@
 [
   {
+    "albumId": "6CV9FxiVhhDnkazHLRXQMv",
+    "title": "L'albero delle noci",
+    "artist": "Brunori Sas",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27325895e7463a0dbb452efee8b",
+    "spotifyUrl": "https://open.spotify.com/album/6CV9FxiVhhDnkazHLRXQMv",
+    "playedAt": "2026-12-20T11:34:11.814Z",
+    "tracks": [
+      {
+        "id": "4aHMoqPDJA6Rpa0MjyV1hT",
+        "name": "L'albero delle noci",
+        "playedAt": "2026-12-20T11:34:11.814Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5HHkv12hXILK8G3mrhXmSL",
+    "title": "Gino Paoli",
+    "artist": "Gino Paoli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273732342705698fda3b008afd2",
+    "spotifyUrl": "https://open.spotify.com/album/5HHkv12hXILK8G3mrhXmSL",
+    "playedAt": "2026-12-20T11:30:15.050Z",
+    "tracks": [
+      {
+        "id": "37C6DyoMu75ViTiwqxV4bY",
+        "name": "Il cielo in una stanza",
+        "playedAt": "2026-12-20T11:30:15.050Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0UMMIkurRUmkruZ3KGBLtG",
+    "title": "2014 Forest Hills Drive",
+    "artist": "J. Cole",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c6e0948bbb0681ff29cdbae8",
+    "spotifyUrl": "https://open.spotify.com/album/0UMMIkurRUmkruZ3KGBLtG",
+    "playedAt": "2026-12-20T11:10:30.799Z",
+    "tracks": [
+      {
+        "id": "68Dni7IE4VyPkTOH9mRWHr",
+        "name": "No Role Modelz",
+        "playedAt": "2026-12-20T11:10:30.799Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1WBZyULtlANBKed7Zf9cDP",
+    "title": "Greatest Hits",
+    "artist": "2Pac",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d81a092eb373ded457d94eec",
+    "spotifyUrl": "https://open.spotify.com/album/1WBZyULtlANBKed7Zf9cDP",
+    "playedAt": "2026-12-20T11:05:37.555Z",
+    "tracks": [
+      {
+        "id": "0Z2J91b2iTGLVTZC4fKgxf",
+        "name": "Hit 'Em Up - Single Version",
+        "playedAt": "2026-12-20T11:05:37.555Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3Aw8a13WJi24hkjRRtMp9n",
+    "title": "Freedom",
+    "artist": "Pharrell Williams",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b735229aa4113204d4f05833",
+    "spotifyUrl": "https://open.spotify.com/album/3Aw8a13WJi24hkjRRtMp9n",
+    "playedAt": "2026-12-20T11:00:24.410Z",
+    "tracks": [
+      {
+        "id": "6RB9YvNyP0RZfCUcMtZELH",
+        "name": "Freedom",
+        "playedAt": "2026-12-20T11:00:24.410Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5JjnoGJyOxfSZUZtk2rRwZ",
+    "title": "Not Like Us",
+    "artist": "Kendrick Lamar",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731ea0c62b2339cbf493a999ad",
+    "spotifyUrl": "https://open.spotify.com/album/5JjnoGJyOxfSZUZtk2rRwZ",
+    "playedAt": "2026-12-20T10:57:40.638Z",
+    "tracks": [
+      {
+        "id": "6AI3ezQ4o3HUoP6Dhudph3",
+        "name": "Not Like Us",
+        "playedAt": "2026-12-20T10:57:40.638Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2cWBwpqMsDJC1ZUwz813lo",
+    "title": "The Eminem Show",
+    "artist": "Eminem",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736ca5c90113b30c3c43ffb8f4",
+    "spotifyUrl": "https://open.spotify.com/album/2cWBwpqMsDJC1ZUwz813lo",
+    "playedAt": "2026-12-20T10:53:05.942Z",
+    "tracks": [
+      {
+        "id": "7lQ8MOhq6IN2w8EYcFNSUk",
+        "name": "Without Me",
+        "playedAt": "2026-12-20T10:53:05.942Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6t7956yu5zYf5A829XRiHC",
+    "title": "The Marshall Mathers LP",
+    "artist": "Eminem",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273dbb3dd82da45b7d7f31b1b42",
+    "spotifyUrl": "https://open.spotify.com/album/6t7956yu5zYf5A829XRiHC",
+    "playedAt": "2026-12-20T10:48:15.139Z",
+    "tracks": [
+      {
+        "id": "3yfqSUWxFvZELEM4PmlwIR",
+        "name": "The Real Slim Shady",
+        "playedAt": "2026-12-20T10:48:15.139Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4xsYVPCas1u8Lyz43qio3Q",
+    "title": "Buon compleanno Elvis Covered",
+    "artist": "Ligabue",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ab4282f0043c29cfdcfd52a2",
+    "spotifyUrl": "https://open.spotify.com/album/4xsYVPCas1u8Lyz43qio3Q",
+    "playedAt": "2026-12-20T02:49:15.034Z",
+    "tracks": [
+      {
+        "id": "6ZT092KY5nyzf13S1ph1Uh",
+        "name": "Viva!",
+        "playedAt": "2026-12-20T02:49:15.034Z"
+      }
+    ]
+  },
+  {
     "albumId": "5nQff1e9q2Tcsa4bEyWXMa",
     "title": "1998",
     "artist": "Coez",
@@ -13481,141 +13616,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b27361e1eb765192dae01672b56a",
     "spotifyUrl": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S",
     "playedAt": "2026-11-29T11:45:35.726Z"
-  },
-  {
-    "albumId": "5pnr4GOQkBuGuYPeiLw1T6",
-    "title": "I Hear You",
-    "artist": "Peggy Gou",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b58857b06c0d9ebf76458dc1",
-    "spotifyUrl": "https://open.spotify.com/album/5pnr4GOQkBuGuYPeiLw1T6",
-    "playedAt": "2026-11-29T11:28:14.761Z"
-  },
-  {
-    "albumId": "4D04TN7Kw7Bq98kfDjUmgh",
-    "title": "TAXI DRIVER",
-    "artist": "Rkomi, Sfera Ebbasta, Junior K",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27301161c81847e31dd1817926a",
-    "spotifyUrl": "https://open.spotify.com/album/4D04TN7Kw7Bq98kfDjUmgh",
-    "playedAt": "2026-11-29T11:23:15.775Z"
-  },
-  {
-    "albumId": "54Y471E7GNBSOXjZtqONId",
-    "title": "DAYS BEFORE RODEO",
-    "artist": "Travis Scott",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a2a7386de6494fc9275e1abb",
-    "spotifyUrl": "https://open.spotify.com/album/54Y471E7GNBSOXjZtqONId",
-    "playedAt": "2026-11-29T11:20:18.467Z"
-  },
-  {
-    "albumId": "7qZ5XKi1L7ivSxcFFyEjBV",
-    "title": "Il Mondo Gira",
-    "artist": "Olly, Juli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a9e40bd192d83079cb8c385f",
-    "spotifyUrl": "https://open.spotify.com/album/7qZ5XKi1L7ivSxcFFyEjBV",
-    "playedAt": "2026-11-29T11:16:38.077Z"
-  },
-  {
-    "albumId": "5LZSpPoBVBsh6kRSEKfPQ8",
-    "title": "Get You The Moon (feat. Sn\u00f8w)",
-    "artist": "Kina, Sn\u00f8w",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273121a9af58f3604f78dd68f6b",
-    "spotifyUrl": "https://open.spotify.com/album/5LZSpPoBVBsh6kRSEKfPQ8",
-    "playedAt": "2026-11-29T11:13:29.807Z"
-  },
-  {
-    "albumId": "7ivbFszr1TbVadj89BIy1y",
-    "title": "NEVER ENOUGH",
-    "artist": "Daniel Caesar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737c68face1dc58127f3a7b1cc",
-    "spotifyUrl": "https://open.spotify.com/album/7ivbFszr1TbVadj89BIy1y",
-    "playedAt": "2026-11-29T11:10:30.285Z"
-  },
-  {
-    "albumId": "787xYgCwrcOi8f6wCWCCI4",
-    "title": "Chula",
-    "artist": "Grupo Firme, Demi Lovato",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273af3c0629d4201f29fbea8d93",
-    "spotifyUrl": "https://open.spotify.com/album/787xYgCwrcOi8f6wCWCCI4",
-    "playedAt": "2026-11-29T11:07:56.570Z"
-  },
-  {
-    "albumId": "3GIj6ZdQw2XLkMspCJVsG8",
-    "title": "Sal rosa",
-    "artist": "LATIN MAFIA",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e4d260b37299107b0b94dd36",
-    "spotifyUrl": "https://open.spotify.com/album/3GIj6ZdQw2XLkMspCJVsG8",
-    "playedAt": "2026-11-29T11:05:25.420Z"
-  },
-  {
-    "albumId": "7zFt7hLRPxemmlzVzg5uec",
-    "title": "Blu Celeste",
-    "artist": "BLANCO",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2735880f9b11a2e6289f9db78d5",
-    "spotifyUrl": "https://open.spotify.com/album/7zFt7hLRPxemmlzVzg5uec",
-    "playedAt": "2026-11-29T10:59:16.654Z"
-  },
-  {
-    "albumId": "79ONNoS4M9tfIA1mYLBYVX",
-    "title": "Mr. Morale & The Big Steppers",
-    "artist": "Kendrick Lamar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732e02117d76426a08ac7c174f",
-    "spotifyUrl": "https://open.spotify.com/album/79ONNoS4M9tfIA1mYLBYVX",
-    "playedAt": "2026-11-29T10:56:08.063Z"
-  },
-  {
-    "albumId": "6s84u2TUpR3wdUv4NgKA2j",
-    "title": "SOUR",
-    "artist": "Olivia Rodrigo",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
-    "spotifyUrl": "https://open.spotify.com/album/6s84u2TUpR3wdUv4NgKA2j",
-    "playedAt": "2026-11-29T10:52:51.566Z"
-  },
-  {
-    "albumId": "08SB1CgIS0yVIH7ZV99I6f",
-    "title": "TUTTA VITA (SEMPRE)",
-    "artist": "Olly, Juli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736752cb3279906514dd04c8aa",
-    "spotifyUrl": "https://open.spotify.com/album/08SB1CgIS0yVIH7ZV99I6f",
-    "playedAt": "2026-11-29T10:49:55.139Z"
-  },
-  {
-    "albumId": "0JGOiO34nwfUdDrD612dOp",
-    "title": "Happier Than Ever",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732a038d3bf875d23e4aeaa84e",
-    "spotifyUrl": "https://open.spotify.com/album/0JGOiO34nwfUdDrD612dOp",
-    "playedAt": "2026-11-29T10:44:05.217Z"
-  },
-  {
-    "albumId": "18Fki3SqVPkAlPosQoQe5L",
-    "title": "LA CIUDAD",
-    "artist": "Alleh, Yorghaki",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27353596a050e8369c51da11029",
-    "spotifyUrl": "https://open.spotify.com/album/18Fki3SqVPkAlPosQoQe5L",
-    "playedAt": "2026-11-29T10:39:05.849Z"
-  },
-  {
-    "albumId": "5PdqPLG4hUzuLAWUDFaZap",
-    "title": "Gira, il mondo gira",
-    "artist": "Olly, Juli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734743343cec324c534a99ca39",
-    "spotifyUrl": "https://open.spotify.com/album/5PdqPLG4hUzuLAWUDFaZap",
-    "playedAt": "2026-11-29T10:36:11.548Z"
-  },
-  {
-    "albumId": "0w1dwXfG5z6Xjjgj524JkD",
-    "title": "Justice",
-    "artist": "Justin Bieber",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2736036cfd2a718036fc523855f",
-    "spotifyUrl": "https://open.spotify.com/album/0w1dwXfG5z6Xjjgj524JkD",
-    "playedAt": "2026-11-29T10:31:23.445Z"
-  },
-  {
-    "albumId": "640jM4slSZl91IHfX0CiWH",
-    "title": "Il mio canto libero",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c47a0e9f35a440685f8c961e",
-    "spotifyUrl": "https://open.spotify.com/album/640jM4slSZl91IHfX0CiWH",
-    "playedAt": "2026-11-29T10:26:19.122Z"
   }
 ]
