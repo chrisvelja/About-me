@@ -1,5 +1,90 @@
 [
   {
+    "albumId": "1wD2xMSjGRFSVX8zkFEuMo",
+    "title": "Victory Lap",
+    "artist": "Fred again.., Skepta, PlaqueBoyMax",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273bf705b821b031cefe91d7b90",
+    "spotifyUrl": "https://open.spotify.com/album/1wD2xMSjGRFSVX8zkFEuMo",
+    "playedAt": "2026-12-20T19:14:57.383Z",
+    "tracks": [
+      {
+        "id": "1lbNgoJ5iMrMluCyhI4OQP",
+        "name": "Victory Lap",
+        "playedAt": "2026-12-20T19:14:57.383Z"
+      }
+    ]
+  },
+  {
+    "albumId": "20r762YmB5HeofjMCiPMLv",
+    "title": "My Beautiful Dark Twisted Fantasy",
+    "artist": "Kanye West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d9194aa18fa4c9362b47464f",
+    "spotifyUrl": "https://open.spotify.com/album/20r762YmB5HeofjMCiPMLv",
+    "playedAt": "2026-12-20T19:12:11.131Z",
+    "tracks": [
+      {
+        "id": "2gZUPNdnz5Y45eiGxpHGSc",
+        "name": "POWER",
+        "playedAt": "2026-12-20T19:12:11.131Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1qsQOC4Jn0fnaUZLAbs4dz",
+    "title": "SKINS",
+    "artist": "XXXTENTACION",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273da9e59639a9759d8952890c6",
+    "spotifyUrl": "https://open.spotify.com/album/1qsQOC4Jn0fnaUZLAbs4dz",
+    "playedAt": "2026-12-20T18:56:39.223Z",
+    "tracks": [
+      {
+        "id": "0T6RSXxFhW8dRTWHI604ld",
+        "name": "One Minute (feat. Kanye West & Travis Barker)",
+        "playedAt": "2026-12-20T18:56:39.223Z"
+      }
+    ]
+  },
+  {
+    "albumId": "77hvvsN4phjkEPKpsfmaua",
+    "title": "MDMA",
+    "artist": "Giuse The Lizia",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a6ffeec4182984f2566b3031",
+    "spotifyUrl": "https://open.spotify.com/album/77hvvsN4phjkEPKpsfmaua",
+    "playedAt": "2026-12-20T16:49:20.350Z",
+    "tracks": [
+      {
+        "id": "4Sd0ReoliY4peBdxN5wcLJ",
+        "name": "Su x gi\u00f9",
+        "playedAt": "2026-12-20T16:49:20.350Z"
+      },
+      {
+        "id": "1UvPyyMPgzS9tZKTYJ1TJt",
+        "name": "Vorrei essere un po\u2019 pi\u00f9 alto",
+        "playedAt": "2026-12-20T02:35:41.411Z"
+      }
+    ]
+  },
+  {
+    "albumId": "06bEzCN3GmgK2lnFi83sh6",
+    "title": "felice s\u00ec, ma tutto sbagliato",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739d8669c5b6ae576b70508e1f",
+    "spotifyUrl": "https://open.spotify.com/album/06bEzCN3GmgK2lnFi83sh6",
+    "playedAt": "2026-12-20T16:47:57.250Z",
+    "tracks": [
+      {
+        "id": "0kfBoZH0AIQsIx20YWJ1qr",
+        "name": "Fammi sapere",
+        "playedAt": "2026-12-20T16:47:57.250Z"
+      },
+      {
+        "id": "3s9jsgkrXddPEdTv1C7Tcg",
+        "name": "Giornate perse",
+        "playedAt": "2026-12-20T15:40:36.812Z"
+      }
+    ]
+  },
+  {
     "albumId": "1nUcm1FiMWkZ2u2xT3FvoD",
     "title": "il dolce ricordo della nostra disperata giovent\u00f9",
     "artist": "faccianuvola",
@@ -71,21 +156,6 @@
         "id": "6DkGeTHNIpVr59pgL2f4aU",
         "name": "Splendida follia \u0f5a\u0f7a (con centomilacarie e Gianna Nannini)",
         "playedAt": "2026-12-20T15:45:14.637Z"
-      }
-    ]
-  },
-  {
-    "albumId": "06bEzCN3GmgK2lnFi83sh6",
-    "title": "felice s\u00ec, ma tutto sbagliato",
-    "artist": "Marco Mengoni",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739d8669c5b6ae576b70508e1f",
-    "spotifyUrl": "https://open.spotify.com/album/06bEzCN3GmgK2lnFi83sh6",
-    "playedAt": "2026-12-20T15:40:36.812Z",
-    "tracks": [
-      {
-        "id": "3s9jsgkrXddPEdTv1C7Tcg",
-        "name": "Giornate perse",
-        "playedAt": "2026-12-20T15:40:36.812Z"
       }
     ]
   },
@@ -876,21 +946,6 @@
         "id": "6q8se4AGDOyU6hsnDTpWE9",
         "name": "strappami la pelle a morsi",
         "playedAt": "2026-12-20T02:41:51.060Z"
-      }
-    ]
-  },
-  {
-    "albumId": "77hvvsN4phjkEPKpsfmaua",
-    "title": "MDMA",
-    "artist": "Giuse The Lizia",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a6ffeec4182984f2566b3031",
-    "spotifyUrl": "https://open.spotify.com/album/77hvvsN4phjkEPKpsfmaua",
-    "playedAt": "2026-12-20T02:35:41.411Z",
-    "tracks": [
-      {
-        "id": "1UvPyyMPgzS9tZKTYJ1TJt",
-        "name": "Vorrei essere un po\u2019 pi\u00f9 alto",
-        "playedAt": "2026-12-20T02:35:41.411Z"
       }
     ]
   },
@@ -14130,117 +14185,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273e1317227c6c759e01beae66e",
     "spotifyUrl": "https://open.spotify.com/album/5tzRuO6GP7WRvP3rEOPAO9",
     "playedAt": "2026-11-29T21:39:43.998Z"
-  },
-  {
-    "albumId": "4iyJ8i3eKbez8JXDbsHIdZ",
-    "title": "Bored",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e0f2af91be409aad81bba98c",
-    "spotifyUrl": "https://open.spotify.com/album/4iyJ8i3eKbez8JXDbsHIdZ",
-    "playedAt": "2026-11-29T19:30:31.173Z"
-  },
-  {
-    "albumId": "5G58VVE9ub1KE01Mvbd8XM",
-    "title": "Therefore I Am",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737a152619a7b55bc621d07901",
-    "spotifyUrl": "https://open.spotify.com/album/5G58VVE9ub1KE01Mvbd8XM",
-    "playedAt": "2026-11-29T19:27:29.765Z"
-  },
-  {
-    "albumId": "1YPWxMpQEC8kcOuefgXbhj",
-    "title": "Guitar Songs",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2737a4781629469bb83356cd318",
-    "spotifyUrl": "https://open.spotify.com/album/1YPWxMpQEC8kcOuefgXbhj",
-    "playedAt": "2026-11-29T19:20:54.721Z"
-  },
-  {
-    "albumId": "7aJuG4TFXa2hmE4z1yxc3n",
-    "title": "HIT ME HARD AND SOFT",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27371d62ea7ea8a5be92d3c1f62",
-    "spotifyUrl": "https://open.spotify.com/album/7aJuG4TFXa2hmE4z1yxc3n",
-    "playedAt": "2026-11-29T19:16:12.853Z"
-  },
-  {
-    "albumId": "25FGyvj0UnD6YYWLq0s9nl",
-    "title": "Bellyache",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734adbeb26299adca766cec2c5",
-    "spotifyUrl": "https://open.spotify.com/album/25FGyvj0UnD6YYWLq0s9nl",
-    "playedAt": "2026-11-29T19:11:06.634Z"
-  },
-  {
-    "albumId": "3ThlxfLSy4bfKzxWqmC7VN",
-    "title": "Guess featuring billie eilish",
-    "artist": "Charli xcx, Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27383730a51081258e1358e9edc",
-    "spotifyUrl": "https://open.spotify.com/album/3ThlxfLSy4bfKzxWqmC7VN",
-    "playedAt": "2026-11-29T18:58:25.161Z"
-  },
-  {
-    "albumId": "4i3rAwPw7Ln2YrKDusaWyT",
-    "title": "everything i wanted",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273f2248cf6dad1d6c062587249",
-    "spotifyUrl": "https://open.spotify.com/album/4i3rAwPw7Ln2YrKDusaWyT",
-    "playedAt": "2026-11-29T18:56:01.341Z"
-  },
-  {
-    "albumId": "0S0KGZnfBGSIssfF54WSJh",
-    "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27350a3147b4edd7701a876c6ce",
-    "spotifyUrl": "https://open.spotify.com/album/0S0KGZnfBGSIssfF54WSJh",
-    "playedAt": "2026-11-29T18:49:05.806Z"
-  },
-  {
-    "albumId": "3AafSrFIbJPH6BJHiJm1Cd",
-    "title": "What Was I Made For? [From The Motion Picture \"Barbie\"]",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ed317ec13d3de9e01fb99c9e",
-    "spotifyUrl": "https://open.spotify.com/album/3AafSrFIbJPH6BJHiJm1Cd",
-    "playedAt": "2026-11-29T18:46:35.202Z"
-  },
-  {
-    "albumId": "1nUcm1FiMWkZ2u2xT3FvoD",
-    "title": "il dolce ricordo della nostra disperata giovent\u00f9",
-    "artist": "faccianuvola, Rare\u0219",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739ffaee98c4eaf0f3838ad887",
-    "spotifyUrl": "https://open.spotify.com/album/1nUcm1FiMWkZ2u2xT3FvoD",
-    "playedAt": "2026-11-29T18:19:57.646Z"
-  },
-  {
-    "albumId": "2rCS6Xwx32V27pvgFzLzlT",
-    "title": "Dire Straits",
-    "artist": "Dire Straits",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b49d49cc95564aede7998bb8",
-    "spotifyUrl": "https://open.spotify.com/album/2rCS6Xwx32V27pvgFzLzlT",
-    "playedAt": "2026-11-29T18:16:46.568Z"
-  },
-  {
-    "albumId": "5fvTRFho09qrZ9o9Tli4cu",
-    "title": "My Kind Of Blues",
-    "artist": "Sam Cooke",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a46b4ab9b20d028d4a40fc5d",
-    "spotifyUrl": "https://open.spotify.com/album/5fvTRFho09qrZ9o9Tli4cu",
-    "playedAt": "2026-11-29T18:10:44.771Z"
-  },
-  {
-    "albumId": "5apkkoLPJJYZcghFfuNTF3",
-    "title": "BEFORE I FORGET",
-    "artist": "The Kid LAROI",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734ee3d2ae694b3b78125a5443",
-    "spotifyUrl": "https://open.spotify.com/album/5apkkoLPJJYZcghFfuNTF3",
-    "playedAt": "2026-11-29T18:01:45.307Z"
-  },
-  {
-    "albumId": "2KrREEyHxkdFGYAd1DmMdS",
-    "title": "SWAG II",
-    "artist": "Justin Bieber",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a958d093e94944dd0e7258b2",
-    "spotifyUrl": "https://open.spotify.com/album/2KrREEyHxkdFGYAd1DmMdS",
-    "playedAt": "2026-11-29T17:51:05.588Z"
   }
 ]
