@@ -1,5 +1,345 @@
 [
   {
+    "albumId": "5nQff1e9q2Tcsa4bEyWXMa",
+    "title": "1998",
+    "artist": "Coez",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27353bfae2747ebc6cc8ea0b5a3",
+    "spotifyUrl": "https://open.spotify.com/album/5nQff1e9q2Tcsa4bEyWXMa",
+    "playedAt": "2026-12-20T02:47:43.602Z",
+    "tracks": [
+      {
+        "id": "52XbuKouJsjUpTzBiPXMQg",
+        "name": "Dentro al fumo",
+        "playedAt": "2026-12-20T02:47:43.602Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5Z4qQSYHPbYjlXS6wnEhXD",
+    "title": "Futuri Possibili",
+    "artist": "Franco126",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731ca662be5e898820c3baed34",
+    "spotifyUrl": "https://open.spotify.com/album/5Z4qQSYHPbYjlXS6wnEhXD",
+    "playedAt": "2026-12-20T02:45:07.297Z",
+    "tracks": [
+      {
+        "id": "16USKNLlLEXtS78m56594P",
+        "name": "Scacciapensieri",
+        "playedAt": "2026-12-20T02:45:07.297Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5QF6qF4rFdxpwpSoj8HANB",
+    "title": "strappami la pelle a morsi",
+    "artist": "centomilacarie",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27374a771d066ff948b4ced56ff",
+    "spotifyUrl": "https://open.spotify.com/album/5QF6qF4rFdxpwpSoj8HANB",
+    "playedAt": "2026-12-20T02:41:51.060Z",
+    "tracks": [
+      {
+        "id": "6q8se4AGDOyU6hsnDTpWE9",
+        "name": "strappami la pelle a morsi",
+        "playedAt": "2026-12-20T02:41:51.060Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5wByaEbAmxIlQCDdicFJry",
+    "title": "M\u0100Y\u0100",
+    "artist": "MACE",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ed46b10906511b1329ee66ab",
+    "spotifyUrl": "https://open.spotify.com/album/5wByaEbAmxIlQCDdicFJry",
+    "playedAt": "2026-12-20T02:39:31.440Z",
+    "tracks": [
+      {
+        "id": "7BUTAFBzyU8XlmWEHTN01J",
+        "name": "FUOCO DI PAGLIA \u098c (con Marco Mengoni, Frah Quintale, Gemitaiz)",
+        "playedAt": "2026-12-20T02:39:31.440Z"
+      },
+      {
+        "id": "67GlveEzJe2GEit7AhYNUH",
+        "name": "RUGGINE \u26ae (con Chiello, Coez)",
+        "playedAt": "2026-12-20T02:02:57.463Z"
+      }
+    ]
+  },
+  {
+    "albumId": "77hvvsN4phjkEPKpsfmaua",
+    "title": "MDMA",
+    "artist": "Giuse The Lizia",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a6ffeec4182984f2566b3031",
+    "spotifyUrl": "https://open.spotify.com/album/77hvvsN4phjkEPKpsfmaua",
+    "playedAt": "2026-12-20T02:35:41.411Z",
+    "tracks": [
+      {
+        "id": "1UvPyyMPgzS9tZKTYJ1TJt",
+        "name": "Vorrei essere un po\u2019 pi\u00f9 alto",
+        "playedAt": "2026-12-20T02:35:41.411Z"
+      }
+    ]
+  },
+  {
+    "albumId": "04v8KIBvsyz6OTvSSrBhkI",
+    "title": "SINCERO!",
+    "artist": "Rare\u0219",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a934941a7276c5b72375b88e",
+    "spotifyUrl": "https://open.spotify.com/album/04v8KIBvsyz6OTvSSrBhkI",
+    "playedAt": "2026-12-20T02:32:27.082Z",
+    "tracks": [
+      {
+        "id": "09S5y69XOx3mex3xgb8Aj1",
+        "name": "Quando ci sei",
+        "playedAt": "2026-12-20T02:32:27.082Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5zatWqIoVTwT3HzHvf1olD",
+    "title": "SANGHA",
+    "artist": "MACE",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
+    "spotifyUrl": "https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD",
+    "playedAt": "2026-12-20T02:28:39.386Z",
+    "tracks": [
+      {
+        "id": "6DkGeTHNIpVr59pgL2f4aU",
+        "name": "Splendida follia \u0f5a\u0f7a (con centomilacarie e Gianna Nannini)",
+        "playedAt": "2026-12-20T02:28:39.386Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2nbjV1C5kjFsPQ7LThEaRi",
+    "title": "Belvedere",
+    "artist": "Galeffi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733316884e3878a12d182c2b0b",
+    "spotifyUrl": "https://open.spotify.com/album/2nbjV1C5kjFsPQ7LThEaRi",
+    "playedAt": "2026-12-20T02:22:27.884Z",
+    "tracks": [
+      {
+        "id": "4pPSNK15hwVOXSoXgvzoJ7",
+        "name": "Cinema Fantasia",
+        "playedAt": "2026-12-20T02:22:27.884Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2vJDycXrYXtGIpwV6DeCx0",
+    "title": "Multisala",
+    "artist": "Franco126",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731654abae086466e12fe944d9",
+    "spotifyUrl": "https://open.spotify.com/album/2vJDycXrYXtGIpwV6DeCx0",
+    "playedAt": "2026-12-20T02:18:45.302Z",
+    "tracks": [
+      {
+        "id": "2oCVP9C4zHngjyP1Js0HnC",
+        "name": "Blue Jeans (feat. Calcutta)",
+        "playedAt": "2026-12-20T02:18:45.302Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1l4PFzwgqb3ocYxI3tWjuS",
+    "title": "Gommapiuma",
+    "artist": "Giorgio Poi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730df0a7a6ecbc29fa2edbc1c6",
+    "spotifyUrl": "https://open.spotify.com/album/1l4PFzwgqb3ocYxI3tWjuS",
+    "playedAt": "2026-12-20T02:14:44.807Z",
+    "tracks": [
+      {
+        "id": "43v8t5thnlDpfxYg4ct5y9",
+        "name": "Rococ\u00f2",
+        "playedAt": "2026-12-20T02:14:44.807Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3qk1mPPXO5z9jMiVt3ppVa",
+    "title": "Punk",
+    "artist": "Gazzelle",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732a5ff7f928cee4ee1aab7649",
+    "spotifyUrl": "https://open.spotify.com/album/3qk1mPPXO5z9jMiVt3ppVa",
+    "playedAt": "2026-12-20T02:10:51.051Z",
+    "tracks": [
+      {
+        "id": "7yJyUf1R5TrJa9UPQhaXhm",
+        "name": "Tutta la vita",
+        "playedAt": "2026-12-20T02:10:51.051Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7cHvY650WYCDZ6b50fVfkZ",
+    "title": "Hai fatto bene",
+    "artist": "Olly, Juli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736eb690a8df60d1ec30ddbbed",
+    "spotifyUrl": "https://open.spotify.com/album/7cHvY650WYCDZ6b50fVfkZ",
+    "playedAt": "2026-12-20T02:05:49.366Z",
+    "tracks": [
+      {
+        "id": "5uEeJu15hq1Z7llRJeHPg3",
+        "name": "Hai fatto bene",
+        "playedAt": "2026-12-20T02:05:49.366Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5FQ4sOGqRWUA5wO20AwPcO",
+    "title": "BUBBA",
+    "artist": "KAYTRANADA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732b9aca3204e667980ce6a939",
+    "spotifyUrl": "https://open.spotify.com/album/5FQ4sOGqRWUA5wO20AwPcO",
+    "playedAt": "2026-12-20T01:52:59.294Z",
+    "tracks": [
+      {
+        "id": "4O9t8Qq941SAzdGlex4noA",
+        "name": "What You Need (feat. Charlotte Day Wilson)",
+        "playedAt": "2026-12-20T01:52:59.294Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3na24PKpM5Bh0xwvIcpPms",
+    "title": "Ordinary Drugs",
+    "artist": "Folamour",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273891391ef7b7a14c7d938a788",
+    "spotifyUrl": "https://open.spotify.com/album/3na24PKpM5Bh0xwvIcpPms",
+    "playedAt": "2026-12-20T01:49:55.039Z",
+    "tracks": [
+      {
+        "id": "5kAwEqCAJ4yHdHmlAMSczs",
+        "name": "These Are Just Places To Me Now",
+        "playedAt": "2026-12-20T01:49:55.039Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2pkAHzyNNZND9XeVSSPvFd",
+    "title": "Back in the Days",
+    "artist": "Coeo",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737d10f211b0aa1707d4b4d3b8",
+    "spotifyUrl": "https://open.spotify.com/album/2pkAHzyNNZND9XeVSSPvFd",
+    "playedAt": "2026-12-20T01:42:52.845Z",
+    "tracks": [
+      {
+        "id": "7dfnhWFCXP3tOuZdQ4HGjl",
+        "name": "Back in the Days",
+        "playedAt": "2026-12-20T01:42:52.845Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3MwsQeYg8tCGUlcO08tLBx",
+    "title": "Haky\u014d No Kiki",
+    "artist": "Tim Lucent, Kristos, Mona Matsuoka",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737489cdc557d090920a25282b",
+    "spotifyUrl": "https://open.spotify.com/album/3MwsQeYg8tCGUlcO08tLBx",
+    "playedAt": "2026-12-20T01:37:11.655Z",
+    "tracks": [
+      {
+        "id": "2Gg65wMMLXITck0FHQ6D7h",
+        "name": "Haky\u014d No Kiki",
+        "playedAt": "2026-12-20T01:37:11.655Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1221WGmWD1oF62vZtMScdk",
+    "title": "I Go",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273aeb6f94505f5f356d2b0ff41",
+    "spotifyUrl": "https://open.spotify.com/album/1221WGmWD1oF62vZtMScdk",
+    "playedAt": "2026-12-20T01:32:35.123Z",
+    "tracks": [
+      {
+        "id": "2Vkn1pUamUEfJ9GHul3RJr",
+        "name": "I Go",
+        "playedAt": "2026-12-20T01:32:35.123Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1roLEv2utEsKhcuKA6DnGc",
+    "title": "Han Jan",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736dc2a20e49bcadbd9f1349b0",
+    "spotifyUrl": "https://open.spotify.com/album/1roLEv2utEsKhcuKA6DnGc",
+    "playedAt": "2026-12-20T01:26:36.003Z",
+    "tracks": [
+      {
+        "id": "7Fx0ke7tQFhCd7CFDJKKE2",
+        "name": "Han Jan",
+        "playedAt": "2026-12-20T01:26:36.003Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7D2NdGvBHIavgLhmcwhluK",
+    "title": "Yeezus",
+    "artist": "Kanye West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
+    "spotifyUrl": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK",
+    "playedAt": "2026-12-20T00:12:14.891Z",
+    "tracks": [
+      {
+        "id": "0HMCdlOPJkAGlB0MlSWIcO",
+        "name": "I Am A God",
+        "playedAt": "2026-12-20T00:12:14.891Z"
+      },
+      {
+        "id": "722tgOgdIbNe3BEyLnejw4",
+        "name": "Black Skinhead",
+        "playedAt": "2026-12-20T00:11:28.355Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1INx6mjNZWkkaAl8d43uEl",
+    "title": "Corochinato",
+    "artist": "Ex-Otago",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738a549012931580bbeb20e11c",
+    "spotifyUrl": "https://open.spotify.com/album/1INx6mjNZWkkaAl8d43uEl",
+    "playedAt": "2026-12-20T00:07:52.284Z",
+    "tracks": [
+      {
+        "id": "31eyOmUyhWmDAevi6Wd24S",
+        "name": "Le Macchine Che Passano",
+        "playedAt": "2026-12-20T00:07:52.284Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4o8ZyBzwPxPVc2bqNG5Xfe",
+    "title": "Soy el Mismo",
+    "artist": "Prince Royce",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731a9d42dbbfa5a0b440654321",
+    "spotifyUrl": "https://open.spotify.com/album/4o8ZyBzwPxPVc2bqNG5Xfe",
+    "playedAt": "2026-12-20T00:03:09.117Z",
+    "tracks": [
+      {
+        "id": "6cJLfIqwh0tCKRjYM3WpZ5",
+        "name": "Darte un Beso",
+        "playedAt": "2026-12-20T00:03:09.117Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2ABh9W1UkXpNfCHkvrs2hB",
+    "title": "Monete e bottoni",
+    "artist": "centomilacarie",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b2641225c7a5f9809ca2e311",
+    "spotifyUrl": "https://open.spotify.com/album/2ABh9W1UkXpNfCHkvrs2hB",
+    "playedAt": "2026-12-19T23:58:23.688Z",
+    "tracks": [
+      {
+        "id": "3MVod6kqB2E2VU1xrK9Hyj",
+        "name": "Monete e bottoni",
+        "playedAt": "2026-12-19T23:58:23.688Z"
+      }
+    ]
+  },
+  {
     "albumId": "1Y0HxgNM9X6RiMEA2d3dzG",
     "title": "Natura Viva",
     "artist": "Eugenio In Via Di Gioia",
