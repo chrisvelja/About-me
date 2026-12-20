@@ -1,5 +1,705 @@
 [
   {
+    "albumId": "1nUcm1FiMWkZ2u2xT3FvoD",
+    "title": "il dolce ricordo della nostra disperata giovent\u00f9",
+    "artist": "faccianuvola",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739ffaee98c4eaf0f3838ad887",
+    "spotifyUrl": "https://open.spotify.com/album/1nUcm1FiMWkZ2u2xT3FvoD",
+    "playedAt": "2026-12-20T16:43:20.772Z",
+    "tracks": [
+      {
+        "id": "7dq6sXm3Xz0gc5ZOYTvZ3e",
+        "name": "un'ora come prima",
+        "playedAt": "2026-12-20T16:43:20.772Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5wByaEbAmxIlQCDdicFJry",
+    "title": "M\u0100Y\u0100",
+    "artist": "MACE",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ed46b10906511b1329ee66ab",
+    "spotifyUrl": "https://open.spotify.com/album/5wByaEbAmxIlQCDdicFJry",
+    "playedAt": "2026-12-20T16:34:21.722Z",
+    "tracks": [
+      {
+        "id": "49Z7NyXeCgUTPRFJaUkoVG",
+        "name": "NON MI RICONOSCO \u2260 (con centomilacarie, Salmo)",
+        "playedAt": "2026-12-20T16:34:21.722Z"
+      },
+      {
+        "id": "7BUTAFBzyU8XlmWEHTN01J",
+        "name": "FUOCO DI PAGLIA \u098c (con Marco Mengoni, Frah Quintale, Gemitaiz)",
+        "playedAt": "2026-12-20T02:39:31.440Z"
+      },
+      {
+        "id": "67GlveEzJe2GEit7AhYNUH",
+        "name": "RUGGINE \u26ae (con Chiello, Coez)",
+        "playedAt": "2026-12-20T02:02:57.463Z"
+      }
+    ]
+  },
+  {
+    "albumId": "04v8KIBvsyz6OTvSSrBhkI",
+    "title": "SINCERO!",
+    "artist": "Rare\u0219",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a934941a7276c5b72375b88e",
+    "spotifyUrl": "https://open.spotify.com/album/04v8KIBvsyz6OTvSSrBhkI",
+    "playedAt": "2026-12-20T16:30:44.883Z",
+    "tracks": [
+      {
+        "id": "0SEjhKmTW1xx7WuEpVtmcL",
+        "name": "Credi",
+        "playedAt": "2026-12-20T16:30:44.883Z"
+      },
+      {
+        "id": "09S5y69XOx3mex3xgb8Aj1",
+        "name": "Quando ci sei",
+        "playedAt": "2026-12-20T02:32:27.082Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5zatWqIoVTwT3HzHvf1olD",
+    "title": "SANGHA",
+    "artist": "MACE",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
+    "spotifyUrl": "https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD",
+    "playedAt": "2026-12-20T15:45:14.637Z",
+    "tracks": [
+      {
+        "id": "6DkGeTHNIpVr59pgL2f4aU",
+        "name": "Splendida follia \u0f5a\u0f7a (con centomilacarie e Gianna Nannini)",
+        "playedAt": "2026-12-20T15:45:14.637Z"
+      }
+    ]
+  },
+  {
+    "albumId": "06bEzCN3GmgK2lnFi83sh6",
+    "title": "felice s\u00ec, ma tutto sbagliato",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739d8669c5b6ae576b70508e1f",
+    "spotifyUrl": "https://open.spotify.com/album/06bEzCN3GmgK2lnFi83sh6",
+    "playedAt": "2026-12-20T15:40:36.812Z",
+    "tracks": [
+      {
+        "id": "3s9jsgkrXddPEdTv1C7Tcg",
+        "name": "Giornate perse",
+        "playedAt": "2026-12-20T15:40:36.812Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6Fr2rQkZ383FcMqFyT7yPr",
+    "title": "Purpose (Deluxe)",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f46b9d202509a8f7384b90de",
+    "spotifyUrl": "https://open.spotify.com/album/6Fr2rQkZ383FcMqFyT7yPr",
+    "playedAt": "2026-12-20T15:28:33.692Z",
+    "tracks": [
+      {
+        "id": "09CtPGIpYB4BrO8qb1RGsF",
+        "name": "Sorry",
+        "playedAt": "2026-12-20T15:28:33.692Z"
+      }
+    ]
+  },
+  {
+    "albumId": "63MKT9hwmiMFFdFp5SdB1p",
+    "title": "Under The Mistletoe (Deluxe Edition)",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
+    "spotifyUrl": "https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p",
+    "playedAt": "2026-12-20T15:23:52.183Z",
+    "tracks": [
+      {
+        "id": "7xapw9Oy21WpfEcib2ErSA",
+        "name": "Mistletoe",
+        "playedAt": "2026-12-20T15:23:52.183Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5cxMa6oLINJzmZ8lF7wWQN",
+    "title": "Believe",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f1d02a6cec967f8b6b78f76e",
+    "spotifyUrl": "https://open.spotify.com/album/5cxMa6oLINJzmZ8lF7wWQN",
+    "playedAt": "2026-12-20T15:20:48.708Z",
+    "tracks": [
+      {
+        "id": "6QFCMUUq1T2Vf5sFUXcuQ7",
+        "name": "Beauty And A Beat",
+        "playedAt": "2026-12-20T15:20:48.708Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4fFQ7GjtFMfBs31YZbowFU",
+    "title": "Merry Christmas Darling - Spotify Singles Holiday",
+    "artist": "NIKI",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273159acc77a33564ac05a611df",
+    "spotifyUrl": "https://open.spotify.com/album/4fFQ7GjtFMfBs31YZbowFU",
+    "playedAt": "2026-12-20T15:12:22.127Z",
+    "tracks": [
+      {
+        "id": "4ukTFyAEnLtqAYC1uw57aD",
+        "name": "Merry Christmas Darling - Spotify Singles Holiday",
+        "playedAt": "2026-12-20T15:12:22.127Z"
+      }
+    ]
+  },
+  {
+    "albumId": "67vlDQxXPo2JKnZ5e6tHKY",
+    "title": "A Legendary Christmas",
+    "artist": "John Legend",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730e9f1f0031a5d063bd4325eb",
+    "spotifyUrl": "https://open.spotify.com/album/67vlDQxXPo2JKnZ5e6tHKY",
+    "playedAt": "2026-12-20T15:09:43.739Z",
+    "tracks": [
+      {
+        "id": "13XMz3rpVYITzjFIsSYlZ1",
+        "name": "What Christmas Means to Me (feat. Stevie Wonder)",
+        "playedAt": "2026-12-20T15:09:43.739Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6QNuH4X7k9Fxsk3lRLOaiT",
+    "title": "Christmas Eve and Other Stories",
+    "artist": "Trans-Siberian Orchestra",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733bda6f88e47e64a148c544e1",
+    "spotifyUrl": "https://open.spotify.com/album/6QNuH4X7k9Fxsk3lRLOaiT",
+    "playedAt": "2026-12-20T15:07:02.998Z",
+    "tracks": [
+      {
+        "id": "3sBnSBnzpEYKpJYGsAIbup",
+        "name": "Christmas Eve / Sarajevo 12/24 - Instrumental",
+        "playedAt": "2026-12-20T15:07:02.998Z"
+      }
+    ]
+  },
+  {
+    "albumId": "731OHLbeYVneMjOIi14aPU",
+    "title": "Holiday Road - Spotify Singles Holiday",
+    "artist": "Kesha",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b173aca06ecb8cb2137c50e5",
+    "spotifyUrl": "https://open.spotify.com/album/731OHLbeYVneMjOIi14aPU",
+    "playedAt": "2026-12-20T15:03:37.136Z",
+    "tracks": [
+      {
+        "id": "6hZvOA9oBZZM812GNDLjEb",
+        "name": "Holiday Road - Spotify Singles Holiday",
+        "playedAt": "2026-12-20T15:03:37.136Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6UuaXwIIaIaNSGrpPE1vFt",
+    "title": "Christmas (Deluxe 10th Anniversary Edition)",
+    "artist": "Michael Bubl\u00e9",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b0e67635ab4a1bc52847cfc2",
+    "spotifyUrl": "https://open.spotify.com/album/6UuaXwIIaIaNSGrpPE1vFt",
+    "playedAt": "2026-12-20T15:01:31.435Z",
+    "tracks": [
+      {
+        "id": "3it2BvJfyhPEWF3kD2TZJ1",
+        "name": "It's Beginning to Look a Lot like Christmas",
+        "playedAt": "2026-12-20T15:01:31.435Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3My4DXwRjAS5HXontsJx1A",
+    "title": "Bing Crosby - Christmas Classics",
+    "artist": "Bing Crosby",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737459a0913548d00ff4455259",
+    "spotifyUrl": "https://open.spotify.com/album/3My4DXwRjAS5HXontsJx1A",
+    "playedAt": "2026-12-20T14:58:03.732Z",
+    "tracks": [
+      {
+        "id": "5aDoUmxBsbdpS16alksb5Z",
+        "name": "Do You Hear What I Hear? - Remastered 2006",
+        "playedAt": "2026-12-20T14:58:03.732Z"
+      }
+    ]
+  },
+  {
+    "albumId": "00rjYYXmDIrf2SlTBU2vCn",
+    "title": "It Feels Like Christmas (Spotify Singles Holiday)",
+    "artist": "Fall Out Boy",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27384c9304d82e5bf785f9380cc",
+    "spotifyUrl": "https://open.spotify.com/album/00rjYYXmDIrf2SlTBU2vCn",
+    "playedAt": "2026-12-20T14:55:17.599Z",
+    "tracks": [
+      {
+        "id": "34sUWOEjFKrj8Rzk1HHicq",
+        "name": "It Feels Like Christmas (Spotify Singles Holiday)",
+        "playedAt": "2026-12-20T14:55:17.599Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7t09nW9EJhj2oaOH8QbHxV",
+    "title": "Have Yourself a Merry Little Christmas - Spotify Singles Holiday",
+    "artist": "Lykke Li",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736394ddacec82b0d36f246029",
+    "spotifyUrl": "https://open.spotify.com/album/7t09nW9EJhj2oaOH8QbHxV",
+    "playedAt": "2026-12-20T14:53:02.315Z",
+    "tracks": [
+      {
+        "id": "6liolbDYbru5D2WdNOWpoQ",
+        "name": "Have Yourself a Merry Little Christmas - Spotify Singles Holiday",
+        "playedAt": "2026-12-20T14:53:02.315Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5IxObv8TvRsYE6DGKnbrXn",
+    "title": "Cozy Little Christmas",
+    "artist": "Katy Perry",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b24ac6c9632013d83ee90876",
+    "spotifyUrl": "https://open.spotify.com/album/5IxObv8TvRsYE6DGKnbrXn",
+    "playedAt": "2026-12-20T14:49:45.909Z",
+    "tracks": [
+      {
+        "id": "02FaKXXL7KUtRc7K0k54tL",
+        "name": "Cozy Little Christmas",
+        "playedAt": "2026-12-20T14:49:45.909Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4dEwGrcucC4SyfXviDQSlf",
+    "title": "2000 Miles - Spotify Singles Holiday",
+    "artist": "Freya Skye",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273bab88a76034cd962ac206c68",
+    "spotifyUrl": "https://open.spotify.com/album/4dEwGrcucC4SyfXviDQSlf",
+    "playedAt": "2026-12-20T14:46:42.904Z",
+    "tracks": [
+      {
+        "id": "1HftwnsmpwF97Q3hnbyYWg",
+        "name": "2000 Miles - Spotify Singles Holiday",
+        "playedAt": "2026-12-20T14:46:42.904Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5u5AXYtYIxnIs4S7K3xHAN",
+    "title": "Goodbye Yellow Brick Road (40th Anniversary Celebration / Super Deluxe)",
+    "artist": "Elton John",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734d005d6881d80313c1127580",
+    "spotifyUrl": "https://open.spotify.com/album/5u5AXYtYIxnIs4S7K3xHAN",
+    "playedAt": "2026-12-20T14:43:13.512Z",
+    "tracks": [
+      {
+        "id": "6sBWmE23q6xQHlnEZ8jYPT",
+        "name": "Step Into Christmas - Remastered 1995",
+        "playedAt": "2026-12-20T14:43:13.512Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6zk4RKl6JFlgLCV4Z7DQ7N",
+    "title": "Elvis' Christmas Album",
+    "artist": "Elvis Presley",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a2a6d54759001ebdfe9a37a1",
+    "spotifyUrl": "https://open.spotify.com/album/6zk4RKl6JFlgLCV4Z7DQ7N",
+    "playedAt": "2026-12-20T14:38:40.551Z",
+    "tracks": [
+      {
+        "id": "3QiAAp20rPC3dcAtKtMaqQ",
+        "name": "Blue Christmas",
+        "playedAt": "2026-12-20T14:38:40.551Z"
+      }
+    ]
+  },
+  {
+    "albumId": "42KK3F8HTm1dyv5iFsCXdw",
+    "title": "White Christmas",
+    "artist": "Bing Crosby",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738004cd6b343732b0e1e666f5",
+    "spotifyUrl": "https://open.spotify.com/album/42KK3F8HTm1dyv5iFsCXdw",
+    "playedAt": "2026-12-20T14:36:29.855Z",
+    "tracks": [
+      {
+        "id": "3XsaSIPWvM61RIFfeb0BBR",
+        "name": "White Christmas - 1947 Version",
+        "playedAt": "2026-12-20T14:36:29.855Z"
+      },
+      {
+        "id": "04vLj9QUXoKdRlsp3gkURo",
+        "name": "Mele Kalikimaka (Merry Christmas)",
+        "playedAt": "2026-12-20T14:10:29.294Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6SEtGOi92yZM5TyAGlXlpZ",
+    "title": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
+    "artist": "Bruce Springsteen",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736a68798b2ac41fde44823eb5",
+    "spotifyUrl": "https://open.spotify.com/album/6SEtGOi92yZM5TyAGlXlpZ",
+    "playedAt": "2026-12-20T14:33:25.706Z",
+    "tracks": [
+      {
+        "id": "6s2wpWPFPAgKg2LXxi1Oee",
+        "name": "Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",
+        "playedAt": "2026-12-20T14:33:25.706Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2vcGYJcPfXUmCdcXXqqukg",
+    "title": "Everyday Is Christmas (Deluxe Edition)",
+    "artist": "Sia",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a75e532b61dac3ddafd022ef",
+    "spotifyUrl": "https://open.spotify.com/album/2vcGYJcPfXUmCdcXXqqukg",
+    "playedAt": "2026-12-20T14:28:57.603Z",
+    "tracks": [
+      {
+        "id": "7uoFMmxln0GPXQ0AcCBXRq",
+        "name": "Snowman",
+        "playedAt": "2026-12-20T14:28:57.603Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4lculT3R9mxFqdmXOCLuY7",
+    "title": "Greatest Christmas Songs",
+    "artist": "Perry Como",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d5f598be32d3027b9578ecd6",
+    "spotifyUrl": "https://open.spotify.com/album/4lculT3R9mxFqdmXOCLuY7",
+    "playedAt": "2026-12-20T14:26:11.202Z",
+    "tracks": [
+      {
+        "id": "2pXpURmn6zC5ZYDMms6fwa",
+        "name": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
+        "playedAt": "2026-12-20T14:26:11.202Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5nQhqsmAirtZqHID6tkcnh",
+    "title": "Home For Christmas",
+    "artist": "*NSYNC",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f31d7d1d7bb1e68c793c7449",
+    "spotifyUrl": "https://open.spotify.com/album/5nQhqsmAirtZqHID6tkcnh",
+    "playedAt": "2026-12-20T14:23:34.801Z",
+    "tracks": [
+      {
+        "id": "15coTBAzEN1bOeipoNDZAR",
+        "name": "Merry Christmas, Happy Holidays",
+        "playedAt": "2026-12-20T14:23:34.801Z"
+      }
+    ]
+  },
+  {
+    "albumId": "27MNgBEnLCKoafz1g2Zu97",
+    "title": "Santa Tell Me",
+    "artist": "Ariana Grande",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a1db745e63940bc06985dea5",
+    "spotifyUrl": "https://open.spotify.com/album/27MNgBEnLCKoafz1g2Zu97",
+    "playedAt": "2026-12-20T14:19:18.998Z",
+    "tracks": [
+      {
+        "id": "0lizgQ7Qw35od7CYaoMBZb",
+        "name": "Santa Tell Me",
+        "playedAt": "2026-12-20T14:19:18.998Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6vBGI5522jvPi0ZZuGQNp4",
+    "title": "The Christmas Song (Expanded Edition)",
+    "artist": "Nat King Cole",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27330dc6027fd140c7ba68e900c",
+    "spotifyUrl": "https://open.spotify.com/album/6vBGI5522jvPi0ZZuGQNp4",
+    "playedAt": "2026-12-20T14:15:54.392Z",
+    "tracks": [
+      {
+        "id": "0rHToGels2lt8Y0mCYoF90",
+        "name": "Deck The Hall",
+        "playedAt": "2026-12-20T14:15:54.392Z"
+      },
+      {
+        "id": "4PS1e8f2LvuTFgUs1Cn3ON",
+        "name": "The Christmas Song (Merry Christmas To You)",
+        "playedAt": "2026-12-20T13:35:01.778Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3Hocp9QorapDRHSyZ1AOVL",
+    "title": "My Only Wish (This Year)",
+    "artist": "Britney Spears",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27316ed688a08ecd351560f4566",
+    "spotifyUrl": "https://open.spotify.com/album/3Hocp9QorapDRHSyZ1AOVL",
+    "playedAt": "2026-12-20T14:14:45.093Z",
+    "tracks": [
+      {
+        "id": "0YWUHZPJVg4iujddsJDwhM",
+        "name": "My Only Wish (This Year)",
+        "playedAt": "2026-12-20T14:14:45.093Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6oBl2LRITtZjDTPBYCnuWK",
+    "title": "O Come All Ye Faithful (Spotify Singles Holiday)",
+    "artist": "Jordan Davis",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731bf29653a5e676554463d8cc",
+    "spotifyUrl": "https://open.spotify.com/album/6oBl2LRITtZjDTPBYCnuWK",
+    "playedAt": "2026-12-20T14:07:33.488Z",
+    "tracks": [
+      {
+        "id": "6iO6ZLKaJF13fuF5HUFSEM",
+        "name": "O Come All Ye Faithful - Spotify Singles Holiday",
+        "playedAt": "2026-12-20T14:07:33.488Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3BPDSjoJlho8oiUPUNrShM",
+    "title": "Rudolph The Red Nosed Reindeer And Other Christmas Classics",
+    "artist": "Gene Autry",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27361b80b3738446f5eedc3610d",
+    "spotifyUrl": "https://open.spotify.com/album/3BPDSjoJlho8oiUPUNrShM",
+    "playedAt": "2026-12-20T14:04:27.666Z",
+    "tracks": [
+      {
+        "id": "25leEEaz1gIpp7o21Fqyjo",
+        "name": "Here Comes Santa Claus (Right Down Santa Claus Lane) - 1947 Version",
+        "playedAt": "2026-12-20T14:04:27.666Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3S9t2MD1HLBshrczST9ULW",
+    "title": "A's, B's And Rarities",
+    "artist": "Mud",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27379fb80e5cd7fbc8be0f08b9a",
+    "spotifyUrl": "https://open.spotify.com/album/3S9t2MD1HLBshrczST9ULW",
+    "playedAt": "2026-12-20T14:01:53.407Z",
+    "tracks": [
+      {
+        "id": "5DMItYJluCFc7YtFdP4aXo",
+        "name": "Lonely This Christmas",
+        "playedAt": "2026-12-20T14:01:53.407Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5I48ENiZiaZZSOpec6PdS5",
+    "title": "A Winter Romance",
+    "artist": "Dean Martin",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736d88028a85c771f37374c8ea",
+    "spotifyUrl": "https://open.spotify.com/album/5I48ENiZiaZZSOpec6PdS5",
+    "playedAt": "2026-12-20T13:58:19.765Z",
+    "tracks": [
+      {
+        "id": "2uFaJJtFpPDc5Pa95XzTvg",
+        "name": "Let It Snow! Let It Snow! Let It Snow!",
+        "playedAt": "2026-12-20T13:58:19.765Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2kzkwgOFAtRsDsas5Hi0Qu",
+    "title": "A Christmas Gift For You From Phil Spector",
+    "artist": "Various Artists",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730899a5627109fbfd913f1727",
+    "spotifyUrl": "https://open.spotify.com/album/2kzkwgOFAtRsDsas5Hi0Qu",
+    "playedAt": "2026-12-20T13:56:22.066Z",
+    "tracks": [
+      {
+        "id": "5ASM6Qjiav2xPe7gRkQMsQ",
+        "name": "Sleigh Ride",
+        "playedAt": "2026-12-20T13:56:22.066Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3rDo7fQDUwJ6qmxwP5yQsY",
+    "title": "Home Alone (Original Motion Picture Soundtrack)",
+    "artist": "John Williams",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f497846e25233023ca7cb8b1",
+    "spotifyUrl": "https://open.spotify.com/album/3rDo7fQDUwJ6qmxwP5yQsY",
+    "playedAt": "2026-12-20T13:53:15.365Z",
+    "tracks": [
+      {
+        "id": "4tHqQMWSqmL6YjXwsqthDI",
+        "name": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+        "playedAt": "2026-12-20T13:53:15.365Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4HRXnpdnLJGTkHSRk4roEs",
+    "title": "Christmas, With Love",
+    "artist": "Leona Lewis",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b9eeb2705c983089c2412a80",
+    "spotifyUrl": "https://open.spotify.com/album/4HRXnpdnLJGTkHSRk4roEs",
+    "playedAt": "2026-12-20T13:48:46.170Z",
+    "tracks": [
+      {
+        "id": "78pn8k7RogKo2oxl0DyX6d",
+        "name": "One More Sleep",
+        "playedAt": "2026-12-20T13:48:46.170Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2Mb2HvX9H2J98qOvZGdsFf",
+    "title": "A Very Trainor Christmas",
+    "artist": "Meghan Trainor",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273de0ced4daafb33f41d1e316d",
+    "spotifyUrl": "https://open.spotify.com/album/2Mb2HvX9H2J98qOvZGdsFf",
+    "playedAt": "2026-12-20T13:44:46.066Z",
+    "tracks": [
+      {
+        "id": "0YupMLYOYz6lZDbN3kRt7A",
+        "name": "I'll Be Home",
+        "playedAt": "2026-12-20T13:44:46.066Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4E8tfxh5YBsHLtTHA1tMTv",
+    "title": "The Definite Best",
+    "artist": "Jos\u00e9 Feliciano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273bf203d76f2bea51656862edd",
+    "spotifyUrl": "https://open.spotify.com/album/4E8tfxh5YBsHLtTHA1tMTv",
+    "playedAt": "2026-12-20T13:41:05.798Z",
+    "tracks": [
+      {
+        "id": "7taXf5odg9xCAZERYfyOkS",
+        "name": "Feliz Navidad",
+        "playedAt": "2026-12-20T13:41:05.798Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7CtbtLDxCIS5bhtVCHTSvL",
+    "title": "O Holy Night - Spotify Singles Holiday",
+    "artist": "Ravyn Lenae",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27347580ce5990f7594ce767145",
+    "spotifyUrl": "https://open.spotify.com/album/7CtbtLDxCIS5bhtVCHTSvL",
+    "playedAt": "2026-12-20T13:38:02.963Z",
+    "tracks": [
+      {
+        "id": "7L3OGWgJMQdXSbY3zgUt1Q",
+        "name": "O Holy Night - Spotify Singles Holiday",
+        "playedAt": "2026-12-20T13:38:02.963Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4dcJHxlOJwtyypL7sx1qch",
+    "title": "The Andy Williams Christmas Album",
+    "artist": "Andy Williams",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273bc5b8079eaec602335cc6e5d",
+    "spotifyUrl": "https://open.spotify.com/album/4dcJHxlOJwtyypL7sx1qch",
+    "playedAt": "2026-12-20T13:31:49.083Z",
+    "tracks": [
+      {
+        "id": "5hslUAKq9I9CG2bAulFkHN",
+        "name": "It's the Most Wonderful Time of the Year",
+        "playedAt": "2026-12-20T13:31:49.083Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0ny6mZMBrYSO0s8HAKbcVq",
+    "title": "A Jolly Christmas From Frank Sinatra",
+    "artist": "Frank Sinatra",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27394fd2e614d0862bdd2592594",
+    "spotifyUrl": "https://open.spotify.com/album/0ny6mZMBrYSO0s8HAKbcVq",
+    "playedAt": "2026-12-20T13:29:16.082Z",
+    "tracks": [
+      {
+        "id": "2FPfeYlrbSBR8PwCU0zaqq",
+        "name": "Have Yourself A Merry Little Christmas - Remastered 1999",
+        "playedAt": "2026-12-20T13:29:16.082Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3AAxdMZmzwyUyzoTO1iKiV",
+    "title": "The Works (Deluxe Edition)",
+    "artist": "Queen",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273975560eaf8d7e9addc85f30d",
+    "spotifyUrl": "https://open.spotify.com/album/3AAxdMZmzwyUyzoTO1iKiV",
+    "playedAt": "2026-12-20T13:25:48.985Z",
+    "tracks": [
+      {
+        "id": "2AEjZQblAZwdbcYA1qiexM",
+        "name": "Thank God It's Christmas",
+        "playedAt": "2026-12-20T13:25:48.985Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0t70lpfTyHEv0uuq21fhdZ",
+    "title": "Wrapped In Red",
+    "artist": "Kelly Clarkson",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c87992b7588879f66d192905",
+    "spotifyUrl": "https://open.spotify.com/album/0t70lpfTyHEv0uuq21fhdZ",
+    "playedAt": "2026-12-20T13:21:26.126Z",
+    "tracks": [
+      {
+        "id": "3nAp4IvdMPPWEH9uuXFFV5",
+        "name": "Underneath the Tree",
+        "playedAt": "2026-12-20T13:21:26.126Z"
+      }
+    ]
+  },
+  {
+    "albumId": "48rypPDKdKiusMXKaYcEGV",
+    "title": "McCartney II (Special Edition)",
+    "artist": "Paul McCartney",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733cef016d13d82873d45af84a",
+    "spotifyUrl": "https://open.spotify.com/album/48rypPDKdKiusMXKaYcEGV",
+    "playedAt": "2026-12-20T13:17:35.947Z",
+    "tracks": [
+      {
+        "id": "1SV1fxF65n9NhRHp3KlBuu",
+        "name": "Wonderful Christmastime - Edited Version / Remastered 2011",
+        "playedAt": "2026-12-20T13:17:35.947Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2SOQX9qSOQhxc0PsI5LNnu",
+    "title": "Like It's Christmas",
+    "artist": "Jonas Brothers",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e393950ed26cf61970d1e798",
+    "spotifyUrl": "https://open.spotify.com/album/2SOQX9qSOQhxc0PsI5LNnu",
+    "playedAt": "2026-12-20T13:13:47.845Z",
+    "tracks": [
+      {
+        "id": "1OjmlSFuzYflWjSMTCyTJv",
+        "name": "Like It's Christmas",
+        "playedAt": "2026-12-20T13:13:47.845Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5opAMGIf8Hn7xIaTPdHFDv",
+    "title": "Tougher Than Leather (Expanded Edition)",
+    "artist": "Run\u2013D.M.C.",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27315cfde01c2c08b28edbb4b4f",
+    "spotifyUrl": "https://open.spotify.com/album/5opAMGIf8Hn7xIaTPdHFDv",
+    "playedAt": "2026-12-20T13:10:26.448Z",
+    "tracks": [
+      {
+        "id": "41onDks2UPbyjer5fMeUWf",
+        "name": "Christmas In Hollis",
+        "playedAt": "2026-12-20T13:10:26.448Z"
+      }
+    ]
+  },
+  {
     "albumId": "6CV9FxiVhhDnkazHLRXQMv",
     "title": "L'albero delle noci",
     "artist": "Brunori Sas",
@@ -180,26 +880,6 @@
     ]
   },
   {
-    "albumId": "5wByaEbAmxIlQCDdicFJry",
-    "title": "M\u0100Y\u0100",
-    "artist": "MACE",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ed46b10906511b1329ee66ab",
-    "spotifyUrl": "https://open.spotify.com/album/5wByaEbAmxIlQCDdicFJry",
-    "playedAt": "2026-12-20T02:39:31.440Z",
-    "tracks": [
-      {
-        "id": "7BUTAFBzyU8XlmWEHTN01J",
-        "name": "FUOCO DI PAGLIA \u098c (con Marco Mengoni, Frah Quintale, Gemitaiz)",
-        "playedAt": "2026-12-20T02:39:31.440Z"
-      },
-      {
-        "id": "67GlveEzJe2GEit7AhYNUH",
-        "name": "RUGGINE \u26ae (con Chiello, Coez)",
-        "playedAt": "2026-12-20T02:02:57.463Z"
-      }
-    ]
-  },
-  {
     "albumId": "77hvvsN4phjkEPKpsfmaua",
     "title": "MDMA",
     "artist": "Giuse The Lizia",
@@ -211,36 +891,6 @@
         "id": "1UvPyyMPgzS9tZKTYJ1TJt",
         "name": "Vorrei essere un po\u2019 pi\u00f9 alto",
         "playedAt": "2026-12-20T02:35:41.411Z"
-      }
-    ]
-  },
-  {
-    "albumId": "04v8KIBvsyz6OTvSSrBhkI",
-    "title": "SINCERO!",
-    "artist": "Rare\u0219",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a934941a7276c5b72375b88e",
-    "spotifyUrl": "https://open.spotify.com/album/04v8KIBvsyz6OTvSSrBhkI",
-    "playedAt": "2026-12-20T02:32:27.082Z",
-    "tracks": [
-      {
-        "id": "09S5y69XOx3mex3xgb8Aj1",
-        "name": "Quando ci sei",
-        "playedAt": "2026-12-20T02:32:27.082Z"
-      }
-    ]
-  },
-  {
-    "albumId": "5zatWqIoVTwT3HzHvf1olD",
-    "title": "SANGHA",
-    "artist": "MACE",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c83a00a622e6d3f74e6a7955",
-    "spotifyUrl": "https://open.spotify.com/album/5zatWqIoVTwT3HzHvf1olD",
-    "playedAt": "2026-12-20T02:28:39.386Z",
-    "tracks": [
-      {
-        "id": "6DkGeTHNIpVr59pgL2f4aU",
-        "name": "Splendida follia \u0f5a\u0f7a (con centomilacarie e Gianna Nannini)",
-        "playedAt": "2026-12-20T02:28:39.386Z"
       }
     ]
   },
@@ -13592,29 +14242,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273a958d093e94944dd0e7258b2",
     "spotifyUrl": "https://open.spotify.com/album/2KrREEyHxkdFGYAd1DmMdS",
     "playedAt": "2026-11-29T17:51:05.588Z"
-  },
-  {
-    "albumId": "537KlrTjt0nhZfi9Tr3U2N",
-    "title": "Natura Molta",
-    "artist": "Gio Evan",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c22e718ff61be5b01551334b",
-    "spotifyUrl": "https://open.spotify.com/album/537KlrTjt0nhZfi9Tr3U2N",
-    "playedAt": "2026-11-29T11:53:35.277Z"
-  },
-  {
-    "albumId": "6X1x82kppWZmDzlXXK3y3q",
-    "title": "Take Care (Deluxe)",
-    "artist": "Drake",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c7ea04a9b455e3f68ef82550",
-    "spotifyUrl": "https://open.spotify.com/album/6X1x82kppWZmDzlXXK3y3q",
-    "playedAt": "2026-11-29T11:49:32.217Z"
-  },
-  {
-    "albumId": "4BmvCSV4ZqsnyAcQQQnv0S",
-    "title": "Hustle Mixtape Vol. 2",
-    "artist": "Capo Plaza",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27361e1eb765192dae01672b56a",
-    "spotifyUrl": "https://open.spotify.com/album/4BmvCSV4ZqsnyAcQQQnv0S",
-    "playedAt": "2026-11-29T11:45:35.726Z"
   }
 ]
