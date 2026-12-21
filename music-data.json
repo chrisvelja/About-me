@@ -1,5 +1,285 @@
 [
   {
+    "albumId": "5tWuiIJk3gxKUzTAHGYW29",
+    "title": "Non Mi Va",
+    "artist": "Olly, Yanomi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e727fef33633c01c63d29255",
+    "spotifyUrl": "https://open.spotify.com/album/5tWuiIJk3gxKUzTAHGYW29",
+    "playedAt": "2026-12-21T00:17:40.967Z",
+    "tracks": [
+      {
+        "id": "4FQqHHQUwn3tesBfID71xu",
+        "name": "Non Mi Va",
+        "playedAt": "2026-12-21T00:17:40.967Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0OSjXWneXbkt2iIIUgLXgH",
+    "title": "Last of a Dying Breed",
+    "artist": "Joji",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738145c47ad5a3036b7640cadb",
+    "spotifyUrl": "https://open.spotify.com/album/0OSjXWneXbkt2iIIUgLXgH",
+    "playedAt": "2026-12-21T00:14:51.066Z",
+    "tracks": [
+      {
+        "id": "4oLz4biSLyPahL9UbfGWIl",
+        "name": "Last of a Dying Breed",
+        "playedAt": "2026-12-21T00:14:51.066Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2ClZ9xWAYg1BH8zkR96dJo",
+    "title": "USB",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
+    "spotifyUrl": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo",
+    "playedAt": "2026-12-21T00:12:20.656Z",
+    "tracks": [
+      {
+        "id": "2h8PCZRGBv7ayMVmWidpvd",
+        "name": "leavemealone",
+        "playedAt": "2026-12-21T00:12:20.656Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5PdqPLG4hUzuLAWUDFaZap",
+    "title": "Gira, il mondo gira",
+    "artist": "Olly, Juli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734743343cec324c534a99ca39",
+    "spotifyUrl": "https://open.spotify.com/album/5PdqPLG4hUzuLAWUDFaZap",
+    "playedAt": "2026-12-21T00:08:37.461Z",
+    "tracks": [
+      {
+        "id": "5pYy054Wcuj9CFdDIxZSVU",
+        "name": "Menomale che c'\u00e8 il mare",
+        "playedAt": "2026-12-21T00:08:37.461Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6ylFfzx32ICw4L1A7YWNLN",
+    "title": "OASIS",
+    "artist": "J Balvin, Bad Bunny",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734891d9b25d8919448388f3bb",
+    "spotifyUrl": "https://open.spotify.com/album/6ylFfzx32ICw4L1A7YWNLN",
+    "playedAt": "2026-12-21T00:05:43.061Z",
+    "tracks": [
+      {
+        "id": "0fea68AdmYNygeTGI4RC18",
+        "name": "LA CANCI\u00d3N",
+        "playedAt": "2026-12-21T00:05:43.061Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1f9vWKabhNPNQnHLleExSh",
+    "title": "It's Time",
+    "artist": "Michael Bubl\u00e9",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735f6f71ac6b66ad443d2452ff",
+    "spotifyUrl": "https://open.spotify.com/album/1f9vWKabhNPNQnHLleExSh",
+    "playedAt": "2026-12-21T00:01:39.960Z",
+    "tracks": [
+      {
+        "id": "1AM8QdDFZMq6SrrqUnuQ9P",
+        "name": "Feeling Good",
+        "playedAt": "2026-12-21T00:01:39.960Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3ZReOWYoIK3cKPIeWv7dBy",
+    "title": "Second Thoughts",
+    "artist": "L\u00f8vesick",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ce48bba0de9859c8c9bec00d",
+    "spotifyUrl": "https://open.spotify.com/album/3ZReOWYoIK3cKPIeWv7dBy",
+    "playedAt": "2026-12-20T23:57:42.136Z",
+    "tracks": [
+      {
+        "id": "6Ah3t2jw7LBv9EOWSNzq0e",
+        "name": "Second Thoughts",
+        "playedAt": "2026-12-20T23:57:42.136Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0asXGmwf95NCLkA5iETAbq",
+    "title": "Siempre Lo Mismo",
+    "artist": "\u00cd\u00f1igo Quintero",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27378506338ace845e8fd2c836b",
+    "spotifyUrl": "https://open.spotify.com/album/0asXGmwf95NCLkA5iETAbq",
+    "playedAt": "2026-12-20T23:55:00.654Z",
+    "tracks": [
+      {
+        "id": "0mmcVE9a4QJrgaAsyXdcuZ",
+        "name": "Siempre Lo Mismo",
+        "playedAt": "2026-12-20T23:55:00.654Z"
+      }
+    ]
+  },
+  {
+    "albumId": "748dZDqSZy6aPXKcI9H80u",
+    "title": "good kid, m.A.A.d city (Deluxe)",
+    "artist": "Kendrick Lamar",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27378de8b28de36a74afc0348b5",
+    "spotifyUrl": "https://open.spotify.com/album/748dZDqSZy6aPXKcI9H80u",
+    "playedAt": "2026-12-20T23:51:19.559Z",
+    "tracks": [
+      {
+        "id": "5h5tBFnbcVioFXiOixTn6E",
+        "name": "Bitch, Don\u2019t Kill My Vibe",
+        "playedAt": "2026-12-20T23:51:19.559Z"
+      }
+    ]
+  },
+  {
+    "albumId": "50cNEYjextcTe2rb4zgkNr",
+    "title": "No Hard Feelings (Original Motion Picture Soundtrack)",
+    "artist": "Mychael Danna, Jessica Rose Weiss",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a00f5a0dc7a6309cfc6b1764",
+    "spotifyUrl": "https://open.spotify.com/album/50cNEYjextcTe2rb4zgkNr",
+    "playedAt": "2026-12-20T23:46:08.267Z",
+    "tracks": [
+      {
+        "id": "2h3ajXsZsJyYm0PVXeauJ7",
+        "name": "Maneater (Live)",
+        "playedAt": "2026-12-20T23:46:08.267Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7D2NdGvBHIavgLhmcwhluK",
+    "title": "Yeezus",
+    "artist": "Kanye West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
+    "spotifyUrl": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK",
+    "playedAt": "2026-12-20T23:42:49.209Z",
+    "tracks": [
+      {
+        "id": "3sNVsP50132BTNlImLx70i",
+        "name": "Bound 2",
+        "playedAt": "2026-12-20T23:42:49.209Z"
+      },
+      {
+        "id": "0HMCdlOPJkAGlB0MlSWIcO",
+        "name": "I Am A God",
+        "playedAt": "2026-12-20T00:12:14.891Z"
+      },
+      {
+        "id": "722tgOgdIbNe3BEyLnejw4",
+        "name": "Black Skinhead",
+        "playedAt": "2026-12-20T00:11:28.355Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7ivbFszr1TbVadj89BIy1y",
+    "title": "NEVER ENOUGH",
+    "artist": "Daniel Caesar",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737c68face1dc58127f3a7b1cc",
+    "spotifyUrl": "https://open.spotify.com/album/7ivbFszr1TbVadj89BIy1y",
+    "playedAt": "2026-12-20T23:38:59.558Z",
+    "tracks": [
+      {
+        "id": "5XUuMp2i5ojqcDOSusChqL",
+        "name": "Ocho Rios",
+        "playedAt": "2026-12-20T23:38:59.558Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1JDlLoZugxdneiaTnGyaKr",
+    "title": "Let's Talk About Love",
+    "artist": "Modern Talking",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273aedd9728f5cc4b13ee49e061",
+    "spotifyUrl": "https://open.spotify.com/album/1JDlLoZugxdneiaTnGyaKr",
+    "playedAt": "2026-12-20T23:36:25.857Z",
+    "tracks": [
+      {
+        "id": "2aEuA8PSqLa17Y4hKPj5rr",
+        "name": "Cheri Cheri Lady",
+        "playedAt": "2026-12-20T23:36:25.857Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3dmu97DsoFpSptXPtJEzCJ",
+    "title": "you're a star",
+    "artist": "Fred again.., Amyl and The Sniffers",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b987c04d9111770fd3f3b6cd",
+    "spotifyUrl": "https://open.spotify.com/album/3dmu97DsoFpSptXPtJEzCJ",
+    "playedAt": "2026-12-20T23:32:39.058Z",
+    "tracks": [
+      {
+        "id": "017erFbOyCrdz0yburnVGZ",
+        "name": "you're a star",
+        "playedAt": "2026-12-20T23:32:39.058Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3MTpb0TKibwVHunlztnLhn",
+    "title": "Maledetti innamorati",
+    "artist": "Enrico Nigiotti",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732c60483884dd2d97834c9c45",
+    "spotifyUrl": "https://open.spotify.com/album/3MTpb0TKibwVHunlztnLhn",
+    "playedAt": "2026-12-20T23:28:59.360Z",
+    "tracks": [
+      {
+        "id": "34SFDPte4y11mPVZ9HPcG5",
+        "name": "L'amore \u00e8 / L'amore va",
+        "playedAt": "2026-12-20T23:28:59.360Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1KFWgQTw3EMTQebaaepVBI",
+    "title": "Clancy",
+    "artist": "Twenty One Pilots",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273cc94dd4730132ccfbd617bf9",
+    "spotifyUrl": "https://open.spotify.com/album/1KFWgQTw3EMTQebaaepVBI",
+    "playedAt": "2026-12-20T23:25:40.923Z",
+    "tracks": [
+      {
+        "id": "3sEufjE0ITaW5qhtnW3avv",
+        "name": "Vignette",
+        "playedAt": "2026-12-20T23:25:40.923Z"
+      }
+    ]
+  },
+  {
+    "albumId": "08TitNcJ3sa3KkUVlTrxgF",
+    "title": "Nectar",
+    "artist": "Joji",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273079a1cf9053e7066c6b51d95",
+    "spotifyUrl": "https://open.spotify.com/album/08TitNcJ3sa3KkUVlTrxgF",
+    "playedAt": "2026-12-20T23:22:18.260Z",
+    "tracks": [
+      {
+        "id": "1aPOdG8CANvafazpiy3lio",
+        "name": "Your Man",
+        "playedAt": "2026-12-20T23:22:18.260Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1JjGR7DtSA3aRpG99KbhxJ",
+    "title": "A Boy Named Goo",
+    "artist": "The Goo Goo Dolls",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737db048b350136b3116ad02d4",
+    "spotifyUrl": "https://open.spotify.com/album/1JjGR7DtSA3aRpG99KbhxJ",
+    "playedAt": "2026-12-20T23:19:33.965Z",
+    "tracks": [
+      {
+        "id": "1G8jae4jD8mwkXdodqHsBM",
+        "name": "Name",
+        "playedAt": "2026-12-20T23:19:33.965Z"
+      }
+    ]
+  },
+  {
     "albumId": "1wD2xMSjGRFSVX8zkFEuMo",
     "title": "Victory Lap",
     "artist": "Fred again.., Skepta, PlaqueBoyMax",
@@ -1111,26 +1391,6 @@
         "id": "7Fx0ke7tQFhCd7CFDJKKE2",
         "name": "Han Jan",
         "playedAt": "2026-12-20T01:26:36.003Z"
-      }
-    ]
-  },
-  {
-    "albumId": "7D2NdGvBHIavgLhmcwhluK",
-    "title": "Yeezus",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731dacfbc31cc873d132958af9",
-    "spotifyUrl": "https://open.spotify.com/album/7D2NdGvBHIavgLhmcwhluK",
-    "playedAt": "2026-12-20T00:12:14.891Z",
-    "tracks": [
-      {
-        "id": "0HMCdlOPJkAGlB0MlSWIcO",
-        "name": "I Am A God",
-        "playedAt": "2026-12-20T00:12:14.891Z"
-      },
-      {
-        "id": "722tgOgdIbNe3BEyLnejw4",
-        "name": "Black Skinhead",
-        "playedAt": "2026-12-20T00:11:28.355Z"
       }
     ]
   },
@@ -14105,85 +14365,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b273f5d3d858e6ba63f1fa663c27",
     "spotifyUrl": "https://open.spotify.com/album/1bvXIFMV1s28UNKEBl4ajM",
     "playedAt": "2026-11-30T07:14:26.854Z"
-  },
-  {
-    "albumId": "7ayBZIe1FHkNv0T5xFCX6F",
-    "title": "The Greatest Showman (Original Motion Picture Soundtrack)",
-    "artist": "Loren Allred",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273128057b40732c042c86de1dd",
-    "spotifyUrl": "https://open.spotify.com/album/7ayBZIe1FHkNv0T5xFCX6F",
-    "playedAt": "2026-11-29T22:39:09.285Z"
-  },
-  {
-    "albumId": "64xtjfsPHNHch0CZ7fPTjS",
-    "title": "Carrie & Lowell",
-    "artist": "Sufjan Stevens",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273820e2ac14772ae3162c6d479",
-    "spotifyUrl": "https://open.spotify.com/album/64xtjfsPHNHch0CZ7fPTjS",
-    "playedAt": "2026-11-29T22:35:41.037Z"
-  },
-  {
-    "albumId": "69P9Ro0W286yLFgYwrGVN0",
-    "title": "Elton John",
-    "artist": "Elton John",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734b292ed7c7360a04d3d6b74a",
-    "spotifyUrl": "https://open.spotify.com/album/69P9Ro0W286yLFgYwrGVN0",
-    "playedAt": "2026-11-29T22:30:32.774Z"
-  },
-  {
-    "albumId": "2b7DunZFOVCs0QgiTI1FJW",
-    "title": "Blood Harmony",
-    "artist": "FINNEAS",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273500f0405c1d3feb14d62849c",
-    "spotifyUrl": "https://open.spotify.com/album/2b7DunZFOVCs0QgiTI1FJW",
-    "playedAt": "2026-11-29T22:26:30.530Z"
-  },
-  {
-    "albumId": "780e5rUfJBSlrsjMHjhtzg",
-    "title": "SIENNA SPIRO - Spotify Live Room",
-    "artist": "SIENNA SPIRO",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27346c19035ad425a5f2648ec62",
-    "spotifyUrl": "https://open.spotify.com/album/780e5rUfJBSlrsjMHjhtzg",
-    "playedAt": "2026-11-29T22:19:43.077Z"
-  },
-  {
-    "albumId": "3GU8BzFEAdFSRjc8jZkL3S",
-    "title": "La La Land (Original Motion Picture Soundtrack)",
-    "artist": "Justin Hurwitz",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730bdf4dd39843ad48c5b66bc4",
-    "spotifyUrl": "https://open.spotify.com/album/3GU8BzFEAdFSRjc8jZkL3S",
-    "playedAt": "2026-11-29T22:08:51.955Z"
-  },
-  {
-    "albumId": "6zBVlFWATphRVpz1rxyWvF",
-    "title": "abbatteremo i motel e torneremo a far l\u2019amore in mezzo ai campi",
-    "artist": "Albe",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b0a4539126755b4796ba1f45",
-    "spotifyUrl": "https://open.spotify.com/album/6zBVlFWATphRVpz1rxyWvF",
-    "playedAt": "2026-11-29T21:54:23.572Z"
-  },
-  {
-    "albumId": "6RrLNb1yCXrTQ5d7oGNqIo",
-    "title": "Il primo amore",
-    "artist": "Olly, Yanomi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273428140667cc3dac4d56f4d2e",
-    "spotifyUrl": "https://open.spotify.com/album/6RrLNb1yCXrTQ5d7oGNqIo",
-    "playedAt": "2026-11-29T21:48:27.554Z"
-  },
-  {
-    "albumId": "44iFvVtFduw0s4bPAk5skP",
-    "title": "Innamorato",
-    "artist": "BLANCO",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d0a7dfc11235eb8a6fc8fbf0",
-    "spotifyUrl": "https://open.spotify.com/album/44iFvVtFduw0s4bPAk5skP",
-    "playedAt": "2026-11-29T21:45:05.064Z"
-  },
-  {
-    "albumId": "5tzRuO6GP7WRvP3rEOPAO9",
-    "title": "Happier Than Ever",
-    "artist": "Billie Eilish",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e1317227c6c759e01beae66e",
-    "spotifyUrl": "https://open.spotify.com/album/5tzRuO6GP7WRvP3rEOPAO9",
-    "playedAt": "2026-11-29T21:39:43.998Z"
   }
 ]
