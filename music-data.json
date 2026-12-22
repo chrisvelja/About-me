@@ -1,16 +1,406 @@
 [
   {
+    "albumId": "1FZKIm3JVDCxTchXDo5jOV",
+    "title": "Harry Styles",
+    "artist": "Harry Styles",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733f8b8a9c71b2bd2f3019940b",
+    "spotifyUrl": "https://open.spotify.com/album/1FZKIm3JVDCxTchXDo5jOV",
+    "playedAt": "2026-12-22T01:21:31.999Z",
+    "tracks": [
+      {
+        "id": "5Ohxk2dO5COHF1krpoPigN",
+        "name": "Sign of the Times",
+        "playedAt": "2026-12-22T01:21:31.999Z"
+      }
+    ]
+  },
+  {
+    "albumId": "30ObM5UE8nSeiMYURlo4id",
+    "title": "To Dry a Tear",
+    "artist": "Khamari",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ff9c7d748a8ea1a27077c589",
+    "spotifyUrl": "https://open.spotify.com/album/30ObM5UE8nSeiMYURlo4id",
+    "playedAt": "2026-12-22T01:15:50.788Z",
+    "tracks": [
+      {
+        "id": "6iFDEchx7A9uPI7n6yBSN8",
+        "name": "Apollo Eighteen",
+        "playedAt": "2026-12-22T01:15:50.788Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1f5gzU1yaaCtdUl84bnWZI",
+    "title": "It Isn\u2019t Perfect But It Might Be (Wurli Version / from \u201cBridget Jones: Mad About the Boy\u201d Original Motion Picture Soundtrack)",
+    "artist": "Olivia Dean",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273608f37bbe815dfacab155519",
+    "spotifyUrl": "https://open.spotify.com/album/1f5gzU1yaaCtdUl84bnWZI",
+    "playedAt": "2026-12-22T01:11:38.989Z",
+    "tracks": [
+      {
+        "id": "5ntN26ZK08HVxGpN29vebJ",
+        "name": "It Isn\u2019t Perfect But It Might Be - Wurli Version / from \u201cBridget Jones: Mad About the Boy\u201d Original Motion Picture Soundtrack",
+        "playedAt": "2026-12-22T01:11:38.989Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2KrREEyHxkdFGYAd1DmMdS",
+    "title": "SWAG II",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a958d093e94944dd0e7258b2",
+    "spotifyUrl": "https://open.spotify.com/album/2KrREEyHxkdFGYAd1DmMdS",
+    "playedAt": "2026-12-22T01:09:35.441Z",
+    "tracks": [
+      {
+        "id": "5AwNJ5mr7mHyIhlKnQICEJ",
+        "name": "EVERYTHING HALLELUJAH",
+        "playedAt": "2026-12-22T01:09:35.441Z"
+      }
+    ]
+  },
+  {
     "albumId": "69BqE1V8Bzb9GCyeP1fFeR",
     "title": "Kiss All The Time. Disco, Occasionally.",
     "artist": "Harry Styles",
     "cover": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
     "spotifyUrl": "https://open.spotify.com/album/69BqE1V8Bzb9GCyeP1fFeR",
-    "playedAt": "2026-12-21T20:25:36.511Z",
+    "playedAt": "2026-12-22T01:05:06.492Z",
     "tracks": [
       {
         "id": "0QPdjsMOUhwouq1NS3HwfQ",
         "name": "Coming Up Roses",
-        "playedAt": "2026-12-21T20:25:36.511Z"
+        "playedAt": "2026-12-22T01:05:06.492Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3cKS5pXgR362toEZ1A2i9Q",
+    "title": "The Sways",
+    "artist": "The Sways",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d312e77df7e326ebffbd770d",
+    "spotifyUrl": "https://open.spotify.com/album/3cKS5pXgR362toEZ1A2i9Q",
+    "playedAt": "2026-12-22T00:20:07.108Z",
+    "tracks": [
+      {
+        "id": "2lJuerO5LrYZzaPzMTNiTm",
+        "name": "Feels Like Deja Vu",
+        "playedAt": "2026-12-22T00:20:07.108Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5MBMrSqIg8czxWwqem7tMN",
+    "title": "Those Eyes",
+    "artist": "New West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27337bb2a217052038b796ad93f",
+    "spotifyUrl": "https://open.spotify.com/album/5MBMrSqIg8czxWwqem7tMN",
+    "playedAt": "2026-12-22T00:14:34.796Z",
+    "tracks": [
+      {
+        "id": "6Cg8d5DzpKHGci9SPk8JeL",
+        "name": "Those Eyes (feat. Zeph)",
+        "playedAt": "2026-12-22T00:14:34.796Z"
+      }
+    ]
+  },
+  {
+    "albumId": "08jWgM4vSkTose4blKBWov",
+    "title": "In The Lonely Hour",
+    "artist": "Sam Smith",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b11bdc91cb9ac6b14f5c1dae",
+    "spotifyUrl": "https://open.spotify.com/album/08jWgM4vSkTose4blKBWov",
+    "playedAt": "2026-12-22T00:10:29.544Z",
+    "tracks": [
+      {
+        "id": "74sb4Gib0cL3TQeCjYF8vh",
+        "name": "Lay Me Down",
+        "playedAt": "2026-12-22T00:10:29.544Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7kjFKbcW8aAOXPLgZgjscS",
+    "title": "My Body Isn't Ready (Orchestral Version from Sound City)",
+    "artist": "sombr",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273224e4610703960a262e82207",
+    "spotifyUrl": "https://open.spotify.com/album/7kjFKbcW8aAOXPLgZgjscS",
+    "playedAt": "2026-12-22T00:06:15.904Z",
+    "tracks": [
+      {
+        "id": "5wA2qmCu9hcu6KAqNE4FOC",
+        "name": "My Body Isn't Ready - Orchestral Version from Sound City",
+        "playedAt": "2026-12-22T00:06:15.904Z"
+      }
+    ]
+  },
+  {
+    "albumId": "18qJgKH8dyYe2RRp6TbnNY",
+    "title": "you seem pretty sad for a girl so in love",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736949b83f85d782b21ce70583",
+    "spotifyUrl": "https://open.spotify.com/album/18qJgKH8dyYe2RRp6TbnNY",
+    "playedAt": "2026-12-22T00:02:29.844Z",
+    "tracks": [
+      {
+        "id": "16xRAbH0vI3iKvDEhWQ4ZO",
+        "name": "less",
+        "playedAt": "2026-12-22T00:02:29.844Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1Aye7tEOHfJ3hDJIeJFggF",
+    "title": "Visitor",
+    "artist": "SIENNA SPIRO",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+    "spotifyUrl": "https://open.spotify.com/album/1Aye7tEOHfJ3hDJIeJFggF",
+    "playedAt": "2026-12-21T23:59:15.425Z",
+    "tracks": [
+      {
+        "id": "2FPhBLrCm34DPZhyKS4mAl",
+        "name": "Mono No Aware",
+        "playedAt": "2026-12-21T23:59:15.425Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2LKW0m9cC63QzEI9tJH3ql",
+    "title": "Son Of Spergy",
+    "artist": "Daniel Caesar",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732bad6e56e77d5bef0aa3f2dc",
+    "spotifyUrl": "https://open.spotify.com/album/2LKW0m9cC63QzEI9tJH3ql",
+    "playedAt": "2026-12-21T23:55:59.552Z",
+    "tracks": [
+      {
+        "id": "6DH13QYXK7lKkYHSU88N48",
+        "name": "Who Knows",
+        "playedAt": "2026-12-21T23:55:59.552Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1eTSGwN6VrMUSlvjNYC9i2",
+    "title": "A Couple Minutes - A COLORS SHOW",
+    "artist": "Olivia Dean, COLORS",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e73d9d6037c9c6c7e8b3f438",
+    "spotifyUrl": "https://open.spotify.com/album/1eTSGwN6VrMUSlvjNYC9i2",
+    "playedAt": "2026-12-21T23:52:12.751Z",
+    "tracks": [
+      {
+        "id": "1WiHuDPI9vNkicCNg9Tkbu",
+        "name": "A Couple Minutes - A COLORS SHOW",
+        "playedAt": "2026-12-21T23:52:12.751Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1V5vQRMWTNGmqwxY8jMVou",
+    "title": "Battle Studies",
+    "artist": "John Mayer",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731e3dbe4453ed61633c472fbe",
+    "spotifyUrl": "https://open.spotify.com/album/1V5vQRMWTNGmqwxY8jMVou",
+    "playedAt": "2026-12-21T23:48:39.153Z",
+    "tracks": [
+      {
+        "id": "5gbxzSqABThINGDb7vIiwe",
+        "name": "Edge of Desire",
+        "playedAt": "2026-12-21T23:48:39.153Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4BZydSQMfJNphTFZzyIxh5",
+    "title": "Daughter from Hell",
+    "artist": "Gracie Abrams",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27399bc33b47a0a67fd50783055",
+    "spotifyUrl": "https://open.spotify.com/album/4BZydSQMfJNphTFZzyIxh5",
+    "playedAt": "2026-12-21T23:43:06.553Z",
+    "tracks": [
+      {
+        "id": "61Oyg0lrAOMjBpEStqfOZ1",
+        "name": "Hit the Wall",
+        "playedAt": "2026-12-21T23:43:06.553Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2nVPmbiBiR3CrAqDnw1inZ",
+    "title": "X's",
+    "artist": "Cigarettes After Sex",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273967004d2f641e38309a0b547",
+    "spotifyUrl": "https://open.spotify.com/album/2nVPmbiBiR3CrAqDnw1inZ",
+    "playedAt": "2026-12-21T23:39:51.736Z",
+    "tracks": [
+      {
+        "id": "42SKTvz8CvqTEzmADF4nI5",
+        "name": "Tejano Blue",
+        "playedAt": "2026-12-21T23:39:51.736Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5f8noWgdNXqCoU0Akt9u5E",
+    "title": "Sit Down Beside Me",
+    "artist": "Patrick Watson",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27303b8e0f7e17fdbfd4e7942a4",
+    "spotifyUrl": "https://open.spotify.com/album/5f8noWgdNXqCoU0Akt9u5E",
+    "playedAt": "2026-12-21T23:35:56.826Z",
+    "tracks": [
+      {
+        "id": "5tXoYnudQeaCQjWmFjP5f5",
+        "name": "Sit Down Beside Me",
+        "playedAt": "2026-12-21T23:35:56.826Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3jRtKUrldJlJDW7r8hYh26",
+    "title": "Singles 2020 - 2021",
+    "artist": "New West",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ddff5b958fbd9ed9fa77db7a",
+    "spotifyUrl": "https://open.spotify.com/album/3jRtKUrldJlJDW7r8hYh26",
+    "playedAt": "2026-12-21T23:31:23.754Z",
+    "tracks": [
+      {
+        "id": "53p449MFvBgnMCsYGAJK2F",
+        "name": "Next To You",
+        "playedAt": "2026-12-21T23:31:23.754Z"
+      }
+    ]
+  },
+  {
+    "albumId": "43semGRPVsd8ctl3R19FGS",
+    "title": "Still In Love",
+    "artist": "Chezile",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27380cbfa3f96cdaeffb7ecb45b",
+    "spotifyUrl": "https://open.spotify.com/album/43semGRPVsd8ctl3R19FGS",
+    "playedAt": "2026-12-21T23:27:31.011Z",
+    "tracks": [
+      {
+        "id": "1B3YSc9Pgkf3S1ly3ks7kO",
+        "name": "Still In Love",
+        "playedAt": "2026-12-21T23:27:31.011Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6cUhnbhBBTFNb6z2w7llGx",
+    "title": "her",
+    "artist": "JVKE",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a0934c15232680a3afc9da6e",
+    "spotifyUrl": "https://open.spotify.com/album/6cUhnbhBBTFNb6z2w7llGx",
+    "playedAt": "2026-12-21T23:24:49.353Z",
+    "tracks": [
+      {
+        "id": "6G9YlbU3ByPJQvOFDRdwyM",
+        "name": "her",
+        "playedAt": "2026-12-21T23:24:49.353Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6s84u2TUpR3wdUv4NgKA2j",
+    "title": "SOUR",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a91c10fe9472d9bd89802e5a",
+    "spotifyUrl": "https://open.spotify.com/album/6s84u2TUpR3wdUv4NgKA2j",
+    "playedAt": "2026-12-21T23:21:57.011Z",
+    "tracks": [
+      {
+        "id": "6HU7h9RYOaPRFeh0R3UeAr",
+        "name": "deja vu",
+        "playedAt": "2026-12-21T23:21:57.011Z"
+      }
+    ]
+  },
+  {
+    "albumId": "30ObM5UE8nSeiMYURlo4id",
+    "title": "To Dry a Tear",
+    "artist": "Khamari",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ff9c7d748a8ea1a27077c589",
+    "spotifyUrl": "https://open.spotify.com/album/30ObM5UE8nSeiMYURlo4id",
+    "playedAt": "2026-12-21T23:18:21.293Z",
+    "tracks": [
+      {
+        "id": "6iFDEchx7A9uPI7n6yBSN8",
+        "name": "Apollo Eighteen",
+        "playedAt": "2026-12-21T23:18:21.293Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1f5gzU1yaaCtdUl84bnWZI",
+    "title": "It Isn\u2019t Perfect But It Might Be (Wurli Version / from \u201cBridget Jones: Mad About the Boy\u201d Original Motion Picture Soundtrack)",
+    "artist": "Olivia Dean",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273608f37bbe815dfacab155519",
+    "spotifyUrl": "https://open.spotify.com/album/1f5gzU1yaaCtdUl84bnWZI",
+    "playedAt": "2026-12-21T23:14:00.554Z",
+    "tracks": [
+      {
+        "id": "5ntN26ZK08HVxGpN29vebJ",
+        "name": "It Isn\u2019t Perfect But It Might Be - Wurli Version / from \u201cBridget Jones: Mad About the Boy\u201d Original Motion Picture Soundtrack",
+        "playedAt": "2026-12-21T23:14:00.554Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2KrREEyHxkdFGYAd1DmMdS",
+    "title": "SWAG II",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a958d093e94944dd0e7258b2",
+    "spotifyUrl": "https://open.spotify.com/album/2KrREEyHxkdFGYAd1DmMdS",
+    "playedAt": "2026-12-21T23:11:56.952Z",
+    "tracks": [
+      {
+        "id": "5AwNJ5mr7mHyIhlKnQICEJ",
+        "name": "EVERYTHING HALLELUJAH",
+        "playedAt": "2026-12-21T23:11:56.952Z"
+      }
+    ]
+  },
+  {
+    "albumId": "69BqE1V8Bzb9GCyeP1fFeR",
+    "title": "Kiss All The Time. Disco, Occasionally.",
+    "artist": "Harry Styles",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
+    "spotifyUrl": "https://open.spotify.com/album/69BqE1V8Bzb9GCyeP1fFeR",
+    "playedAt": "2026-12-21T23:04:14.616Z",
+    "tracks": [
+      {
+        "id": "0QPdjsMOUhwouq1NS3HwfQ",
+        "name": "Coming Up Roses",
+        "playedAt": "2026-12-21T23:04:14.616Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7tWP3OG5dWphctKg4NMACt",
+    "title": "Quest For Fire",
+    "artist": "Skrillex",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732a7e34a68952017d900c6bb8",
+    "spotifyUrl": "https://open.spotify.com/album/7tWP3OG5dWphctKg4NMACt",
+    "playedAt": "2026-12-21T22:26:12.560Z",
+    "tracks": [
+      {
+        "id": "74fmYjFwt9CqEFAh8ybeBD",
+        "name": "Rumble",
+        "playedAt": "2026-12-21T22:26:12.560Z"
+      }
+    ]
+  },
+  {
+    "albumId": "03guxdOi12XJbnvxvxbpwG",
+    "title": "Submarine",
+    "artist": "The Mar\u00edas",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738aa339341a0b0c813909c831",
+    "spotifyUrl": "https://open.spotify.com/album/03guxdOi12XJbnvxvxbpwG",
+    "playedAt": "2026-12-21T20:28:23.763Z",
+    "tracks": [
+      {
+        "id": "3siwsiaEoU4Kuuc9WKMUy5",
+        "name": "No One Noticed",
+        "playedAt": "2026-12-21T20:28:23.763Z"
       }
     ]
   },
@@ -136,21 +526,6 @@
         "id": "09Rv6ctDE0t9z8zk5FINg8",
         "name": "Danielle (smile on my face)",
         "playedAt": "2026-12-21T13:20:12.441Z"
-      }
-    ]
-  },
-  {
-    "albumId": "7tWP3OG5dWphctKg4NMACt",
-    "title": "Quest For Fire",
-    "artist": "Skrillex",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732a7e34a68952017d900c6bb8",
-    "spotifyUrl": "https://open.spotify.com/album/7tWP3OG5dWphctKg4NMACt",
-    "playedAt": "2026-12-21T16:43:53.618Z",
-    "tracks": [
-      {
-        "id": "74fmYjFwt9CqEFAh8ybeBD",
-        "name": "Rumble",
-        "playedAt": "2026-12-21T16:43:53.618Z"
       }
     ]
   },
