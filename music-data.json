@@ -1,61 +1,221 @@
 [
   {
-    "albumId": "1FZKIm3JVDCxTchXDo5jOV",
-    "title": "Harry Styles",
-    "artist": "Harry Styles",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733f8b8a9c71b2bd2f3019940b",
-    "spotifyUrl": "https://open.spotify.com/album/1FZKIm3JVDCxTchXDo5jOV",
-    "playedAt": "2026-12-22T01:21:31.999Z",
+    "albumId": "7qjrNDFT178bazNZiASRBU",
+    "title": "Talk of the Town",
+    "artist": "Fred again.., Sammy Virji, Reggie",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273230ac2e6b2aed68a8f8373fe",
+    "spotifyUrl": "https://open.spotify.com/album/7qjrNDFT178bazNZiASRBU",
+    "playedAt": "2026-12-22T12:53:59.646Z",
     "tracks": [
       {
-        "id": "5Ohxk2dO5COHF1krpoPigN",
-        "name": "Sign of the Times",
-        "playedAt": "2026-12-22T01:21:31.999Z"
+        "id": "0Y2QAFRdkzrNAJDPJ5lATF",
+        "name": "Talk of the Town",
+        "playedAt": "2026-12-22T12:53:59.646Z"
       }
     ]
   },
   {
-    "albumId": "30ObM5UE8nSeiMYURlo4id",
-    "title": "To Dry a Tear",
-    "artist": "Khamari",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ff9c7d748a8ea1a27077c589",
-    "spotifyUrl": "https://open.spotify.com/album/30ObM5UE8nSeiMYURlo4id",
-    "playedAt": "2026-12-22T01:15:50.788Z",
+    "albumId": "3oZhG6iJieK9bOxHuxU4va",
+    "title": "Lights Burn (Sidhu tour version)",
+    "artist": "Fred again.., Sidhu Moose Wala, Steel Banglez",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27370cc694798e5fd3c3d67bd46",
+    "spotifyUrl": "https://open.spotify.com/album/3oZhG6iJieK9bOxHuxU4va",
+    "playedAt": "2026-12-22T12:50:45.292Z",
     "tracks": [
       {
-        "id": "6iFDEchx7A9uPI7n6yBSN8",
-        "name": "Apollo Eighteen",
-        "playedAt": "2026-12-22T01:15:50.788Z"
+        "id": "2C3HCPAXbuPo7j6c1GgKBu",
+        "name": "Lights Burn (Sidhu tour version)",
+        "playedAt": "2026-12-22T12:50:45.292Z"
       }
     ]
   },
   {
-    "albumId": "1f5gzU1yaaCtdUl84bnWZI",
-    "title": "It Isn\u2019t Perfect But It Might Be (Wurli Version / from \u201cBridget Jones: Mad About the Boy\u201d Original Motion Picture Soundtrack)",
-    "artist": "Olivia Dean",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273608f37bbe815dfacab155519",
-    "spotifyUrl": "https://open.spotify.com/album/1f5gzU1yaaCtdUl84bnWZI",
-    "playedAt": "2026-12-22T01:11:38.989Z",
+    "albumId": "1FJVbtVFLARPKbn1HepNh1",
+    "title": "Secret Life",
+    "artist": "Fred again.., Brian Eno",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a9b0cf4827dd4bc73f2f0699",
+    "spotifyUrl": "https://open.spotify.com/album/1FJVbtVFLARPKbn1HepNh1",
+    "playedAt": "2026-12-22T12:47:43.709Z",
     "tracks": [
       {
-        "id": "5ntN26ZK08HVxGpN29vebJ",
-        "name": "It Isn\u2019t Perfect But It Might Be - Wurli Version / from \u201cBridget Jones: Mad About the Boy\u201d Original Motion Picture Soundtrack",
-        "playedAt": "2026-12-22T01:11:38.989Z"
+        "id": "1leXj0r8M0dMFNWbRxq2Xe",
+        "name": "Follow",
+        "playedAt": "2026-12-22T12:47:43.709Z"
       }
     ]
   },
   {
-    "albumId": "2KrREEyHxkdFGYAd1DmMdS",
-    "title": "SWAG II",
-    "artist": "Justin Bieber",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a958d093e94944dd0e7258b2",
-    "spotifyUrl": "https://open.spotify.com/album/2KrREEyHxkdFGYAd1DmMdS",
-    "playedAt": "2026-12-22T01:09:35.441Z",
+    "albumId": "3DQueEd1Ft9PHWgovDzPKh",
+    "title": "ten days",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739574df129a4a2f4fa4990286",
+    "spotifyUrl": "https://open.spotify.com/album/3DQueEd1Ft9PHWgovDzPKh",
+    "playedAt": "2026-12-22T12:46:03.334Z",
     "tracks": [
       {
-        "id": "5AwNJ5mr7mHyIhlKnQICEJ",
-        "name": "EVERYTHING HALLELUJAH",
-        "playedAt": "2026-12-22T01:09:35.441Z"
+        "id": "1qfJ6OvxrspQTmcvdIEoX6",
+        "name": "places to be",
+        "playedAt": "2026-12-22T12:46:03.334Z"
+      },
+      {
+        "id": "4IHblO52meh2jwqES1BA7X",
+        "name": "fear less",
+        "playedAt": "2026-12-22T12:09:27.580Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2ClZ9xWAYg1BH8zkR96dJo",
+    "title": "USB",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
+    "spotifyUrl": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo",
+    "playedAt": "2026-12-22T12:42:16.164Z",
+    "tracks": [
+      {
+        "id": "7p6lz0cjRukXzHxOopaBZj",
+        "name": "Victory Lap Five",
+        "playedAt": "2026-12-22T12:42:16.164Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5q2iMctlDvEMYVIawF6Vop",
+    "title": "Actual Life 3 (January 1 - September 9 2022)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737f8859341a395010424f106b",
+    "spotifyUrl": "https://open.spotify.com/album/5q2iMctlDvEMYVIawF6Vop",
+    "playedAt": "2026-12-22T12:36:31.068Z",
+    "tracks": [
+      {
+        "id": "1halfbhGjFShZwxmnbWE8u",
+        "name": "Clara (the night is dark)",
+        "playedAt": "2026-12-22T12:36:31.068Z"
+      },
+      {
+        "id": "5w9upngVRHNjdZcRC7Xxr2",
+        "name": "Delilah (pull me out of this)",
+        "playedAt": "2026-12-22T12:16:34.324Z"
+      },
+      {
+        "id": "09Rv6ctDE0t9z8zk5FINg8",
+        "name": "Danielle (smile on my face)",
+        "playedAt": "2026-12-22T12:02:53.434Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1P3t63miBEpa4OqlIipdSB",
+    "title": "solo (KETTAMA remix)",
+    "artist": "KETTAMA, Fred again.., Blanco",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ebd4b3c3d576795cd4eda368",
+    "spotifyUrl": "https://open.spotify.com/album/1P3t63miBEpa4OqlIipdSB",
+    "playedAt": "2026-12-22T12:31:52.169Z",
+    "tracks": [
+      {
+        "id": "2cmtyqW7yIflk6OEQDH2G6",
+        "name": "solo - KETTAMA remix",
+        "playedAt": "2026-12-22T12:31:52.169Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0SFtIrRytNI4kcf93Tbhdf",
+    "title": "Actual Life 2 (February 2 - October 15 2021)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c506dbc3f05d3ce4daf355c4",
+    "spotifyUrl": "https://open.spotify.com/album/0SFtIrRytNI4kcf93Tbhdf",
+    "playedAt": "2026-12-22T12:27:31.069Z",
+    "tracks": [
+      {
+        "id": "1vW12BfxjOQKYElBm9ttW9",
+        "name": "Billie (loving arms)",
+        "playedAt": "2026-12-22T12:27:31.069Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6o86bV7TAt5x4exc2qLDqC",
+    "title": "Actual Life (April 14 - December 17 2020)",
+    "artist": "Fred again..",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273723d4df900fd02eff83579d9",
+    "spotifyUrl": "https://open.spotify.com/album/6o86bV7TAt5x4exc2qLDqC",
+    "playedAt": "2026-12-22T12:23:53.366Z",
+    "tracks": [
+      {
+        "id": "5Z8Dj3LtbyCMiwE86rhg2f",
+        "name": "Marea (we\u2019ve lost dancing)",
+        "playedAt": "2026-12-22T12:23:53.366Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4SAiYbnAeG0Y8jPJj51HbA",
+    "title": "DID IT AGAIN (feat. Fred again..)",
+    "artist": "Travy, Elzzz",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273dd47ed79df21f8bc29cac126",
+    "spotifyUrl": "https://open.spotify.com/album/4SAiYbnAeG0Y8jPJj51HbA",
+    "playedAt": "2026-12-22T12:19:07.421Z",
+    "tracks": [
+      {
+        "id": "2MfWz9bUFvQyxK2lGygobj",
+        "name": "DID IT AGAIN (feat. Fred again..)",
+        "playedAt": "2026-12-22T12:19:07.421Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4HZ3fF1dwSZLwztlLwoDYA",
+    "title": "9 months & 50 hours",
+    "artist": "Fred again.., LATIN MAFIA",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732fe1ee03a5bed6b4a2e73296",
+    "spotifyUrl": "https://open.spotify.com/album/4HZ3fF1dwSZLwztlLwoDYA",
+    "playedAt": "2026-12-22T12:12:23.124Z",
+    "tracks": [
+      {
+        "id": "16WxbPKGXnphCK8UsilodJ",
+        "name": "Quiereme",
+        "playedAt": "2026-12-22T12:12:23.124Z"
+      },
+      {
+        "id": "1kBT6WgdeU7yYwSmYq5Qlx",
+        "name": "casino143 (Rue De La Fortuna Remix)",
+        "playedAt": "2026-12-22T12:05:52.557Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3anOgOQwYREg6cFqQ5lm7f",
+    "title": "La Locandiera",
+    "artist": "IDRA Rxx",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c48f39510916191da3e7aadc",
+    "spotifyUrl": "https://open.spotify.com/album/3anOgOQwYREg6cFqQ5lm7f",
+    "playedAt": "2026-12-22T11:48:36.150Z",
+    "tracks": [
+      {
+        "id": "56TvxVOkV7tRzg2iaXqAOK",
+        "name": "L'ERBA VOGLIO (BONUS TRACK)",
+        "playedAt": "2026-12-22T11:48:36.150Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5pnr4GOQkBuGuYPeiLw1T6",
+    "title": "I Hear You",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b58857b06c0d9ebf76458dc1",
+    "spotifyUrl": "https://open.spotify.com/album/5pnr4GOQkBuGuYPeiLw1T6",
+    "playedAt": "2026-12-22T11:41:45.257Z",
+    "tracks": [
+      {
+        "id": "2W3QmPhnMnjUqgYBdG7HsT",
+        "name": "Purple Horizon",
+        "playedAt": "2026-12-22T11:41:45.257Z"
+      },
+      {
+        "id": "2MQWxF9FTFBHBkU3NcvODv",
+        "name": "Seoulsi Peggygou (\uc11c\uc6b8\uc2dc\ud398\uae30\uad6c)",
+        "playedAt": "2026-12-22T11:24:53.610Z"
       }
     ]
   },
@@ -65,12 +225,147 @@
     "artist": "Harry Styles",
     "cover": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
     "spotifyUrl": "https://open.spotify.com/album/69BqE1V8Bzb9GCyeP1fFeR",
-    "playedAt": "2026-12-22T01:05:06.492Z",
+    "playedAt": "2026-12-22T11:33:46.849Z",
     "tracks": [
       {
         "id": "0QPdjsMOUhwouq1NS3HwfQ",
         "name": "Coming Up Roses",
-        "playedAt": "2026-12-22T01:05:06.492Z"
+        "playedAt": "2026-12-22T11:33:46.849Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2PxwTnSJW1mXpnb1HO2Tsf",
+    "title": "like JENNIE",
+    "artist": "JENNIE, Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273244a9c144cd1d39ae1416d98",
+    "spotifyUrl": "https://open.spotify.com/album/2PxwTnSJW1mXpnb1HO2Tsf",
+    "playedAt": "2026-12-22T11:22:15.859Z",
+    "tracks": [
+      {
+        "id": "41JiYRL2Ahnbjy0WRExDge",
+        "name": "like JENNIE - Peggy Gou Remix",
+        "playedAt": "2026-12-22T11:22:15.859Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4jLAzkokPOXLjGMLaLhryc",
+    "title": "1+1=11",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27329e6bc4461bea38b991a9b35",
+    "spotifyUrl": "https://open.spotify.com/album/4jLAzkokPOXLjGMLaLhryc",
+    "playedAt": "2026-12-22T11:12:05.614Z",
+    "tracks": [
+      {
+        "id": "2HMas4DrtQoPebT1VL52Dr",
+        "name": "1+1=11 - Edit",
+        "playedAt": "2026-12-22T11:12:05.614Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1f5gzU1yaaCtdUl84bnWZI",
+    "title": "It Isn\u2019t Perfect But It Might Be (Wurli Version / from \u201cBridget Jones: Mad About the Boy\u201d Original Motion Picture Soundtrack)",
+    "artist": "Olivia Dean",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273608f37bbe815dfacab155519",
+    "spotifyUrl": "https://open.spotify.com/album/1f5gzU1yaaCtdUl84bnWZI",
+    "playedAt": "2026-12-22T10:39:43.551Z",
+    "tracks": [
+      {
+        "id": "5ntN26ZK08HVxGpN29vebJ",
+        "name": "It Isn\u2019t Perfect But It Might Be - Wurli Version / from \u201cBridget Jones: Mad About the Boy\u201d Original Motion Picture Soundtrack",
+        "playedAt": "2026-12-22T10:39:43.551Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2KrREEyHxkdFGYAd1DmMdS",
+    "title": "SWAG II",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a958d093e94944dd0e7258b2",
+    "spotifyUrl": "https://open.spotify.com/album/2KrREEyHxkdFGYAd1DmMdS",
+    "playedAt": "2026-12-22T10:37:40.049Z",
+    "tracks": [
+      {
+        "id": "5AwNJ5mr7mHyIhlKnQICEJ",
+        "name": "EVERYTHING HALLELUJAH",
+        "playedAt": "2026-12-22T10:37:40.049Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3PGbpvjDxnIdiTLbfcNYJy",
+    "title": "Joy and Despair",
+    "artist": "Charlie Noordewier",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739d6d4ffca6db33a34f01790e",
+    "spotifyUrl": "https://open.spotify.com/album/3PGbpvjDxnIdiTLbfcNYJy",
+    "playedAt": "2026-12-22T10:33:30.652Z",
+    "tracks": [
+      {
+        "id": "1viACvU6BoSNO0VEziw9QT",
+        "name": "Joy and Despair",
+        "playedAt": "2026-12-22T10:33:30.652Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3AafSrFIbJPH6BJHiJm1Cd",
+    "title": "What Was I Made For? [From The Motion Picture \"Barbie\"]",
+    "artist": "Billie Eilish",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ed317ec13d3de9e01fb99c9e",
+    "spotifyUrl": "https://open.spotify.com/album/3AafSrFIbJPH6BJHiJm1Cd",
+    "playedAt": "2026-12-22T10:02:06.582Z",
+    "tracks": [
+      {
+        "id": "6wf7Yu7cxBSPrRlWeSeK0Q",
+        "name": "What Was I Made For? [From The Motion Picture \"Barbie\"]",
+        "playedAt": "2026-12-22T10:02:06.582Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1FZKIm3JVDCxTchXDo5jOV",
+    "title": "Harry Styles",
+    "artist": "Harry Styles",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733f8b8a9c71b2bd2f3019940b",
+    "spotifyUrl": "https://open.spotify.com/album/1FZKIm3JVDCxTchXDo5jOV",
+    "playedAt": "2026-12-22T09:58:23.774Z",
+    "tracks": [
+      {
+        "id": "5Ohxk2dO5COHF1krpoPigN",
+        "name": "Sign of the Times",
+        "playedAt": "2026-12-22T09:58:23.774Z"
+      }
+    ]
+  },
+  {
+    "albumId": "30ObM5UE8nSeiMYURlo4id",
+    "title": "To Dry a Tear",
+    "artist": "Khamari",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ff9c7d748a8ea1a27077c589",
+    "spotifyUrl": "https://open.spotify.com/album/30ObM5UE8nSeiMYURlo4id",
+    "playedAt": "2026-12-22T09:52:42.627Z",
+    "tracks": [
+      {
+        "id": "6iFDEchx7A9uPI7n6yBSN8",
+        "name": "Apollo Eighteen",
+        "playedAt": "2026-12-22T09:52:42.627Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6I2DFKuP1jIsibWllFGY3Q",
+    "title": "Edith Piaf - The Best Of",
+    "artist": "\u00c9dith Piaf",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738be513cb84934747b7d6abab",
+    "spotifyUrl": "https://open.spotify.com/album/6I2DFKuP1jIsibWllFGY3Q",
+    "playedAt": "2026-12-22T08:17:28.832Z",
+    "tracks": [
+      {
+        "id": "3lAun9V0YdTlCSIEXPvfsY",
+        "name": "La Vie en rose",
+        "playedAt": "2026-12-22T08:17:28.832Z"
       }
     ]
   },
@@ -14723,117 +15018,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2734c8f092adc59b4bf4212389d",
     "spotifyUrl": "https://open.spotify.com/album/5O0zUvdnJr0RbWzLFneN2i",
     "playedAt": "2026-12-01T13:32:17.195Z"
-  },
-  {
-    "albumId": "131x9G87mD0hP0hGZc9qYN",
-    "title": "OCTANE",
-    "artist": "Don Toliver",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27325c28f3c9fbdbab1a88dd619",
-    "spotifyUrl": "https://open.spotify.com/album/131x9G87mD0hP0hGZc9qYN",
-    "playedAt": "2026-12-01T13:25:00.016Z"
-  },
-  {
-    "albumId": "18NOKLkZETa4sWwLMIm0UZ",
-    "title": "UTOPIA",
-    "artist": "Travis Scott, Playboi Carti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27304481c826dd292e5e4983b3f",
-    "spotifyUrl": "https://open.spotify.com/album/18NOKLkZETa4sWwLMIm0UZ",
-    "playedAt": "2026-12-01T13:22:23.770Z"
-  },
-  {
-    "albumId": "4wEwKRE95Hk3ljcsj8PTOy",
-    "title": "$ome $exy $ongs 4 U",
-    "artist": "Drake",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27382e549302f7a635fedc98331",
-    "spotifyUrl": "https://open.spotify.com/album/4wEwKRE95Hk3ljcsj8PTOy",
-    "playedAt": "2026-12-01T13:19:11.582Z"
-  },
-  {
-    "albumId": "5FYre0OdHLE1MnJ1bHTx1f",
-    "title": "THE FIRST TIME (DELUXE VERSION)",
-    "artist": "The Kid LAROI",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739454d875c64ae0376b4b59bb",
-    "spotifyUrl": "https://open.spotify.com/album/5FYre0OdHLE1MnJ1bHTx1f",
-    "playedAt": "2026-12-01T13:15:10.014Z"
-  },
-  {
-    "albumId": "5CnpZV3q5BcESefcB3WJmz",
-    "title": "Donda",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273cad190f1a73c024e5a40dddd",
-    "spotifyUrl": "https://open.spotify.com/album/5CnpZV3q5BcESefcB3WJmz",
-    "playedAt": "2026-12-01T13:12:36.556Z"
-  },
-  {
-    "albumId": "493HYe7N5pleudEZRyhE7R",
-    "title": "All I Want Is You",
-    "artist": "Miguel",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273d5a8395b0d80b8c48a5d851c",
-    "spotifyUrl": "https://open.spotify.com/album/493HYe7N5pleudEZRyhE7R",
-    "playedAt": "2026-12-01T13:08:49.396Z"
-  },
-  {
-    "albumId": "0fhmJYVhW0e4i33pCLPA5i",
-    "title": "Cole World: The Sideline Story",
-    "artist": "J. Cole",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27399da48a530f6ca2ef86da3cc",
-    "spotifyUrl": "https://open.spotify.com/album/0fhmJYVhW0e4i33pCLPA5i",
-    "playedAt": "2026-12-01T13:02:57.114Z"
-  },
-  {
-    "albumId": "0UMMIkurRUmkruZ3KGBLtG",
-    "title": "2014 Forest Hills Drive",
-    "artist": "J. Cole",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c6e0948bbb0681ff29cdbae8",
-    "spotifyUrl": "https://open.spotify.com/album/0UMMIkurRUmkruZ3KGBLtG",
-    "playedAt": "2026-12-01T12:57:24.126Z"
-  },
-  {
-    "albumId": "0hvT3yIEysuuvkK73vgdcW",
-    "title": "GNX",
-    "artist": "Kendrick Lamar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e2a0a166493a2bde5480a420",
-    "spotifyUrl": "https://open.spotify.com/album/0hvT3yIEysuuvkK73vgdcW",
-    "playedAt": "2026-12-01T12:40:47.053Z"
-  },
-  {
-    "albumId": "4JDXBZdRPId4devseaAOKH",
-    "title": "DECIDE",
-    "artist": "Djo",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273987466cc3363ea26094ca3c4",
-    "spotifyUrl": "https://open.spotify.com/album/4JDXBZdRPId4devseaAOKH",
-    "playedAt": "2026-12-01T12:24:25.441Z"
-  },
-  {
-    "albumId": "1wD2xMSjGRFSVX8zkFEuMo",
-    "title": "Victory Lap",
-    "artist": "Fred again.., Skepta, PlaqueBoyMax",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273bf705b821b031cefe91d7b90",
-    "spotifyUrl": "https://open.spotify.com/album/1wD2xMSjGRFSVX8zkFEuMo",
-    "playedAt": "2026-12-01T12:21:45.640Z"
-  },
-  {
-    "albumId": "5JjnoGJyOxfSZUZtk2rRwZ",
-    "title": "Not Like Us",
-    "artist": "Kendrick Lamar",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2731ea0c62b2339cbf493a999ad",
-    "spotifyUrl": "https://open.spotify.com/album/5JjnoGJyOxfSZUZtk2rRwZ",
-    "playedAt": "2026-12-01T12:18:59.194Z"
-  },
-  {
-    "albumId": "0yMK2X6A0ll8nZsJyvWDMh",
-    "title": "Illegal Medley",
-    "artist": "Andy Morris",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fea20f7c10c2f55b8d8d8822",
-    "spotifyUrl": "https://open.spotify.com/album/0yMK2X6A0ll8nZsJyvWDMh",
-    "playedAt": "2026-12-01T12:02:01.602Z"
-  },
-  {
-    "albumId": "0xF6rg25XMLHr83ZcoG6Yl",
-    "title": "Riko in the Aquarium, Parting",
-    "artist": "La Casa de Ollivander",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273c6bde097d2b6cabd6c25b278",
-    "spotifyUrl": "https://open.spotify.com/album/0xF6rg25XMLHr83ZcoG6Yl",
-    "playedAt": "2026-12-01T11:57:42.433Z"
   }
 ]
