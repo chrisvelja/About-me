@@ -1,5 +1,50 @@
 [
   {
+    "albumId": "7fRrTyKvE4Skh93v97gtcU",
+    "title": "dont smile at me",
+    "artist": "Billie Eilish",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a9f6c04ba168640b48aa5795",
+    "spotifyUrl": "https://open.spotify.com/album/7fRrTyKvE4Skh93v97gtcU",
+    "playedAt": "2026-12-23T00:48:17.200Z",
+    "tracks": [
+      {
+        "id": "7eB1V5LvAdxCc7brfGhRRo",
+        "name": "watch",
+        "playedAt": "2026-12-23T00:48:17.200Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1R6MIxBiQensgzDlDes0yT",
+    "title": "Je te laisserai des mots",
+    "artist": "Patrick Watson",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738ea92a85c492af8a38750549",
+    "spotifyUrl": "https://open.spotify.com/album/1R6MIxBiQensgzDlDes0yT",
+    "playedAt": "2026-12-23T00:45:19.188Z",
+    "tracks": [
+      {
+        "id": "44A0o4jA8F2ZF03Zacwlwx",
+        "name": "Je te laisserai des mots",
+        "playedAt": "2026-12-23T00:45:19.188Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1R6MIxBiQensgzDlDes0yT",
+    "title": "Je te laisserai des mots",
+    "artist": "Patrick Watson",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738ea92a85c492af8a38750549",
+    "spotifyUrl": "https://open.spotify.com/album/1R6MIxBiQensgzDlDes0yT",
+    "playedAt": "2026-12-22T18:47:02.689Z",
+    "tracks": [
+      {
+        "id": "44A0o4jA8F2ZF03Zacwlwx",
+        "name": "Je te laisserai des mots",
+        "playedAt": "2026-12-22T18:47:02.689Z"
+      }
+    ]
+  },
+  {
     "albumId": "6fwjLcIzNrgIxhqSVPcPTX",
     "title": "Seek For Maktoop",
     "artist": "Peggy Gou",
