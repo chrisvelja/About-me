@@ -1,5 +1,410 @@
 [
   {
+    "albumId": "6KQHrwJdcPIUx1mb97b1Nj",
+    "title": "It Makes You Forget (Itgehane)",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ca6eb064be8e68ec47e621bd",
+    "spotifyUrl": "https://open.spotify.com/album/6KQHrwJdcPIUx1mb97b1Nj",
+    "playedAt": "2026-12-23T09:01:31.448Z",
+    "tracks": [
+      {
+        "id": "1GZJu6ciZ55S8Kp1s8Z5ex",
+        "name": "It Makes You Forget (Itgehane) - Edit",
+        "playedAt": "2026-12-23T09:01:31.448Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0bYW9weJ7SXRaBFbWuBQeI",
+    "title": "Starry Night",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739714a3b22d67b58b7f442818",
+    "spotifyUrl": "https://open.spotify.com/album/0bYW9weJ7SXRaBFbWuBQeI",
+    "playedAt": "2026-12-23T09:00:58.912Z",
+    "tracks": [
+      {
+        "id": "46KG2wmw38sYm1GoRHIsOW",
+        "name": "Starry Night",
+        "playedAt": "2026-12-23T09:00:58.912Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1roLEv2utEsKhcuKA6DnGc",
+    "title": "Han Jan",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736dc2a20e49bcadbd9f1349b0",
+    "spotifyUrl": "https://open.spotify.com/album/1roLEv2utEsKhcuKA6DnGc",
+    "playedAt": "2026-12-23T08:54:19.843Z",
+    "tracks": [
+      {
+        "id": "7Fx0ke7tQFhCd7CFDJKKE2",
+        "name": "Han Jan",
+        "playedAt": "2026-12-23T08:54:19.843Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0evzDJW1g4vJvq6hc027HI",
+    "title": "Atlantico",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c670f7d99fd359a3d829e449",
+    "spotifyUrl": "https://open.spotify.com/album/0evzDJW1g4vJvq6hc027HI",
+    "playedAt": "2026-12-23T08:45:26.031Z",
+    "tracks": [
+      {
+        "id": "1dV1vTYR9v0RESn0wh8FI2",
+        "name": "La casa azul",
+        "playedAt": "2026-12-23T08:45:26.031Z"
+      }
+    ]
+  },
+  {
+    "albumId": "08SB1CgIS0yVIH7ZV99I6f",
+    "title": "TUTTA VITA (SEMPRE)",
+    "artist": "Olly, Juli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736752cb3279906514dd04c8aa",
+    "spotifyUrl": "https://open.spotify.com/album/08SB1CgIS0yVIH7ZV99I6f",
+    "playedAt": "2026-12-23T08:42:12.934Z",
+    "tracks": [
+      {
+        "id": "0Fqhgx5n1h6lDxl4YWF98x",
+        "name": "Come noi non c'\u00e8 nessuno",
+        "playedAt": "2026-12-23T08:42:12.934Z"
+      },
+      {
+        "id": "3QLMlVX2QydtebrLV5vK2G",
+        "name": "Buon trasloco",
+        "playedAt": "2026-12-23T08:30:53.847Z"
+      },
+      {
+        "id": "1VX2LLBpUPS2QJVou4WGz3",
+        "name": "Questa domenica",
+        "playedAt": "2026-12-23T07:39:52.127Z"
+      },
+      {
+        "id": "5UXotYusy46OR618x3J5w1",
+        "name": "Depresso fortunato",
+        "playedAt": "2026-12-23T07:11:30.918Z"
+      }
+    ]
+  },
+  {
+    "albumId": "69BqE1V8Bzb9GCyeP1fFeR",
+    "title": "Kiss All The Time. Disco, Occasionally.",
+    "artist": "Harry Styles",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27374959140f550b11049c18a38",
+    "spotifyUrl": "https://open.spotify.com/album/69BqE1V8Bzb9GCyeP1fFeR",
+    "playedAt": "2026-12-23T08:37:59.933Z",
+    "tracks": [
+      {
+        "id": "0QPdjsMOUhwouq1NS3HwfQ",
+        "name": "Coming Up Roses",
+        "playedAt": "2026-12-23T08:37:59.933Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0E2GmI9pfshtMd9OjNVPhj",
+    "title": "My mess",
+    "artist": "Lucy Blue",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27331347bfede7619ad48fda761",
+    "spotifyUrl": "https://open.spotify.com/album/0E2GmI9pfshtMd9OjNVPhj",
+    "playedAt": "2026-12-23T08:33:50.545Z",
+    "tracks": [
+      {
+        "id": "7vWAiI1ApTNL6cWKqOaat2",
+        "name": "My mess",
+        "playedAt": "2026-12-23T08:33:50.545Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1a22miqSMba4FbUk9w50v2",
+    "title": "#PRONTOACORRERE",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b506d695eb24b13008dd603f",
+    "spotifyUrl": "https://open.spotify.com/album/1a22miqSMba4FbUk9w50v2",
+    "playedAt": "2026-12-23T08:26:32.947Z",
+    "tracks": [
+      {
+        "id": "5klQSk2bLb0U3vnvGJUZf4",
+        "name": "L'essenziale",
+        "playedAt": "2026-12-23T08:26:32.947Z"
+      },
+      {
+        "id": "7BYmOx8ouIHV7iVkgTI6Fp",
+        "name": "Pronto a correre",
+        "playedAt": "2026-12-23T07:57:24.602Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1r5J0N6Ep181K0i8YuTYgO",
+    "title": "The Script",
+    "artist": "The Script",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f33a9f529c12f79b116eb218",
+    "spotifyUrl": "https://open.spotify.com/album/1r5J0N6Ep181K0i8YuTYgO",
+    "playedAt": "2026-12-23T08:22:53.515Z",
+    "tracks": [
+      {
+        "id": "285hMzLhJwHVLe9QT9qilk",
+        "name": "Breakeven",
+        "playedAt": "2026-12-23T08:22:53.515Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4QpLnSupGsuYYJYYoj29Q7",
+    "title": "TUTTA VITA",
+    "artist": "Olly, Juli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739a9754efa9799615cf6045e9",
+    "spotifyUrl": "https://open.spotify.com/album/4QpLnSupGsuYYJYYoj29Q7",
+    "playedAt": "2026-12-23T08:18:31.639Z",
+    "tracks": [
+      {
+        "id": "4X4R6qsIicxIQIFbnDcJLO",
+        "name": "Scarabocchi",
+        "playedAt": "2026-12-23T08:18:31.639Z"
+      },
+      {
+        "id": "5nFyfjGy6AMZqkW0OMUWJJ",
+        "name": "Per due come noi",
+        "playedAt": "2026-12-23T07:53:35.450Z"
+      },
+      {
+        "id": "1ej2NcW0CHnscPp1RZpr1V",
+        "name": "Devastante",
+        "playedAt": "2026-12-23T07:25:24.379Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1hnBudoNBHLZuExBjV3mM3",
+    "title": "Piangere a 90",
+    "artist": "BLANCO",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f526cde830c67ecf4580b9e2",
+    "spotifyUrl": "https://open.spotify.com/album/1hnBudoNBHLZuExBjV3mM3",
+    "playedAt": "2026-12-23T08:15:30.291Z",
+    "tracks": [
+      {
+        "id": "0Pq53cPG2DSuPXABoZrYes",
+        "name": "Piangere a 90",
+        "playedAt": "2026-12-23T08:15:30.291Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5PdqPLG4hUzuLAWUDFaZap",
+    "title": "Gira, il mondo gira",
+    "artist": "Olly, Juli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734743343cec324c534a99ca39",
+    "spotifyUrl": "https://open.spotify.com/album/5PdqPLG4hUzuLAWUDFaZap",
+    "playedAt": "2026-12-23T08:12:54.230Z",
+    "tracks": [
+      {
+        "id": "5pYy054Wcuj9CFdDIxZSVU",
+        "name": "Menomale che c'\u00e8 il mare",
+        "playedAt": "2026-12-23T08:12:54.230Z"
+      }
+    ]
+  },
+  {
+    "albumId": "64xtjfsPHNHch0CZ7fPTjS",
+    "title": "Carrie & Lowell",
+    "artist": "Sufjan Stevens",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273820e2ac14772ae3162c6d479",
+    "spotifyUrl": "https://open.spotify.com/album/64xtjfsPHNHch0CZ7fPTjS",
+    "playedAt": "2026-12-23T08:09:59.935Z",
+    "tracks": [
+      {
+        "id": "5Qnrgqy1pAm9GyNQOgyVFz",
+        "name": "Fourth of July",
+        "playedAt": "2026-12-23T08:09:59.935Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4kS1yg2jnfGJEq0cKiZ7rh",
+    "title": "MET GALA",
+    "artist": "Sarah Toscano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b273c0d08850802bb925ed90",
+    "spotifyUrl": "https://open.spotify.com/album/4kS1yg2jnfGJEq0cKiZ7rh",
+    "playedAt": "2026-12-23T08:05:20.107Z",
+    "tracks": [
+      {
+        "id": "62mcxUzMfWpN4ZD9FXmVSI",
+        "name": "Semplicemente (from the Netflix Series \"RIV4LI\")",
+        "playedAt": "2026-12-23T08:05:20.107Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6W8ZsoinSMViZMh9aYK7gQ",
+    "title": "Wildheart (Deluxe Version)",
+    "artist": "Miguel",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739ce9e97f45010627a3ea8390",
+    "spotifyUrl": "https://open.spotify.com/album/6W8ZsoinSMViZMh9aYK7gQ",
+    "playedAt": "2026-12-23T08:02:11.650Z",
+    "tracks": [
+      {
+        "id": "6vMpPxLV0F5Diwcs6awI1Z",
+        "name": "coffee",
+        "playedAt": "2026-12-23T08:02:11.650Z"
+      }
+    ]
+  },
+  {
+    "albumId": "50LwyAhGEJXyf8EZW3dIAa",
+    "title": "IL SOLE DENTRO",
+    "artist": "Mida",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27367d24894d838c39e21297e3b",
+    "spotifyUrl": "https://open.spotify.com/album/50LwyAhGEJXyf8EZW3dIAa",
+    "playedAt": "2026-12-23T07:50:02.112Z",
+    "tracks": [
+      {
+        "id": "48I2h2HnPqS1CMSlz7bZ7E",
+        "name": "ROSSOFUOCO",
+        "playedAt": "2026-12-23T07:50:02.112Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0XZk3coJHXIQnpj1J7R3FD",
+    "title": "Parole in circolo",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736c9f1cb08e75acaf6853b06f",
+    "spotifyUrl": "https://open.spotify.com/album/0XZk3coJHXIQnpj1J7R3FD",
+    "playedAt": "2026-12-23T07:47:18.954Z",
+    "tracks": [
+      {
+        "id": "6aPoZYg0xztgyErzcLoAyO",
+        "name": "Guerriero",
+        "playedAt": "2026-12-23T07:47:18.954Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5wByaEbAmxIlQCDdicFJry",
+    "title": "M\u0100Y\u0100",
+    "artist": "MACE",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ed46b10906511b1329ee66ab",
+    "spotifyUrl": "https://open.spotify.com/album/5wByaEbAmxIlQCDdicFJry",
+    "playedAt": "2026-12-23T07:43:16.755Z",
+    "tracks": [
+      {
+        "id": "7BUTAFBzyU8XlmWEHTN01J",
+        "name": "FUOCO DI PAGLIA \u098c (con Marco Mengoni, Frah Quintale, Gemitaiz)",
+        "playedAt": "2026-12-23T07:43:16.755Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0Dt3FbpMQwjoT5KNAw0IXR",
+    "title": "Born To Die \u2013 Paradise Edition (Special Version)",
+    "artist": "Lana Del Rey",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f894be72a77b1488292672c7",
+    "spotifyUrl": "https://open.spotify.com/album/0Dt3FbpMQwjoT5KNAw0IXR",
+    "playedAt": "2026-12-23T07:36:15.550Z",
+    "tracks": [
+      {
+        "id": "3WD91HQDBIavSapet3ZpjG",
+        "name": "Video Games",
+        "playedAt": "2026-12-23T07:36:15.550Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0JxgRDaUcyxTpzuE56jL5V",
+    "title": "Extranjero",
+    "artist": "\u00cd\u00f1igo Quintero",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273734455be22e1df611e155861",
+    "spotifyUrl": "https://open.spotify.com/album/0JxgRDaUcyxTpzuE56jL5V",
+    "playedAt": "2026-12-23T07:31:33.079Z",
+    "tracks": [
+      {
+        "id": "2OVkvSveQPSmiYbgQj2GFu",
+        "name": "Extranjero",
+        "playedAt": "2026-12-23T07:31:33.079Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6t0nA7Lc6yMnIl3IB4QhNT",
+    "title": "Good Looking",
+    "artist": "Suki Waterhouse",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27310542e1524cbfe41bdb82ad3",
+    "spotifyUrl": "https://open.spotify.com/album/6t0nA7Lc6yMnIl3IB4QhNT",
+    "playedAt": "2026-12-23T07:28:59.679Z",
+    "tracks": [
+      {
+        "id": "026wpXkLAjImiWOzzcJBHj",
+        "name": "Good Looking",
+        "playedAt": "2026-12-23T07:28:59.679Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7BrlhEO8dHiNmU8A1Ep9RZ",
+    "title": "If the World Was Ending (feat. Julia Michaels)",
+    "artist": "JP Saxe, Julia Michaels",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27329263dfeae142e9d08814431",
+    "spotifyUrl": "https://open.spotify.com/album/7BrlhEO8dHiNmU8A1Ep9RZ",
+    "playedAt": "2026-12-23T07:22:13.780Z",
+    "tracks": [
+      {
+        "id": "2kJwzbxV2ppxnQoYw4GLBZ",
+        "name": "If the World Was Ending (feat. Julia Michaels)",
+        "playedAt": "2026-12-23T07:22:13.780Z"
+      }
+    ]
+  },
+  {
+    "albumId": "19zU4YKQ8Gdn8QYQvXumhO",
+    "title": "in all of my lonely nights",
+    "artist": "Henry Moodie",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273db94c82db2d786cd9e03a538",
+    "spotifyUrl": "https://open.spotify.com/album/19zU4YKQ8Gdn8QYQvXumhO",
+    "playedAt": "2026-12-23T07:18:44.605Z",
+    "tracks": [
+      {
+        "id": "6EIMUjQ7Q8Zr2VtIUik4He",
+        "name": "drunk text",
+        "playedAt": "2026-12-23T07:18:44.605Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2uEMIxWZXqUoGdHtTD7Tom",
+    "title": "CHAINSAW MAN THE MOVIE: REZE ARC original soundtrack -summer's end-",
+    "artist": "kensuke ushio",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735bf8b362e97fdbfbb8ea4685",
+    "spotifyUrl": "https://open.spotify.com/album/2uEMIxWZXqUoGdHtTD7Tom",
+    "playedAt": "2026-12-23T07:15:36.904Z",
+    "tracks": [
+      {
+        "id": "1AvuBt1hrjsHeBxFX91Rn6",
+        "name": "in the pool",
+        "playedAt": "2026-12-23T07:15:36.904Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4aNjXVkVKGFfr2HRkVM302",
+    "title": "MATERIA (TERRA)",
+    "artist": "Marco Mengoni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2732c1950d7fdf0bbe6d6e4dd4f",
+    "spotifyUrl": "https://open.spotify.com/album/4aNjXVkVKGFfr2HRkVM302",
+    "playedAt": "2026-12-23T07:07:58.310Z",
+    "tracks": [
+      {
+        "id": "2V8AxW9KS5i60ccy7tXCP6",
+        "name": "Mi Fider\u00f2 (feat. Madame)",
+        "playedAt": "2026-12-23T07:07:58.310Z"
+      }
+    ]
+  },
+  {
     "albumId": "7fRrTyKvE4Skh93v97gtcU",
     "title": "dont smile at me",
     "artist": "Billie Eilish",
