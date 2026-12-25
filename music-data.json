@@ -1,5 +1,20 @@
 [
   {
+    "albumId": "63MKT9hwmiMFFdFp5SdB1p",
+    "title": "Under The Mistletoe (Deluxe Edition)",
+    "artist": "Justin Bieber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273af0aff7f601df9ed6d2d531d",
+    "spotifyUrl": "https://open.spotify.com/album/63MKT9hwmiMFFdFp5SdB1p",
+    "playedAt": "2026-12-25T09:38:08.938Z",
+    "tracks": [
+      {
+        "id": "7xapw9Oy21WpfEcib2ErSA",
+        "name": "Mistletoe",
+        "playedAt": "2026-12-25T09:38:08.938Z"
+      }
+    ]
+  },
+  {
     "albumId": "4GY60ykk0N26QEq20peBIF",
     "title": "CHAIR",
     "artist": "Barbara Pravi",
@@ -16217,21 +16232,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2738a85ce8e36bfbd60ce251ad5",
     "spotifyUrl": "https://open.spotify.com/album/0JLkr7dK5UuhWsPq9xCa2w",
     "playedAt": "2026-12-04T09:51:31.175Z"
-  },
-  {
-    "albumId": "6C91Sp5eJ1LPEFuSoEf5vw",
-    "title": "Emozioni",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733828e35888244c53204da1c3",
-    "spotifyUrl": "https://open.spotify.com/album/6C91Sp5eJ1LPEFuSoEf5vw",
-    "playedAt": "2026-12-04T09:03:31.622Z"
-  },
-  {
-    "albumId": "204pS19s4av4IV22w9jaVb",
-    "title": "Il nostro caro angelo (2019 Remastered Version)",
-    "artist": "Lucio Battisti",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ba23ecff9298d99b2e6664e4",
-    "spotifyUrl": "https://open.spotify.com/album/204pS19s4av4IV22w9jaVb",
-    "playedAt": "2026-12-04T09:00:37.465Z"
   }
 ]
