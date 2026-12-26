@@ -1,5 +1,310 @@
 [
   {
+    "albumId": "5vmJ1xWkA9gU8IBSn6gAck",
+    "title": "From My Side",
+    "artist": "Karly Bowman",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736f036745ab0e2a1a57710702",
+    "spotifyUrl": "https://open.spotify.com/album/5vmJ1xWkA9gU8IBSn6gAck",
+    "playedAt": "2026-12-25T23:18:46.652Z",
+    "tracks": [
+      {
+        "id": "0PuPIQIsX4RfzWJWjuBtRg",
+        "name": "Rust",
+        "playedAt": "2026-12-25T23:18:46.652Z"
+      }
+    ]
+  },
+  {
+    "albumId": "58AdjTqNfxurQmZue8fcUG",
+    "title": "The Bar",
+    "artist": "Niamh McCrystal",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b6b58ad2cd1ebe747eabf620",
+    "spotifyUrl": "https://open.spotify.com/album/58AdjTqNfxurQmZue8fcUG",
+    "playedAt": "2026-12-25T23:18:04.636Z",
+    "tracks": [
+      {
+        "id": "1BCWSudQGW5aXXQUtZUPyC",
+        "name": "The Bar",
+        "playedAt": "2026-12-25T23:18:04.636Z"
+      }
+    ]
+  },
+  {
+    "albumId": "52Kcim8psSCfCJN2kktKDj",
+    "title": "Blood Harmony (Deluxe)",
+    "artist": "FINNEAS",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733e21a8c14f533edf876be407",
+    "spotifyUrl": "https://open.spotify.com/album/52Kcim8psSCfCJN2kktKDj",
+    "playedAt": "2026-12-25T22:13:05.705Z",
+    "tracks": [
+      {
+        "id": "7zw6nQHTwml1mVuQDf5V6k",
+        "name": "Break My Heart Again",
+        "playedAt": "2026-12-25T22:13:05.705Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6fwjLcIzNrgIxhqSVPcPTX",
+    "title": "Seek For Maktoop",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738abe90ad2c4169741705a4ad",
+    "spotifyUrl": "https://open.spotify.com/album/6fwjLcIzNrgIxhqSVPcPTX",
+    "playedAt": "2026-12-25T21:59:43.601Z",
+    "tracks": [
+      {
+        "id": "2sTP6ghDk046UnBZqsLyyO",
+        "name": "Gou Talk",
+        "playedAt": "2026-12-25T21:59:43.601Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3En8b4F335t5ZTBj6EtdYB",
+    "title": "Nj\u00eb Filxhan U Bo Sebep",
+    "artist": "Artiola Toska",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27323281aaac50f18fb97fe0cb5",
+    "spotifyUrl": "https://open.spotify.com/album/3En8b4F335t5ZTBj6EtdYB",
+    "playedAt": "2026-12-25T19:44:50.111Z",
+    "tracks": [
+      {
+        "id": "4j41avvSWcsSgEABh7buZs",
+        "name": "Njof Dy \u00c7una Sevdali",
+        "playedAt": "2026-12-25T19:44:50.111Z"
+      },
+      {
+        "id": "0BounW0eQo2SIrleZwMPKT",
+        "name": "K\u00ebng\u00eb Dasme",
+        "playedAt": "2026-12-25T19:27:57.824Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7BZehkZsOqXWfq8QvipIQC",
+    "title": "Goc Tirane jam",
+    "artist": "Artiola Toska",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ecec3947eca564f550f1fb2a",
+    "spotifyUrl": "https://open.spotify.com/album/7BZehkZsOqXWfq8QvipIQC",
+    "playedAt": "2026-12-25T19:40:35.918Z",
+    "tracks": [
+      {
+        "id": "3naV7T8yhn46if6Mmv88dL",
+        "name": "Goc Tirane jam",
+        "playedAt": "2026-12-25T19:40:35.918Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4tDWFo1rHg3yPp84sLxYpp",
+    "title": "Dea Hite",
+    "artist": "Sabri Fejzullahu, Sinan Vllasaliu, Afrim Muciqi, Ermal Fejzullahu",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27322c62c8a4d6b0cca361c6694",
+    "spotifyUrl": "https://open.spotify.com/album/4tDWFo1rHg3yPp84sLxYpp",
+    "playedAt": "2026-12-25T19:36:17.133Z",
+    "tracks": [
+      {
+        "id": "4dQwFApQfz9gqtzazQfzS6",
+        "name": "Potpuri",
+        "playedAt": "2026-12-25T19:36:17.133Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4vApe1fnASrWRWc9tqvUR2",
+    "title": "Mirmengjes Dashni",
+    "artist": "Artiola Toska, Bruno",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273396b1717acd7f96b07a3fa24",
+    "spotifyUrl": "https://open.spotify.com/album/4vApe1fnASrWRWc9tqvUR2",
+    "playedAt": "2026-12-25T19:31:03.901Z",
+    "tracks": [
+      {
+        "id": "3x7JGvSp7ymefGNSugEyf8",
+        "name": "Mirmengjes Dashni",
+        "playedAt": "2026-12-25T19:31:03.901Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4aEarjnF0JTMQvFCdEwSdH",
+    "title": "Pushimet verore",
+    "artist": "Ylli Baka",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273022873ae3d4953cbdda857f7",
+    "spotifyUrl": "https://open.spotify.com/album/4aEarjnF0JTMQvFCdEwSdH",
+    "playedAt": "2026-12-25T19:22:56.027Z",
+    "tracks": [
+      {
+        "id": "2LmVVd3z0XcojBFNDbATHO",
+        "name": "Pushimet verore",
+        "playedAt": "2026-12-25T19:22:56.027Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1J3AbdMbKWgNfpH4aSHbBp",
+    "title": "Dashuri E Ndaluar",
+    "artist": "Astrit Mulaj",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27324df7bcc847d257fe3e4e91a",
+    "spotifyUrl": "https://open.spotify.com/album/1J3AbdMbKWgNfpH4aSHbBp",
+    "playedAt": "2026-12-25T19:19:49.426Z",
+    "tracks": [
+      {
+        "id": "5YcOp7nFCFZgIlLG68Zm2B",
+        "name": "Mos Moj Moter",
+        "playedAt": "2026-12-25T19:19:49.426Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5CBDc4ACrRkOOGWRkqanzY",
+    "title": "Me Thote Zemra",
+    "artist": "Eli Fara",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f7cfea071bb2a79f49bad642",
+    "spotifyUrl": "https://open.spotify.com/album/5CBDc4ACrRkOOGWRkqanzY",
+    "playedAt": "2026-12-25T19:16:01.331Z",
+    "tracks": [
+      {
+        "id": "2EzGN4fBSrxnXxV6kaFArU",
+        "name": "Osman Taka",
+        "playedAt": "2026-12-25T19:16:01.331Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4AyOzH99o8LIaoelWvorBW",
+    "title": "Te ka lali shpirt",
+    "artist": "Silva Gunbardhi, Mandi, Dafi Derti",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731cfd696de05cda31d6a683de",
+    "spotifyUrl": "https://open.spotify.com/album/4AyOzH99o8LIaoelWvorBW",
+    "playedAt": "2026-12-25T19:11:31.886Z",
+    "tracks": [
+      {
+        "id": "3JusJKjcAkPhgMOtbuEnH3",
+        "name": "Te ka lali shpirt",
+        "playedAt": "2026-12-25T19:11:31.886Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5trUrwcMrZy4YDulbXCfnb",
+    "title": "Beqaria sot mbaroi",
+    "artist": "Valbona Mema",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738e48abdd23a13d4b341dd799",
+    "spotifyUrl": "https://open.spotify.com/album/5trUrwcMrZy4YDulbXCfnb",
+    "playedAt": "2026-12-25T19:05:05.380Z",
+    "tracks": [
+      {
+        "id": "5ywAywiUbjGfy5weY8WD3C",
+        "name": "Beqaria sot mbaroi",
+        "playedAt": "2026-12-25T19:05:05.380Z"
+      }
+    ]
+  },
+  {
+    "albumId": "269un1qlWuGHR81SPyKcTb",
+    "title": "Tate du fuston",
+    "artist": "Valbona Mema",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27343e0c744e0dfb9151f0e26b5",
+    "spotifyUrl": "https://open.spotify.com/album/269un1qlWuGHR81SPyKcTb",
+    "playedAt": "2026-12-25T19:01:36.627Z",
+    "tracks": [
+      {
+        "id": "70JFMTpgyDFRVLD8mdhrWo",
+        "name": "Tate du fuston",
+        "playedAt": "2026-12-25T19:01:36.627Z"
+      }
+    ]
+  },
+  {
+    "albumId": "11QgqgF2VUhGR8FYyjNU75",
+    "title": "Moj shami e kuqe",
+    "artist": "Valbona Mema",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736464c41819db855bfb154e87",
+    "spotifyUrl": "https://open.spotify.com/album/11QgqgF2VUhGR8FYyjNU75",
+    "playedAt": "2026-12-25T18:55:24.973Z",
+    "tracks": [
+      {
+        "id": "56J7xCIVNuYzIEEYgmnqeP",
+        "name": "Moj shami e kuqe",
+        "playedAt": "2026-12-25T18:55:24.973Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7tdkVjHedN6TkDjHp33SMM",
+    "title": "Goc Tirone",
+    "artist": "Sinan Hoxha",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c274c9ea5f46292f94295e17",
+    "spotifyUrl": "https://open.spotify.com/album/7tdkVjHedN6TkDjHp33SMM",
+    "playedAt": "2026-12-25T18:50:25.429Z",
+    "tracks": [
+      {
+        "id": "0Z6RpS8ObUY5hh2zD563EN",
+        "name": "Goc Tirone",
+        "playedAt": "2026-12-25T18:50:25.429Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4uiFVKfI35bG2zGyTnYTqr",
+    "title": "Syte blu",
+    "artist": "Sinan Hoxha",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273020deb25c1bea7c86f317aeb",
+    "spotifyUrl": "https://open.spotify.com/album/4uiFVKfI35bG2zGyTnYTqr",
+    "playedAt": "2026-12-25T18:46:37.358Z",
+    "tracks": [
+      {
+        "id": "0HM2N8ujvn6gOa95QB5zLQ",
+        "name": "Syte blu",
+        "playedAt": "2026-12-25T18:46:37.358Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2gxD1cwhQIFBeb3c0oHaNA",
+    "title": "Kuror\u00eb Dashurie",
+    "artist": "Shkelzen Jetishi Xeni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27391ddbe31f960d122ba1e14f9",
+    "spotifyUrl": "https://open.spotify.com/album/2gxD1cwhQIFBeb3c0oHaNA",
+    "playedAt": "2026-12-25T18:42:58.684Z",
+    "tracks": [
+      {
+        "id": "6lQxY8gxOTBogUeaWZa7mF",
+        "name": "Napoloni",
+        "playedAt": "2026-12-25T18:42:58.684Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2CMw2SYibKOEHP1ENf16Zb",
+    "title": "Ce ka nena nje vajze te bukur",
+    "artist": "Altin Shira",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2733a8b66e6c2b0f58166f43a99",
+    "spotifyUrl": "https://open.spotify.com/album/2CMw2SYibKOEHP1ENf16Zb",
+    "playedAt": "2026-12-25T18:35:49.942Z",
+    "tracks": [
+      {
+        "id": "11MTGyHNgTBgijl9JGNKue",
+        "name": "Ce ka nena nje vajze te bukur",
+        "playedAt": "2026-12-25T18:35:49.942Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7xl50xr9NDkd3i2kBbzsNZ",
+    "title": "Stadium Arcadium",
+    "artist": "Red Hot Chili Peppers",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27309fd83d32aee93dceba78517",
+    "spotifyUrl": "https://open.spotify.com/album/7xl50xr9NDkd3i2kBbzsNZ",
+    "playedAt": "2026-12-25T14:49:49.053Z",
+    "tracks": [
+      {
+        "id": "2aibwv5hGXSgw7Yru8IYTO",
+        "name": "Snow (Hey Oh)",
+        "playedAt": "2026-12-25T14:49:49.053Z"
+      }
+    ]
+  },
+  {
     "albumId": "2Icj1icvgq6UGaBFxBr2Lq",
     "title": "Christmas Lofi",
     "artist": "Fluffy",
@@ -16374,157 +16679,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2736942dc968f8c840b3f1e2a78",
     "spotifyUrl": "https://open.spotify.com/album/3XbnEhHfRPCWh31s2PazUt",
     "playedAt": "2026-12-05T11:39:33.257Z"
-  },
-  {
-    "albumId": "2CNuOGKjlE5KqjcfxMMJPK",
-    "title": "Io Sono",
-    "artist": "Olly, Yanomi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27342c2d4a0c564da278376914d",
-    "spotifyUrl": "https://open.spotify.com/album/2CNuOGKjlE5KqjcfxMMJPK",
-    "playedAt": "2026-12-04T20:02:46.369Z"
-  },
-  {
-    "albumId": "2FT4zvCc1vD2JdW8usqezZ",
-    "title": "Aletheia",
-    "artist": "Izi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27302785be7da43dd6e62ebcb49",
-    "spotifyUrl": "https://open.spotify.com/album/2FT4zvCc1vD2JdW8usqezZ",
-    "playedAt": "2026-12-04T20:00:02.442Z"
-  },
-  {
-    "albumId": "2KSgLz5sGXzy0pfqQKNvJO",
-    "title": "Pizzicato",
-    "artist": "Izi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273951b7e83e51a61f45c5d7474",
-    "spotifyUrl": "https://open.spotify.com/album/2KSgLz5sGXzy0pfqQKNvJO",
-    "playedAt": "2026-12-04T19:56:21.853Z"
-  },
-  {
-    "albumId": "0w267xHWJikkEIcQgfhezx",
-    "title": "Evergreen",
-    "artist": "Calcutta ",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732a7922dc3a775970e2eb96dc",
-    "spotifyUrl": "https://open.spotify.com/album/0w267xHWJikkEIcQgfhezx",
-    "playedAt": "2026-12-04T19:45:02.864Z"
-  },
-  {
-    "albumId": "5E8onkjoxApLnPuCau0GbZ",
-    "title": "Biglietto di solo ritorno",
-    "artist": "Gio Evan",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ac90dfa36b7503621beb1d44",
-    "spotifyUrl": "https://open.spotify.com/album/5E8onkjoxApLnPuCau0GbZ",
-    "playedAt": "2026-12-04T19:41:42.052Z"
-  },
-  {
-    "albumId": "2yNaksHgeMQM9Quse463b5",
-    "title": "Is This It",
-    "artist": "The Strokes",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a388a3f20d1bf2123249cc79",
-    "spotifyUrl": "https://open.spotify.com/album/2yNaksHgeMQM9Quse463b5",
-    "playedAt": "2026-12-04T19:37:37.608Z"
-  },
-  {
-    "albumId": "77hvvsN4phjkEPKpsfmaua",
-    "title": "MDMA",
-    "artist": "Giuse The Lizia, ARIETE",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a6ffeec4182984f2566b3031",
-    "spotifyUrl": "https://open.spotify.com/album/77hvvsN4phjkEPKpsfmaua",
-    "playedAt": "2026-12-04T19:33:53.154Z"
-  },
-  {
-    "albumId": "2nbjV1C5kjFsPQ7LThEaRi",
-    "title": "Belvedere",
-    "artist": "Galeffi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2733316884e3878a12d182c2b0b",
-    "spotifyUrl": "https://open.spotify.com/album/2nbjV1C5kjFsPQ7LThEaRi",
-    "playedAt": "2026-12-04T19:30:50.553Z"
-  },
-  {
-    "albumId": "1Y0HxgNM9X6RiMEA2d3dzG",
-    "title": "Natura Viva",
-    "artist": "Eugenio In Via Di Gioia",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27315780e3496c9fec45bdfdbb4",
-    "spotifyUrl": "https://open.spotify.com/album/1Y0HxgNM9X6RiMEA2d3dzG",
-    "playedAt": "2026-12-04T19:27:02.501Z"
-  },
-  {
-    "albumId": "6o86bV7TAt5x4exc2qLDqC",
-    "title": "Actual Life (April 14 - December 17 2020)",
-    "artist": "Fred again..",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273723d4df900fd02eff83579d9",
-    "spotifyUrl": "https://open.spotify.com/album/6o86bV7TAt5x4exc2qLDqC",
-    "playedAt": "2026-12-04T19:20:52.415Z"
-  },
-  {
-    "albumId": "2ClZ9xWAYg1BH8zkR96dJo",
-    "title": "USB",
-    "artist": "Fred again.., BIA",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2734018b70099d433d9c8aabb12",
-    "spotifyUrl": "https://open.spotify.com/album/2ClZ9xWAYg1BH8zkR96dJo",
-    "playedAt": "2026-12-04T19:11:14.302Z"
-  },
-  {
-    "albumId": "6jjjZmKrFTfysFwKc9yt19",
-    "title": "Kuq e Zi",
-    "artist": "Elvana Gjata, Flori Mumajesi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27341e7130322128029c9060157",
-    "spotifyUrl": "https://open.spotify.com/album/6jjjZmKrFTfysFwKc9yt19",
-    "playedAt": "2026-12-04T19:08:21.948Z"
-  },
-  {
-    "albumId": "00ALxUXwprONphiPixCN0l",
-    "title": "Indaco",
-    "artist": "Drast",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732bd512f978b44158e9cd00b6",
-    "spotifyUrl": "https://open.spotify.com/album/00ALxUXwprONphiPixCN0l",
-    "playedAt": "2026-12-04T19:03:55.841Z"
-  },
-  {
-    "albumId": "20HEHCknEVHTez1OI0MFiC",
-    "title": "The Epilogue (Deluxe)",
-    "artist": "Dean Lewis",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27362cdaa2e3cd529259e7fa848",
-    "spotifyUrl": "https://open.spotify.com/album/20HEHCknEVHTez1OI0MFiC",
-    "playedAt": "2026-12-04T19:01:12.369Z"
-  },
-  {
-    "albumId": "7fZKtzZAsfH0kzeTivu5TG",
-    "title": "Slime & B",
-    "artist": "Chris Brown, Young Thug",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273bff2af834c576eaab5bc4d0f",
-    "spotifyUrl": "https://open.spotify.com/album/7fZKtzZAsfH0kzeTivu5TG",
-    "playedAt": "2026-12-04T18:58:41.119Z"
-  },
-  {
-    "albumId": "5jJXDZo4k8z4eMWB9ZxjDX",
-    "title": "Eterno Agosto",
-    "artist": "Alvaro Soler, Paty Cant\u00fa",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273b64dae8a500b06da4b5216a5",
-    "spotifyUrl": "https://open.spotify.com/album/5jJXDZo4k8z4eMWB9ZxjDX",
-    "playedAt": "2026-12-04T18:43:24.722Z"
-  },
-  {
-    "albumId": "6RrLNb1yCXrTQ5d7oGNqIo",
-    "title": "Il primo amore",
-    "artist": "Olly, Yanomi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273428140667cc3dac4d56f4d2e",
-    "spotifyUrl": "https://open.spotify.com/album/6RrLNb1yCXrTQ5d7oGNqIo",
-    "playedAt": "2026-12-04T18:38:48.311Z"
-  },
-  {
-    "albumId": "0JxgRDaUcyxTpzuE56jL5V",
-    "title": "Extranjero",
-    "artist": "\u00cd\u00f1igo Quintero",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273734455be22e1df611e155861",
-    "spotifyUrl": "https://open.spotify.com/album/0JxgRDaUcyxTpzuE56jL5V",
-    "playedAt": "2026-12-04T18:32:51.159Z"
-  },
-  {
-    "albumId": "7jwqS2kGoflCHxaMdgPn0x",
-    "title": "Non so chi ha creato il mondo ma so che era innamorato",
-    "artist": "Alfa",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730cb0b554ab60bdae9819e50e",
-    "spotifyUrl": "https://open.spotify.com/album/7jwqS2kGoflCHxaMdgPn0x",
-    "playedAt": "2026-12-04T18:30:17.829Z"
   }
 ]
