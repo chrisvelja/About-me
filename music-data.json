@@ -1,5 +1,240 @@
 [
   {
+    "albumId": "2dd0tiC5EWGCKRI3OnFmn9",
+    "title": "L'indispensabile",
+    "artist": "Vinicio Capossela",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738fcc930f4d7635f6bc36457e",
+    "spotifyUrl": "https://open.spotify.com/album/2dd0tiC5EWGCKRI3OnFmn9",
+    "playedAt": "2026-12-26T18:48:45.917Z",
+    "tracks": [
+      {
+        "id": "0uLNt9V8XTHreZzSo2qJGw",
+        "name": "Si \u00e8 spento il sole",
+        "playedAt": "2026-12-26T18:48:45.917Z"
+      }
+    ]
+  },
+  {
+    "albumId": "640jM4slSZl91IHfX0CiWH",
+    "title": "Il mio canto libero",
+    "artist": "Lucio Battisti",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c47a0e9f35a440685f8c961e",
+    "spotifyUrl": "https://open.spotify.com/album/640jM4slSZl91IHfX0CiWH",
+    "playedAt": "2026-12-26T18:46:21.052Z",
+    "tracks": [
+      {
+        "id": "2SvXqxiG2ntfkEWvuABT7u",
+        "name": "Il mio canto libero",
+        "playedAt": "2026-12-26T18:46:21.052Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1Ye4Fpcso9kRhVV7ameMAj",
+    "title": "Una Sera Con Gino Paoli",
+    "artist": "Gino Paoli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731e720f80782458f41d46a9c7",
+    "spotifyUrl": "https://open.spotify.com/album/1Ye4Fpcso9kRhVV7ameMAj",
+    "playedAt": "2026-12-26T18:41:12.004Z",
+    "tracks": [
+      {
+        "id": "1f08sBI8nFXyQIU6FmOxSn",
+        "name": "La gatta",
+        "playedAt": "2026-12-26T18:41:12.004Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1m6fY9zqbgaRREkVYCQeM1",
+    "title": "Colpa D' Alfredo",
+    "artist": "Vasco Rossi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737e1f6369cabe47c9d0234bee",
+    "spotifyUrl": "https://open.spotify.com/album/1m6fY9zqbgaRREkVYCQeM1",
+    "playedAt": "2026-12-26T18:38:47.905Z",
+    "tracks": [
+      {
+        "id": "4AHYOkXx4thKp2nlfTimFh",
+        "name": "Non l'hai mica capito",
+        "playedAt": "2026-12-26T18:38:47.905Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5ceNM9uZ0CEA51GMYH4Chv",
+    "title": "Il paese dei bambini con la testa",
+    "artist": "Daisy Lumini, Beppe Chierici",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739ef93296d103ef2c3d3997f7",
+    "spotifyUrl": "https://open.spotify.com/album/5ceNM9uZ0CEA51GMYH4Chv",
+    "playedAt": "2026-12-26T18:34:56.422Z",
+    "tracks": [
+      {
+        "id": "6Ou8qozZGqUeWKNQRUbmBA",
+        "name": "La storia dell'uomo ricco",
+        "playedAt": "2026-12-26T18:34:56.422Z"
+      }
+    ]
+  },
+  {
+    "albumId": "53HqT53w2cGXc6uo6IYjON",
+    "title": "Un Paese Ci Vuole",
+    "artist": "Dimartino",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730926ac9b12809dd16471f135",
+    "spotifyUrl": "https://open.spotify.com/album/53HqT53w2cGXc6uo6IYjON",
+    "playedAt": "2026-12-26T18:32:36.811Z",
+    "tracks": [
+      {
+        "id": "3xj0PcQPiTjCMhqioB7sVY",
+        "name": "I Calendari",
+        "playedAt": "2026-12-26T18:32:36.811Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4H1Hn8NSor46xEKRIk1cdi",
+    "title": "Gira Che Ti Rigira Amore Bello",
+    "artist": "Claudio Baglioni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273310142dd8a143a65e9af5e2c",
+    "spotifyUrl": "https://open.spotify.com/album/4H1Hn8NSor46xEKRIk1cdi",
+    "playedAt": "2026-12-26T18:28:59.810Z",
+    "tracks": [
+      {
+        "id": "3R8BUVpkyfkDBeXQAFH1mw",
+        "name": "Amore bello",
+        "playedAt": "2026-12-26T18:28:59.810Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7f2LEelbgutwJ2FR4ew1xr",
+    "title": "Asile's World",
+    "artist": "Elisa",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ac4eb206a7d59330e0f0d715",
+    "spotifyUrl": "https://open.spotify.com/album/7f2LEelbgutwJ2FR4ew1xr",
+    "playedAt": "2026-12-26T18:23:10.645Z",
+    "tracks": [
+      {
+        "id": "7vDkQi3MlG9mFctViM7HQ2",
+        "name": "Luce (Tramonti A Nord Est)",
+        "playedAt": "2026-12-26T18:23:10.645Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5MHO15wZxm98p6BF4uAO5V",
+    "title": "TuttoVenditti",
+    "artist": "Antonello Venditti",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f34b471361a066c7ed2f3e02",
+    "spotifyUrl": "https://open.spotify.com/album/5MHO15wZxm98p6BF4uAO5V",
+    "playedAt": "2026-12-26T18:18:45.614Z",
+    "tracks": [
+      {
+        "id": "0RXag5aDZzFBBgQguKxPKL",
+        "name": "Notte prima degli esami",
+        "playedAt": "2026-12-26T18:18:45.614Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6KrOcnspH3DsfYWxRtxjw8",
+    "title": "Tutti Qui",
+    "artist": "Claudio Baglioni",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273287cd8cf7f2dc277db7070a0",
+    "spotifyUrl": "https://open.spotify.com/album/6KrOcnspH3DsfYWxRtxjw8",
+    "playedAt": "2026-12-26T18:03:23.959Z",
+    "tracks": [
+      {
+        "id": "6Hw9oznjBKnobCRieldN4e",
+        "name": "Avrai",
+        "playedAt": "2026-12-26T18:03:23.959Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4eO6FJ1u3UkTlDJJGVOd1Z",
+    "title": "Umanamente uomo: il sogno",
+    "artist": "Lucio Battisti",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e2035dda3787b88c64e44ab6",
+    "spotifyUrl": "https://open.spotify.com/album/4eO6FJ1u3UkTlDJJGVOd1Z",
+    "playedAt": "2026-12-26T17:58:02.723Z",
+    "tracks": [
+      {
+        "id": "5odtVIhEujejNnxSJCgpCa",
+        "name": "I giardini di marzo - Remastered",
+        "playedAt": "2026-12-26T17:58:02.723Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1yCeu9XvzhdOkH5GuZQRNo",
+    "title": "A Casa Tutto Bene",
+    "artist": "Brunori Sas",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738fa5929955ef6ac8a99499af",
+    "spotifyUrl": "https://open.spotify.com/album/1yCeu9XvzhdOkH5GuZQRNo",
+    "playedAt": "2026-12-26T17:52:30.867Z",
+    "tracks": [
+      {
+        "id": "1mm53EPuBqamMLCr0AoCQS",
+        "name": "La Verit\u00e0",
+        "playedAt": "2026-12-26T17:52:30.867Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0ad1DSuEgQce3MSSI5CU9k",
+    "title": "My Moon My Man",
+    "artist": "FINNEAS",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735b7f3cea5dece8e6f1fc74bf",
+    "spotifyUrl": "https://open.spotify.com/album/0ad1DSuEgQce3MSSI5CU9k",
+    "playedAt": "2026-12-26T17:21:14.875Z",
+    "tracks": [
+      {
+        "id": "3VYSKGBdjbGC4owpHULCPe",
+        "name": "My Moon My Man",
+        "playedAt": "2026-12-26T17:21:14.875Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1xJHno7SmdVtZAtXbdbDZp",
+    "title": "GUTS",
+    "artist": "Olivia Rodrigo",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e85259a1cae29a8d91f2093d",
+    "spotifyUrl": "https://open.spotify.com/album/1xJHno7SmdVtZAtXbdbDZp",
+    "playedAt": "2026-12-26T17:17:52.151Z",
+    "tracks": [
+      {
+        "id": "6W9l02gRsXVxzIuQC1oc1X",
+        "name": "pretty isn\u2019t pretty",
+        "playedAt": "2026-12-26T17:17:52.151Z"
+      },
+      {
+        "id": "3Nl5OkkmS5DaBZvuYofpAt",
+        "name": "the grudge",
+        "playedAt": "2026-12-26T17:05:55.078Z"
+      },
+      {
+        "id": "6QT6j7rKt7Vk3IuV2AUO9W",
+        "name": "lacy",
+        "playedAt": "2026-12-26T16:51:08.971Z"
+      },
+      {
+        "id": "34sOdxWu9FljH84UXdRwu1",
+        "name": "all-american bitch",
+        "playedAt": "2026-12-26T16:37:40.107Z"
+      },
+      {
+        "id": "3IX0yuEVvDbnqUwMBB3ouC",
+        "name": "bad idea right?",
+        "playedAt": "2026-12-26T16:12:19.056Z"
+      },
+      {
+        "id": "1kuGVB7EU95pJObxwvfwKS",
+        "name": "vampire",
+        "playedAt": "2026-12-26T15:11:28.061Z"
+      }
+    ]
+  },
+  {
     "albumId": "2UG6T6f0Qc9SaBCIcaviLM",
     "title": "Teenage Dream",
     "artist": "Katy Perry",
@@ -66,41 +301,6 @@
         "id": "5vTSnZTmS1gMiWuA9kDE19",
         "name": "Futile Devices (Doveman Remix)",
         "playedAt": "2026-12-26T17:08:11.076Z"
-      }
-    ]
-  },
-  {
-    "albumId": "1xJHno7SmdVtZAtXbdbDZp",
-    "title": "GUTS",
-    "artist": "Olivia Rodrigo",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273e85259a1cae29a8d91f2093d",
-    "spotifyUrl": "https://open.spotify.com/album/1xJHno7SmdVtZAtXbdbDZp",
-    "playedAt": "2026-12-26T17:05:55.078Z",
-    "tracks": [
-      {
-        "id": "3Nl5OkkmS5DaBZvuYofpAt",
-        "name": "the grudge",
-        "playedAt": "2026-12-26T17:05:55.078Z"
-      },
-      {
-        "id": "6QT6j7rKt7Vk3IuV2AUO9W",
-        "name": "lacy",
-        "playedAt": "2026-12-26T16:51:08.971Z"
-      },
-      {
-        "id": "34sOdxWu9FljH84UXdRwu1",
-        "name": "all-american bitch",
-        "playedAt": "2026-12-26T16:37:40.107Z"
-      },
-      {
-        "id": "3IX0yuEVvDbnqUwMBB3ouC",
-        "name": "bad idea right?",
-        "playedAt": "2026-12-26T16:12:19.056Z"
-      },
-      {
-        "id": "1kuGVB7EU95pJObxwvfwKS",
-        "name": "vampire",
-        "playedAt": "2026-12-26T15:11:28.061Z"
       }
     ]
   },
