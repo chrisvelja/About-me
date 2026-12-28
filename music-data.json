@@ -1,5 +1,215 @@
 [
   {
+    "albumId": "6vWC8MCxhr10fOCQ8xY75u",
+    "title": "Io non mi sento Italiano",
+    "artist": "Giorgio Gaber",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273dd8514b714d892699a2716a3",
+    "spotifyUrl": "https://open.spotify.com/album/6vWC8MCxhr10fOCQ8xY75u",
+    "playedAt": "2026-12-28T10:47:53.128Z",
+    "tracks": [
+      {
+        "id": "70A4ahKy4VukH43dbG4Qc0",
+        "name": "Io non mi sento italiano",
+        "playedAt": "2026-12-28T10:47:53.128Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0mx6pfETMp3ppUReLXFotH",
+    "title": "Un meraviglioso declino",
+    "artist": "Colapesce",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e7598f7d30224608183f01fb",
+    "spotifyUrl": "https://open.spotify.com/album/0mx6pfETMp3ppUReLXFotH",
+    "playedAt": "2026-12-28T10:43:01.902Z",
+    "tracks": [
+      {
+        "id": "50VTUYUpzCDJcdmqE7MkeK",
+        "name": "Satellite",
+        "playedAt": "2026-12-28T10:43:01.902Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4NUtQMEKkGFku8Y99xQt2L",
+    "title": "La Storia",
+    "artist": "Rino Gaetano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2730eda4e22b2f4581999672d65",
+    "spotifyUrl": "https://open.spotify.com/album/4NUtQMEKkGFku8Y99xQt2L",
+    "playedAt": "2026-12-28T10:23:56.939Z",
+    "tracks": [
+      {
+        "id": "1L9m2l2lhXgQ3GwmmCx3OK",
+        "name": "Ma il cielo \u00e8 sempre pi\u00f9 blu",
+        "playedAt": "2026-12-28T10:23:56.939Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0lVUjh0JQVfpUlengR8PwQ",
+    "title": "Cosa Faremo Da Grandi?",
+    "artist": "Lucio Corsi",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27355d1a3f1c3006f756eae1f2e",
+    "spotifyUrl": "https://open.spotify.com/album/0lVUjh0JQVfpUlengR8PwQ",
+    "playedAt": "2026-12-28T10:19:23.673Z",
+    "tracks": [
+      {
+        "id": "6E5ZSczNI6Y6EvXg0cMtLp",
+        "name": "Trieste",
+        "playedAt": "2026-12-28T10:19:23.673Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6Ws5YQCEOfwmpTK01EALgv",
+    "title": "L'Imboscata",
+    "artist": "Franco Battiato",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d75b1d231a3f464eaa09071f",
+    "spotifyUrl": "https://open.spotify.com/album/6Ws5YQCEOfwmpTK01EALgv",
+    "playedAt": "2026-12-28T10:15:59.141Z",
+    "tracks": [
+      {
+        "id": "3sc9YIcDSPCXsQ0zzX3JLW",
+        "name": "La Cura",
+        "playedAt": "2026-12-28T10:15:59.141Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5r42vq8BRvIx1uT6H7jKzG",
+    "title": "Maremma",
+    "artist": "Daisy Lumini",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736e952e648446c0eceadec0cf",
+    "spotifyUrl": "https://open.spotify.com/album/5r42vq8BRvIx1uT6H7jKzG",
+    "playedAt": "2026-12-28T10:11:55.302Z",
+    "tracks": [
+      {
+        "id": "1eQZ2snJGFlWi2wHiJSmZo",
+        "name": "Cade l'uliva",
+        "playedAt": "2026-12-28T10:11:55.302Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1Z8UL8WI8OmzcrwHVgHv3j",
+    "title": "Basta Chiudere Gli Occhi",
+    "artist": "Gino Paoli",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27308c5860fad1d317338537d35",
+    "spotifyUrl": "https://open.spotify.com/album/1Z8UL8WI8OmzcrwHVgHv3j",
+    "playedAt": "2026-12-28T10:10:05.830Z",
+    "tracks": [
+      {
+        "id": "3DAFQyYYpTDEuChTS8eTU7",
+        "name": "Sapore di sale",
+        "playedAt": "2026-12-28T10:10:05.830Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1q9YENyHP8AZHj46FxuSgZ",
+    "title": "NUOVOSPAZIOTEMPO",
+    "artist": "Emma Nolde",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e5ade05272d51cdf977226b7",
+    "spotifyUrl": "https://open.spotify.com/album/1q9YENyHP8AZHj46FxuSgZ",
+    "playedAt": "2026-12-28T10:06:30.940Z",
+    "tracks": [
+      {
+        "id": "2AQZFafEie3MAAl2depILW",
+        "name": "Punto di vista (feat. Niccol\u00f2 Fabi)",
+        "playedAt": "2026-12-28T10:06:30.940Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4RhhEVTkZHjElP8TPfbzcB",
+    "title": "Storie Di Casa Mia",
+    "artist": "Lucio Dalla",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ff919b3b9eb0d006cea2fa2d",
+    "spotifyUrl": "https://open.spotify.com/album/4RhhEVTkZHjElP8TPfbzcB",
+    "playedAt": "2026-12-28T10:03:06.241Z",
+    "tracks": [
+      {
+        "id": "3yGyWqmw9eCQPdJJ6iJLWs",
+        "name": "4/3/1943",
+        "playedAt": "2026-12-28T10:03:06.241Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5LJfFPeNKEVoTYkGtNUvcp",
+    "title": "La Voce Del Padrone",
+    "artist": "Franco Battiato",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736eb302a8e5699610b8b01563",
+    "spotifyUrl": "https://open.spotify.com/album/5LJfFPeNKEVoTYkGtNUvcp",
+    "playedAt": "2026-12-28T09:59:23.127Z",
+    "tracks": [
+      {
+        "id": "4Z0i6Rngne0caiCwRIU6Qd",
+        "name": "Bandiera Bianca - Mix 2015",
+        "playedAt": "2026-12-28T09:59:23.127Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0tLp9D3eXCN6UjLYlyVtiO",
+    "title": "Edoardo Bennato",
+    "artist": "Edoardo Bennato",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739070b0f065f68a7972bbeada",
+    "spotifyUrl": "https://open.spotify.com/album/0tLp9D3eXCN6UjLYlyVtiO",
+    "playedAt": "2026-12-28T09:54:40.632Z",
+    "tracks": [
+      {
+        "id": "3KPEhB7AbIkDRy93rtZgJA",
+        "name": "L'isola che non c'\u00e8",
+        "playedAt": "2026-12-28T09:54:40.632Z"
+      }
+    ]
+  },
+  {
+    "albumId": "337FIRdreM3p4irs8hrMsX",
+    "title": "Vai mo' (2021 Remaster)",
+    "artist": "Pino Daniele",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273b20f3b01c4c9e2de48e2ab6c",
+    "spotifyUrl": "https://open.spotify.com/album/337FIRdreM3p4irs8hrMsX",
+    "playedAt": "2026-12-28T09:50:41.597Z",
+    "tracks": [
+      {
+        "id": "0HVvtZhPgnuR2Nia1x8zUX",
+        "name": "Yes I Know My Way - 2021 Remaster",
+        "playedAt": "2026-12-28T09:50:41.597Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5c1TMPBpOc4qJebACcOm7K",
+    "title": "Rimmel",
+    "artist": "Francesco De Gregori",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27361f0a08db269d1d99e913a58",
+    "spotifyUrl": "https://open.spotify.com/album/5c1TMPBpOc4qJebACcOm7K",
+    "playedAt": "2026-12-28T09:47:04.631Z",
+    "tracks": [
+      {
+        "id": "515XcapFOMtOOiGU31UqNp",
+        "name": "Rimmel",
+        "playedAt": "2026-12-28T09:47:04.631Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3mH6qwIy9crq0I9YQbOuDf",
+    "title": "Blonde",
+    "artist": "Frank Ocean",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273c5649add07ed3720be9d5526",
+    "spotifyUrl": "https://open.spotify.com/album/3mH6qwIy9crq0I9YQbOuDf",
+    "playedAt": "2026-12-28T09:42:51.938Z",
+    "tracks": [
+      {
+        "id": "19YKaevk2bce4odJkP5L22",
+        "name": "Nikes",
+        "playedAt": "2026-12-28T09:42:51.938Z"
+      }
+    ]
+  },
+  {
     "albumId": "5chTLnnxlxQVAgEv6YbEBe",
     "title": "Cigarettes After Sex",
     "artist": "Cigarettes After Sex",
