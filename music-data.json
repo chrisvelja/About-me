@@ -1,5 +1,155 @@
 [
   {
+    "albumId": "2FwGQqnjKIkxJjO0UnKMcH",
+    "title": "A New Orleans",
+    "artist": "Adriano Celentano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27348c3a490fc180766770a409b",
+    "spotifyUrl": "https://open.spotify.com/album/2FwGQqnjKIkxJjO0UnKMcH",
+    "playedAt": "2026-12-29T12:33:06.845Z",
+    "tracks": [
+      {
+        "id": "5VGSQRZxFzHtDiyqvmZflW",
+        "name": "Si \u00e8 spento il sole",
+        "playedAt": "2026-12-29T12:33:06.845Z"
+      }
+    ]
+  },
+  {
+    "albumId": "3CNQNrgdowydZLM9Ct9NpG",
+    "title": "Bar Della Rabbia",
+    "artist": "Mannarino",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736b58cd81f400b7761f8e5a8c",
+    "spotifyUrl": "https://open.spotify.com/album/3CNQNrgdowydZLM9Ct9NpG",
+    "playedAt": "2026-12-29T12:32:55.295Z",
+    "tracks": [
+      {
+        "id": "4wb3UG3WkhrvjkjhlBn7dQ",
+        "name": "Me So' Mbriacato",
+        "playedAt": "2026-12-29T12:32:55.295Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2flGwRFQCn9qZPvMbs1Rla",
+    "title": "24 mila baci - Aul\u00ec-Ul\u00e9",
+    "artist": "Adriano Celentano",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27312c74887b12762e0392f582e",
+    "spotifyUrl": "https://open.spotify.com/album/2flGwRFQCn9qZPvMbs1Rla",
+    "playedAt": "2026-12-29T12:29:26.895Z",
+    "tracks": [
+      {
+        "id": "3iqiLr7EYlMxL6pgNWrwJH",
+        "name": "24 mila baci",
+        "playedAt": "2026-12-29T12:29:26.895Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7eQ4IW0O3Hm0yivMJ3IIru",
+    "title": "Dallamericaruso",
+    "artist": "Lucio Dalla",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e6f5333c3a45af7ef0dbd619",
+    "spotifyUrl": "https://open.spotify.com/album/7eQ4IW0O3Hm0yivMJ3IIru",
+    "playedAt": "2026-12-29T12:27:07.493Z",
+    "tracks": [
+      {
+        "id": "6HYm04mKq02OtLMf6sGEFR",
+        "name": "Caruso",
+        "playedAt": "2026-12-29T12:27:07.493Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4O3H3CcqEyK7J5T7rhVf72",
+    "title": "Fabrizio De Andr\u00e9 Opere Complete",
+    "artist": "Fabrizio De Andr\u00e9",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273788e773b7e1a6fc48f4b6149",
+    "spotifyUrl": "https://open.spotify.com/album/4O3H3CcqEyK7J5T7rhVf72",
+    "playedAt": "2026-12-29T12:21:53.951Z",
+    "tracks": [
+      {
+        "id": "0i4mLwfyxnSSgF6hwIkU2L",
+        "name": "Il pescatore",
+        "playedAt": "2026-12-29T12:21:53.951Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6KQHrwJdcPIUx1mb97b1Nj",
+    "title": "It Makes You Forget (Itgehane)",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273ca6eb064be8e68ec47e621bd",
+    "spotifyUrl": "https://open.spotify.com/album/6KQHrwJdcPIUx1mb97b1Nj",
+    "playedAt": "2026-12-29T09:54:48.542Z",
+    "tracks": [
+      {
+        "id": "1GZJu6ciZ55S8Kp1s8Z5ex",
+        "name": "It Makes You Forget (Itgehane) - Edit",
+        "playedAt": "2026-12-29T09:54:48.542Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0bYW9weJ7SXRaBFbWuBQeI",
+    "title": "Starry Night",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739714a3b22d67b58b7f442818",
+    "spotifyUrl": "https://open.spotify.com/album/0bYW9weJ7SXRaBFbWuBQeI",
+    "playedAt": "2026-12-29T09:50:51.848Z",
+    "tracks": [
+      {
+        "id": "46KG2wmw38sYm1GoRHIsOW",
+        "name": "Starry Night",
+        "playedAt": "2026-12-29T09:50:51.848Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1roLEv2utEsKhcuKA6DnGc",
+    "title": "Han Jan",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736dc2a20e49bcadbd9f1349b0",
+    "spotifyUrl": "https://open.spotify.com/album/1roLEv2utEsKhcuKA6DnGc",
+    "playedAt": "2026-12-29T09:44:12.739Z",
+    "tracks": [
+      {
+        "id": "7Fx0ke7tQFhCd7CFDJKKE2",
+        "name": "Han Jan",
+        "playedAt": "2026-12-29T09:44:12.739Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6fwjLcIzNrgIxhqSVPcPTX",
+    "title": "Seek For Maktoop",
+    "artist": "Peggy Gou",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2738abe90ad2c4169741705a4ad",
+    "spotifyUrl": "https://open.spotify.com/album/6fwjLcIzNrgIxhqSVPcPTX",
+    "playedAt": "2026-12-29T09:33:05.694Z",
+    "tracks": [
+      {
+        "id": "2sTP6ghDk046UnBZqsLyyO",
+        "name": "Gou Talk",
+        "playedAt": "2026-12-29T09:33:05.694Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5qGS0DdXnuScfN17VkABJB",
+    "title": "Pyramids (Explicit)",
+    "artist": "Frank Ocean",
+    "cover": "https://i.scdn.co/image/ab6742d3000053b7af8b95df9d9ccd6cb9449e8f",
+    "spotifyUrl": "https://open.spotify.com/album/5qGS0DdXnuScfN17VkABJB",
+    "playedAt": "2026-12-28T22:58:05.301Z",
+    "tracks": [
+      {
+        "id": "35HR6d6gAhqHkE7yWAT5TQ",
+        "name": "Pyramids",
+        "playedAt": "2026-12-28T22:58:05.301Z"
+      }
+    ]
+  },
+  {
     "albumId": "1yCeu9XvzhdOkH5GuZQRNo",
     "title": "A Casa Tutto Bene",
     "artist": "Brunori Sas",
@@ -17434,69 +17584,5 @@
     "cover": "https://i.scdn.co/image/ab67616d0000b2733e2331ff09f59ea3c87fe5d6",
     "spotifyUrl": "https://open.spotify.com/album/67Evm6gPc9wFSUf1aXOrKO",
     "playedAt": "2026-12-08T15:03:33.030Z"
-  },
-  {
-    "albumId": "7gsWAHLeT0w7es6FofOXk1",
-    "title": "The Life Of Pablo",
-    "artist": "Kanye West",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2732a7db835b912dc5014bd37f4",
-    "spotifyUrl": "https://open.spotify.com/album/7gsWAHLeT0w7es6FofOXk1",
-    "playedAt": "2026-12-08T10:50:28.923Z"
-  },
-  {
-    "albumId": "4MmmI8sqP83TZzmg0AyTae",
-    "title": "Diari Aperti",
-    "artist": "Elisa",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273fff9bc2822b4dc258861b37d",
-    "spotifyUrl": "https://open.spotify.com/album/4MmmI8sqP83TZzmg0AyTae",
-    "playedAt": "2026-12-08T08:58:27.308Z"
-  },
-  {
-    "albumId": "7vbBdE3nPIuSsSMOMnNgCY",
-    "title": "Qui dove il mare luccica",
-    "artist": "Lucio Dalla",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273783955fc9c384e3ed4ab7754",
-    "spotifyUrl": "https://open.spotify.com/album/7vbBdE3nPIuSsSMOMnNgCY",
-    "playedAt": "2026-12-08T08:54:31.619Z"
-  },
-  {
-    "albumId": "2g4M3CgWB7pSaIDZY1oJzH",
-    "title": "L'Alba",
-    "artist": "Riccardo Cocciante",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2730679a2cb90e866cc851e0806",
-    "spotifyUrl": "https://open.spotify.com/album/2g4M3CgWB7pSaIDZY1oJzH",
-    "playedAt": "2026-12-08T08:51:19.353Z"
-  },
-  {
-    "albumId": "04v8KIBvsyz6OTvSSrBhkI",
-    "title": "SINCERO!",
-    "artist": "Rare\u0219, Giovanni Truppi",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273a934941a7276c5b72375b88e",
-    "spotifyUrl": "https://open.spotify.com/album/04v8KIBvsyz6OTvSSrBhkI",
-    "playedAt": "2026-12-08T08:47:06.421Z"
-  },
-  {
-    "albumId": "02xql8IanVhp8rssBuxqob",
-    "title": "Amami tour (Live)",
-    "artist": "Arisa",
-    "cover": "https://i.scdn.co/image/ab67616d0000b2739a4c6b9318dd970c6cb2cc06",
-    "spotifyUrl": "https://open.spotify.com/album/02xql8IanVhp8rssBuxqob",
-    "playedAt": "2026-12-08T08:42:55.461Z"
-  },
-  {
-    "albumId": "0idasMxjLcTfRitXmkvJ93",
-    "title": "CALCINACCI",
-    "artist": "Fulminacci",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273ff26d9e6888e0a1ab315aa6a",
-    "spotifyUrl": "https://open.spotify.com/album/0idasMxjLcTfRitXmkvJ93",
-    "playedAt": "2026-12-08T08:38:57.745Z"
-  },
-  {
-    "albumId": "2wKrL868wnvuk49qdMnl4S",
-    "title": "Appunti di un lungo viaggio",
-    "artist": "Gino Paoli",
-    "cover": "https://i.scdn.co/image/ab67616d0000b27319fb7ce955f4a9d1cb3b0c43",
-    "spotifyUrl": "https://open.spotify.com/album/2wKrL868wnvuk49qdMnl4S",
-    "playedAt": "2026-12-08T08:36:02.854Z"
   }
 ]
