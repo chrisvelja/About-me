@@ -14,6 +14,7 @@
 .video-card .video-cover img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:.45rem}
 @media (max-width:42rem) {.video-card {grid-template-columns:minmax(0,1fr);gap:.65rem}}
 </style>
+<link rel="stylesheet" href="film.css?v=1">
 </head>
 <body>
 
@@ -330,6 +331,201 @@
     <p class="hint" id="book-hint">Swipe left or tap the cover to open.</p>
   </section>
 
+  <section class="page" hidden id="page-film" aria-labelledby="cinema-title">
+    <div class="cinema-head cinema-wrap">
+      <div class="cinema-heading">
+        <h2 class="page-title" id="cinema-title">Film</h2>
+        <span class="cinema-sample">Sample reel</span>
+      </div>
+      <div class="cinema-kinds" role="group" aria-label="Show titles">
+        <button type="button" data-kind="all" aria-pressed="true">All</button>
+        <button type="button" data-kind="film" aria-pressed="false">Films</button>
+        <button type="button" data-kind="tv" aria-pressed="false">TV series</button>
+      </div>
+    </div>
+    <div class="cinema-stage" role="region" aria-label="Continuous film reel" tabindex="0" aria-describedby="cinema-guide">
+      <div class="cinema-stock">
+        <div class="cinema-strip"></div>
+        <div class="cinema-falloff"></div>
+      </div>
+      <div class="cinema-mechanism" aria-hidden="true">
+        <svg class="film-spool" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="cvsp-face" x1=".09" y1=".08" x2=".87" y2=".94">
+      <stop stop-color="#b6bbc0"/><stop offset=".18" stop-color="#fffef9"/>
+      <stop offset=".32" stop-color="#e0e1df"/><stop offset=".53" stop-color="#bbbfc3"/>
+      <stop offset=".73" stop-color="#eeede8"/><stop offset=".86" stop-color="#cdced0"/>
+      <stop offset="1" stop-color="#878c92"/>
+    </linearGradient>
+    <linearGradient id="cvsp-steel" x1=".1" y1=".04" x2=".85" y2=".98">
+      <stop stop-color="#fffef9"/><stop offset=".16" stop-color="#b7bcc0"/>
+      <stop offset=".29" stop-color="#686d75"/><stop offset=".41" stop-color="#e6e8e7"/>
+      <stop offset=".47" stop-color="#fff"/><stop offset=".63" stop-color="#92979c"/>
+      <stop offset=".8" stop-color="#454a50"/><stop offset=".93" stop-color="#c6c8c9"/>
+      <stop offset="1" stop-color="#65676a"/>
+    </linearGradient>
+    <linearGradient id="cvsp-rim" x1=".09" y1=".03" x2=".88" y2=".94">
+      <stop stop-color="#50545a"/><stop offset=".23" stop-color="#b0b4b7"/>
+      <stop offset=".4" stop-color="#f8f8f6"/><stop offset=".55" stop-color="#747981"/>
+      <stop offset=".75" stop-color="#c2c6c8"/><stop offset="1" stop-color="#fffef6"/>
+    </linearGradient>
+    <linearGradient id="cvsp-film" x1=".18" y1="0" x2=".8" y2=".95">
+      <stop stop-color="#151214"/><stop offset=".22" stop-color="#42332e"/>
+      <stop offset=".37" stop-color="#281e1d"/><stop offset=".62" stop-color="#161317"/>
+      <stop offset=".85" stop-color="#392b26"/><stop offset="1" stop-color="#181416"/>
+    </linearGradient>
+    <pattern id="cvsp-grain" width="17" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-27)">
+      <path d="M0 .5H17M0 2.7H17" stroke="#fff" opacity=".14" stroke-width=".6"/>
+      <path d="M0 1.5H17" stroke="#313941" opacity=".08" stroke-width=".7"/>
+    </pattern>
+    <path id="cvsp-window" d="M-6-57Q-15-56-20-65L-60-135Q-69-151-51-157A165 165 0 0 1 51-157Q69-151 60-135L20-65Q15-56 6-57Q0-58-6-57Z"/>
+    <g id="cvsp-windows">
+      <use href="#cvsp-window"/><use href="#cvsp-window" transform="rotate(60)"/>
+      <use href="#cvsp-window" transform="rotate(120)"/><use href="#cvsp-window" transform="rotate(180)"/>
+      <use href="#cvsp-window" transform="rotate(240)"/><use href="#cvsp-window" transform="rotate(300)"/>
+    </g>
+    <mask id="cvsp-cut" maskUnits="userSpaceOnUse" x="-185" y="-185" width="370" height="370">
+      <circle r="184" fill="white"/><use href="#cvsp-windows" fill="black" stroke="black" stroke-width="4"/>
+    </mask>
+    <g id="cvsp-wrap" fill="none" stroke="#d7a47a" stroke-width=".75">
+      <circle r="163"/><circle r="160"/><circle r="157"/><circle r="154"/>
+      <circle r="151"/><circle r="148"/><circle r="145"/><circle r="142"/>
+    </g>
+    <path id="cvsp-rib" d="M0-57V-162"/>
+    <g id="cvsp-ribs">
+      <use href="#cvsp-rib" transform="rotate(30)"/><use href="#cvsp-rib" transform="rotate(90)"/>
+      <use href="#cvsp-rib" transform="rotate(150)"/><use href="#cvsp-rib" transform="rotate(210)"/>
+      <use href="#cvsp-rib" transform="rotate(270)"/><use href="#cvsp-rib" transform="rotate(330)"/>
+    </g>
+    <g id="cvsp-screw">
+      <circle r="5.6" fill="url(#cvsp-rim)"/><circle r="4.3" fill="url(#cvsp-steel)" stroke="#464847" stroke-width=".8"/>
+      <path d="M-2.7 1.7L2.7-1.7" stroke="#393a3b" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <g transform="translate(200 200)">
+    <circle r="198" fill="url(#cvsp-steel)" stroke="#36383c" stroke-width="1.5"/>
+    <circle r="195" fill="url(#cvsp-face)" stroke="url(#cvsp-rim)" stroke-width="1.5"/>
+    <circle r="189" fill="none" stroke="url(#cvsp-steel)" stroke-width="5"/>
+    <circle r="185" fill="url(#cvsp-film)" stroke="url(#cvsp-rim)" stroke-width="3"/>
+    <g opacity=".24">
+      <use href="#cvsp-wrap"/><use href="#cvsp-wrap" transform="scale(.85)"/>
+      <use href="#cvsp-wrap" transform="scale(.7225)"/><use href="#cvsp-wrap" transform="scale(.614)"/>
+      <use href="#cvsp-wrap" transform="scale(.522)"/><use href="#cvsp-wrap" transform="scale(.444)"/>
+      <use href="#cvsp-wrap" transform="scale(.377)"/>
+    </g>
+    <g fill="none">
+      <use href="#cvsp-windows" x="3" y="5" stroke="#080709" opacity=".32" stroke-width="14"/>
+      <use href="#cvsp-windows" x="1.5" y="2.5" stroke="#171617" stroke-width="7"/>
+      <use href="#cvsp-windows" stroke="url(#cvsp-rim)" stroke-width="5"/>
+      <use href="#cvsp-windows" x="-1" y="-1.6" stroke="#353942" stroke-width="2.3" opacity=".85"/>
+      <use href="#cvsp-windows" x="1" y="1.5" stroke="#fffdf8" stroke-width="1.8"/>
+    </g>
+    <g mask="url(#cvsp-cut)">
+      <circle r="184" fill="url(#cvsp-face)"/>
+      <circle r="184" fill="url(#cvsp-grain)"/>
+    </g>
+    <circle r="181" fill="none" stroke="url(#cvsp-steel)" stroke-width="1.3"/>
+    <g fill="none" stroke-linecap="round">
+      <use href="#cvsp-ribs" x=".7" y="1.2" stroke="#fffefa" stroke-width="10"/>
+      <use href="#cvsp-ribs" x="-.6" y="-.9" stroke="#575b61" stroke-width="9"/>
+      <use href="#cvsp-ribs" stroke="#93979b" stroke-width="7.5"/>
+      <use href="#cvsp-ribs" x=".4" y=".7" stroke="#cececb" stroke-width="5.6"/>
+      <use href="#cvsp-ribs" x=".7" y="1.1" stroke="#efefed" stroke-width="3"/>
+    </g>
+    <circle r="47" fill="none" stroke="url(#cvsp-rim)" stroke-width="2.2"/>
+    <circle r="44.7" fill="url(#cvsp-face)" stroke="url(#cvsp-steel)" stroke-width="1.8"/>
+    <use href="#cvsp-screw" x="0" y="-35"/><use href="#cvsp-screw" x="-30.3" y="17.5"/><use href="#cvsp-screw" x="30.3" y="17.5"/>
+    <circle r="27" fill="url(#cvsp-rim)" stroke="#65666a" stroke-width=".8"/>
+    <circle r="23" fill="url(#cvsp-steel)" stroke="url(#cvsp-rim)" stroke-width="1.5"/>
+    <path d="M-4.6 15.8A16.5 16.5 0 1 1 4.6 15.8V21H-4.6Z" fill="#171719" stroke="url(#cvsp-rim)" stroke-width="2"/>
+  </g>
+</svg>
+      </div>
+      <div class="cinema-slate-position" aria-hidden="true">
+        <svg class="film-slate" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" viewBox="0 0 432 424">
+  <defs>
+    <linearGradient id="cvcl-base" x2=".95" y2="1">
+      <stop stop-color="#393939"/><stop offset=".52" stop-color="#19191a"/><stop offset="1" stop-color="#242427"/>
+    </linearGradient>
+    <linearGradient id="cvcl-arm" x2="0" y2="1"><stop stop-color="#494849"/><stop offset=".14" stop-color="#191a1c"/><stop offset=".94" stop-color="#101114"/><stop offset="1" stop-color="#474746"/></linearGradient>
+    <linearGradient id="cvcl-metal" x2=".2" y2="1"><stop stop-color="#f8f6df"/><stop offset=".45" stop-color="#9a9c9b"/><stop offset=".72" stop-color="#626568"/><stop offset="1" stop-color="#fbf8e9"/></linearGradient>
+    <pattern id="cvcl-up" x="0" y="129" width="79" height="42" patternUnits="userSpaceOnUse">
+      <path d="M1 42 39 42 78 0 40 0Z" fill="#faf6e9"/>
+    </pattern>
+    <pattern id="cvcl-down" x="0" y="172" width="79" height="42" patternUnits="userSpaceOnUse">
+      <path d="M1 0 39 0 78 42 40 42Z" fill="#f3efe3"/>
+    </pattern>
+    <g id="cvcl-pin"><circle r="7" cy="1.5" fill="#0008"/><circle r="6.4" fill="url(#cvcl-metal)" stroke="#292827"/><circle r="2" fill="#404043"/></g>
+  </defs>
+  <g stroke="#101115" stroke-width="1.5">
+    <rect x="17" y="178" width="398" height="239" rx="8" fill="#090a0d"/>
+    <rect x="17" y="175" width="398" height="237" rx="7" fill="url(#cvcl-base)" stroke="#5d5c59"/>
+    <rect x="16" y="172" width="400" height="43" rx="3" fill="url(#cvcl-arm)"/>
+    <rect x="16" y="172" width="400" height="42" rx="3" fill="url(#cvcl-down)" stroke-width="1"/>
+  </g>
+  <g class="film-stick">
+    <rect x="15" y="128" width="402" height="43" rx="4" fill="url(#cvcl-arm)" stroke="#101116" stroke-width="2"/>
+    <rect x="16" y="129" width="400" height="41" rx="3" fill="url(#cvcl-up)" stroke="#27272a"/>
+    <path d="M21 129H412" stroke="#fff9ec" opacity=".6"/>
+  </g>
+  <path d="M17 150Q17 141 26 141H47Q52 141 56 148L88 197Q93 208 81 208H26Q17 208 17 200Z" fill="url(#cvcl-base)" stroke="#87888a" stroke-width="1.6"/>
+  <use href="#cvcl-pin" x="35" y="157"/><use href="#cvcl-pin" x="35" y="191"/><use href="#cvcl-pin" x="70" y="191"/>
+  <g fill="#f2f0e5" font-family="Arial,sans-serif" font-weight="700">
+    <path d="M33 271H399M33 364H399M155 271V364M277 271V364" stroke="#f1ecde" stroke-width="2.8" fill="none"/>
+    <g font-size="12" letter-spacing="1.6">
+      <text x="35" y="251">PROD.</text><text x="36" y="292">ROLL</text>
+      <text x="168" y="292">SCENE</text><text x="289" y="292">TAKE</text>
+      <text x="35" y="393">35 MM</text><text x="351" y="393">24 FPS</text>
+    </g>
+    <text x="254" y="255" text-anchor="middle" font-family="'Space Grotesk',Arial,sans-serif" font-size="29" letter-spacing="1">CHRIS VELJA</text>
+    <g font-family="Georgia,serif" text-anchor="middle" font-style="italic" font-size="48" font-weight="400">
+      <text x="94" y="346" transform="rotate(-5 94 346)">01</text>
+      <text x="216" y="346" transform="rotate(-4 216 346)">07</text>
+      <text x="338" y="346" transform="rotate(-6 338 346)">1</text>
+    </g>
+    <g transform="translate(143 380)">
+      <path fill="#d28646" d="M0 0h24v13H0z"/><path fill="#e1c172" d="M24 0h24v13H24z"/><path fill="#93ad94" d="M48 0h24v13H48z"/><path fill="#8bb6ce" d="M72 0h24v13H72z"/><path fill="#d28689" d="M96 0h24v13H96z"/><path fill="#d9d3ca" d="M120 0h24v13h-24z"/>
+    </g>
+  </g>
+</svg>
+      </div>
+    </div>
+    <div class="cinema-deck cinema-wrap">
+      <p class="cinema-hint" id="cinema-guide">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20m-16-4-4 4 4 4m12-8 4 4-4 4"/></svg>
+        <span>Drag to explore</span>
+      </p>
+      <button class="cinema-now" type="button" aria-haspopup="dialog">
+        <span class="cinema-current"></span>
+        <span class="cinema-byline"></span>
+      </button>
+      <div class="cinema-actions">
+        <button type="button" class="cinema-toggle" title="Pause reel" aria-label="Pause reel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="cinema-pause" d="M9 6v12m6-12v12" stroke-width="2.7"/><path class="cinema-play" d="M8 5.5 18 12 8 18.5Z" fill="currentColor"/></svg>
+        </button>
+        <button type="button" class="cinema-repeat" title="Replay opening" aria-label="Replay opening">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.6 9a8 8 0 1 1 .6 7.3M4.4 4v5.5H10"/></svg>
+        </button>
+      </div>
+    </div>
+    <dialog class="cinema-detail" aria-labelledby="cinema-name">
+      <div class="cinema-sheet">
+        <div class="cinema-art"></div>
+        <div class="cinema-note">
+          <p class="cinema-facts"></p>
+          <h3 id="cinema-name"></h3>
+          <p class="cinema-maker"></p>
+          <a target="_blank" rel="noopener noreferrer" class="cinema-link">View on IMDb <span aria-hidden="true">↗</span></a>
+          <button type="button" class="cinema-edition">Show original poster</button>
+          <small class="cinema-credit" role="status"></small>
+        </div>
+        <button type="button" class="cinema-close" aria-label="Close details" autofocus>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+        </button>
+      </div>
+    </dialog>
+  </section>
+
   <section class="page" id="page-contact" hidden>
     <h2 class="page-title">Contact</h2>
     <p class="page-sub">For internships, collaborations or questions about my work, please use my university email.</p>
@@ -413,6 +609,10 @@
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5.5c-1.4-.8-3.4-1-5.5-.7v9.7c2.1-.3 4.1-.1 5.5.7 1.4-.8 3.4-1 5.5-.7V4.8c-2.1-.3-4.1-.1-5.5.7Z"/><path d="M10 5.5v9.7"/></svg>
     Books
   </button>
+  <button class="nav-btn" data-page="film" aria-label="Film">
+    <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.6 8.5h14.8v7.9c0 .55-.45 1-1 1H3.6a1 1 0 0 1-1-1zM2.6 8.5l-.8-3.2 14.3-3.5.8 3.2zM5.2 4.5l2.4 2.7m2-3.8 2.4 2.7M3 11.6h14m-12 0 2.1-3m3.3 3 2.1-3m-6 6h7"/></svg>
+    Film
+  </button>
   <button class="nav-btn" data-page="contact" aria-label="Contact">
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="14" height="10" rx="1.5"/><path d="M3.5 6l6.5 5 6.5-5"/></svg>
     Contact
@@ -421,5 +621,6 @@
 
 <script src="script.js?v=20261229-books"></script>
 <script src="reader.js?v=20261213-contact"></script>
+<script src="film.js?v=1"></script>
 </body>
 </html>
