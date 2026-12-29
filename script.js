@@ -332,6 +332,7 @@
   loadMusicData();
 
   var books = [
+    {title:'La solitudine dei numeri primi', author:'Paolo Giordano', about:'Alice and Mattia meet as teenagers, both marked by events from childhood. Mattia sees their bond in twin primes, two numbers forever separated by just one integer.', link:'https://www.amazon.it/solitudine-dei-numeri-primi/dp/8804666633?th=1', cover:'covers/la-solitudine-dei-numeri-primi.png'},
     {title:'Seta', author:'Alessandro Baricco', about:'A French silk merchant’s journeys to Japan become a quiet story of longing, distance and things left unsaid.', link:'https://www.amazon.it/dp/8807897741', cover:'cover-seta.jpg'},
     {title:'La caduta dei giganti', author:'Ken Follett', about:'The first volume of the Century Trilogy follows five families through the First World War and the upheavals of the early twentieth century.', link:'https://www.amazon.it/caduta-dei-giganti-century-trilogy/dp/8804603178', cover:'cover-la-caduta-dei-giganti.jpg'},
     {title:'White Nights', author:'Fyodor Dostoevsky', about:"A lonely dreamer falls for a young woman over four nights in St. Petersburg, in one of Dostoevsky's shortest and most tender stories.", link:'https://www.amazon.it/dp/0241252083', cover:'covers/white-nights.jpg'},
