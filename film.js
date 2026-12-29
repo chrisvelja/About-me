@@ -35,11 +35,12 @@ const library = [
   id,title,release,year:Number(release.slice(0,4)),maker,poster,tint,kind
 })).sort((a,b)=>a.release.localeCompare(b.release));
 
-// One frame per title. Position is in frames, velocity in pixels per second.
+// One frame per title. Position spans the available travel from first to last.
 const page = document.getElementById('page-film');
 if (!page) return;
 const $ = selector => page.querySelector(selector);
 const stage = $('.cinema-stage'), stock = $('.cinema-stock'), strip = $('.cinema-strip');
+const falloff = $('.cinema-falloff');
 const spool = $('.cinema-mechanism'), wheel = $('.film-spool');
 const slate = $('.cinema-slate-position'), stick = $('.film-stick');
 const now = $('.cinema-current'), byline = $('.cinema-byline');
@@ -60,7 +61,7 @@ const hasSeries=library.some(m=>m.kind==='tv');
 $('.cinema-kinds').hidden=!(hasSeries && library.some(m=>m.kind==='film'));
 const dateFormat = new Intl.DateTimeFormat('en-GB',{day:'numeric', month:'long',year:'numeric',timeZone:'UTC'});
 let catalogue=library, active=false, vertical=false, paused=reduced.matches;
-let width,height,extent,pitch,diameter,phase=0,spin=0,current=-1,raf=0,prev=0;
+let width,height,extent,pitch,step,diameter,phase=0,spin=0,current=-1,raf=0,prev=0;
 let opening=-1, drag=null, speed=0, resumeAt=0, stopped=false, mounted=null;
 function setPoster(img,movie) {
   const url=size=>'https://image.tmdb.org/t/p/'+size+'/'+movie.poster+'.jpg';
@@ -95,14 +96,6 @@ function frame(movie,index) {
   setPoster(button.querySelector('img'),movie);
   return button;
 }
-function leader(side) {
-  const el=document.createElement('div');
-  el.className='cinema-leader cinema-'+side;
-  el.setAttribute('aria-hidden','true');
-  el.innerHTML='<span class="cinema-edge cinema-edge-a"></span><span class="cinema-cue">'+side+
-    '</span><span class="cinema-edge cinema-edge-b"></span>';
-  return el;
-}
 function measure() {
   if (!active) return;
   width=stage.clientWidth; height=stage.clientHeight;
@@ -115,9 +108,10 @@ function measure() {
   const gap=Math.max(4,Math.round(stockSize*.014));
   pitch=Math.round((stockSize-rail*2)*(vertical?1.5:2/3))+gap*2;
   diameter=Math.round(Math.min(width*.81,height*.85,440));
-  const margin=Math.max(0,(extent-pitch)*.5);
+  // Align the outside edges of the two real posters with the viewport.
+  const travel=Math.max(0,pitch*catalogue.length-extent);
+  step=travel/Math.max(1,catalogue.length-1);
   const vars={'stock-h':stockSize, 'stock-w':stockSize, pitch, rail, gap, diameter,
-              leader:margin, cue:Math.min(stockSize*.42,margin*.66),
               marks:Math.max(6,Math.floor(rail*.307)), vignette:diameter*.50};
   for (const [k,v] of Object.entries(vars)) stage.style.setProperty('--'+k,units(v));
   const spoolNote=vertical?'Swipe up or down. Tap for details.':'Drag to explore';
@@ -125,7 +119,7 @@ function measure() {
   if(mounted!==catalogue){
     const first=catalogue[0].year, last=catalogue[catalogue.length-1].year;
     $('.cinema-period').textContent=first===last?String(first):first+' – '+last;
-    strip.replaceChildren(leader('start'),...catalogue.map(frame),leader('end'));
+    strip.replaceChildren(...catalogue.map(frame));
     mounted=catalogue;
   }
   current=-1;
@@ -135,9 +129,12 @@ function measure() {
 }
 function draw() {
   const next=Math.round(phase);
-  const pos=Math.min(0,(extent-pitch)*.5)-phase*pitch;
+  const pos=-phase*step;
   strip.style.transform=vertical?translate(0,pos):translate(pos,0);
-  if (opening<0 && !vertical) wheel.style.transform='rotate('+spin+'rad)';
+  if (opening<0 && !vertical) {
+    placeReel(1);
+    wheel.style.transform='rotate('+spin+'rad)';
+  }
   if (next!==current) {
     current=next;
     const movie=catalogue[next];
@@ -148,9 +145,12 @@ function draw() {
 }
 function feed(dx) {
   const last=catalogue.length-1, previous=phase;
-  phase=clamp(phase-dx/pitch,0,last);
+  if(!step)return;
+  phase=clamp(phase-dx/step,0,last);
+  if(last-phase<1e-8) phase=last;
+  if(phase<1e-8) phase=0;
   // The wheel only turns for travel actually made inside the strip.
-  spin+=(previous-phase)*pitch/(diameter*.32);
+  spin+=(previous-phase)*step/(diameter*.32);
   if(phase===last || (phase===0 && dx>0)){
     speed=0;
     stopped=true;
@@ -165,10 +165,12 @@ function updateButtons(){
   play.setAttribute('aria-label',label);
   replay.hidden=reduced.matches;
 }
-function placeReel(t){
+function placeReel(t,clearance=1-smooth(range(phase,0,1))){
   const s=1-(vertical ? .42 : .28)*t;
-  const x=vertical?0:(-width*.5-diameter*.09)*t;
+  // Keep the full first poster readable when the film is at its left limit.
+  const x=vertical?0:(-width*.5-diameter*(.09+.35*clearance))*t;
   const y=vertical?(-height*.5-diameter*.34)*t:0;
+  falloff.style.opacity=vertical?'1':String(1-.8*clearance);
   spool.style.transform='translate(-50%,-50%) '+translate(x,y)+' scale('+s+')';
 }
 function rest(){
@@ -200,7 +202,7 @@ function intro(ms){
   const pull=out(range(ms,1590,2660));
   spool.hidden=false;
   spool.style.opacity=String(appear);
-  placeReel(move);
+  placeReel(move,smooth(range(ms,1840,2540)));
   // Only spin the flange. Its outer shadow stays in the scene's lighting.
   spin=-2.3*(1-appear)+move*2.35+pull*extent/(diameter*.32);
   wheel.style.transform='perspective(1050px) rotateY('+(1-appear)*-58+'deg) rotate('+spin+'rad) scale('+(.5+.5*appear)+')';
@@ -349,13 +351,13 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Home'||e.key==='End'){
     e.preventDefault();finishIntro();
     const target=e.key==='Home'?0:catalogue.length-1;
-    speed=0;stopped=true;feed((phase-target)*pitch);updateButtons();return;
+    speed=0;stopped=true;feed((phase-target)*step);updateButtons();return;
   }
   if(!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))return;
   e.preventDefault();finishIntro();
   const direction=e.key==='ArrowRight'||e.key==='ArrowDown'?-1:1;
-  if(reduced.matches){speed=0;feed(direction*pitch)}
-  else speed+=direction*pitch*4.2;
+  if(reduced.matches){speed=0;feed(direction*step)}
+  else speed+=direction*step*4.2;
   speed=clamp(speed,-5000,5000);
   suspend(2400);
 });

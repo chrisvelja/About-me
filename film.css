@@ -88,14 +88,6 @@ body:has(#page-film:not([hidden])) {overflow:hidden;overscroll-behavior:none}
 .cinema-link:hover,.cinema-now:hover .cinema-current {text-decoration:underline;text-underline-offset:4px}
 .cinema-credit {display:block;font-size:11px;color:var(--muted);margin-top:16px}
 .cinema-unavailable {display:grid;place-items:center;height:100%;text-align:center;padding:18px;background:#1f1b1a;color:#f6eadb;font:600 19px/1.2 'Space Grotesk',sans-serif}
-/* The two short lengths of unexposed stock keep the first and last posters centered. */
-.cinema-leader {position:relative;display:grid;place-items:center;flex:none;overflow:hidden;width:var(--leader);height:100%;color:#e0c099;background:linear-gradient(180deg,#302821,#151415 10%,#141314 85%,#241c18)}
-.cinema-leader .cinema-edge::before {background-size:calc(var(--pitch)/10) 100%}
-.cinema-leader::before {content:'';position:absolute;inset:var(--rail) var(--gap);border-radius:3px;background:radial-gradient(ellipse at center,#4231265e,transparent 71%),linear-gradient(125deg,#2c2421,#161414 68%,#211a18);box-shadow:0 0 0 1px #080708,inset 0 0 26px #0f090975}
-.cinema-cue {position:relative;display:grid;place-items:center;width:var(--cue);aspect-ratio:1;border:1px solid #d5b99987;outline:1px solid #d5b9994a;outline-offset:calc(var(--cue)*.065);border-radius:50%;font:600 calc(var(--cue)*.17)/1 var(--mono);letter-spacing:.11em;padding-left:.11em;text-transform:uppercase}
-.cinema-cue::before,.cinema-cue::after {content:"";position:absolute;background:linear-gradient(to right,#dac3a950 20%,transparent 20% 80%,#dac3a950 80%);width:139%;height:1px}
-.cinema-cue::after {transform:rotate(90deg)}
-.cinema-start .cinema-cue {margin-left:min(19%,calc(var(--diameter)*.27))}
 .cinema-close {position:absolute;right:13px;top:13px}
 @media(prefers-reduced-motion:no-preference){.cinema-detail[open]{animation:fade .2s ease-out}}
 @media(max-width:880px){
@@ -118,10 +110,6 @@ body:has(#page-film:not([hidden])) {overflow:hidden;overscroll-behavior:none}
   #page-film .cinema-actions button {width:38px;height:38px;flex-shrink:0}
   .cinema-stock {width:var(--stock-w);height:100%;box-shadow:0 6px 18px -8px #08080b69}
   .cinema-strip {flex-direction:column;width:100%;height:max-content}
-  .cinema-leader {height:var(--leader);width:100%;background:linear-gradient(90deg,#302821,#151415 10%,#141314 85%,#241c18)}
-  .cinema-leader::before {inset:var(--gap) var(--rail)}
-  .cinema-leader .cinema-edge {width:var(--leader)}
-  .cinema-leader .cinema-cue {margin:0}
   #page-film .cinema-frame {height:var(--pitch);width:100%;background:linear-gradient(90deg,#302821,#151415 10%,#141314 85%,#241c18)}
   .cinema-print {inset:var(--gap) var(--rail)}
   .cinema-edge {inset:auto;top:0;height:var(--rail);width:var(--pitch);transform-origin:0 0}
