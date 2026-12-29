@@ -20,7 +20,7 @@ body:has(#page-film:not([hidden])) {overflow:hidden;overscroll-behavior:none}
 .cinema-head {justify-content:space-between;gap:12px;padding-top:clamp(22px,7.8svh,56px);padding-bottom:10px}
 .cinema-heading {gap:18px}
 .cinema-heading .page-title {margin:0}
-.cinema-sample {color:var(--muted);font:500 12px/1.3 Inter,system-ui,sans-serif;white-space:nowrap;letter-spacing:.01em}
+.cinema-period {color:var(--muted);font:500 12px/1.3 Inter,system-ui,sans-serif;white-space:nowrap;letter-spacing:.01em}
 .cinema-kinds {gap:22px;font-size:14px}
 #page-film .cinema-kinds button {position:relative;min-height:40px;color:var(--muted);font-weight:500;white-space:nowrap}
 #page-film .cinema-kinds button:is(:hover,[aria-pressed=true]) {color:var(--ink)}
@@ -107,7 +107,7 @@ body:has(#page-film:not([hidden])) {overflow:hidden;overscroll-behavior:none}
   .cinema-head {padding-top:16px;padding-bottom:14px;gap:4px}
   .cinema-heading {align-items:flex-start;flex-direction:column;gap:2px}
   .cinema-heading .page-title {font-size:21px;padding-bottom:0;border-bottom:none;line-height:1.25}
-  .cinema-sample {font-size:11px}
+  .cinema-period {font-size:11px}
   .cinema-kinds {gap:clamp(10px,3.8vw,20px);font-size:13px}
   .cinema-hint {display:none}
   .cinema-deck {display:flex;justify-content:space-between;padding-block:12px 14px;min-width:0}

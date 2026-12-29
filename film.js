@@ -1,21 +1,39 @@
 (function(){
 'use strict';
-// Temporary programme. Replace these entries when Chris supplies the watch list.
-// IMDb ID, title, first release, director / creator, TMDB poster path, background, type.
-const samples = [
-  ['tt2278388','The Grand Budapest Hotel',2014,'Wes Anderson','eWdyYQreja6JGCzqHWXpWHDrrPo','#d6a5a4'],
-  ['tt0816692','Interstellar',2014,'Christopher Nolan','gEU2QniE6E77NI6lCU6MxlNBvIx','#BECBD3'],
-  ['tt0118694','In the Mood for Love',2000,'Wong Kar-wai','8BgGbbWiLNhPtkMkN0gGTnbtvBv','#8a3627'],
-  ['tt11280740','Severance',2022,'Dan Erickson','pPHpeI2X1qEd1CS1SeyrdhZ4qnT','#9bbeca','tv'],
-  ['tt19770238','Aftersun',2022,'Charlotte Wells','evKz85EKouVbIr51zy5fOtpNRPg','#688aa6'],
-  ['tt6751668','Parasite',2019,'Bong Joon Ho','7IiTTgloJzvGI1TAYymCfbfl3vT','#45534b'],
-  ['tt27503384','Perfect Days',2023,'Wim Wenders','tvUHVSTJV9ITON3oyHaWp7oaAc8','#42718b'],
-  ['tt5753856','Dark',2017,'Baran bo Odar & Jantje Friese','1DLjjvSWMYo17B7wuz6YikB96hH','#34413a','tv'],
-  ['tt0062622','2001: A Space Odyssey',1968,'Stanley Kubrick','ve72VxNqjGM69Uky4WTo2bK6rfq','#212434'],
-  ['tt2543164','Arrival',2016,'Denis Villeneuve','x2FJsf1ElAgr63Y3PNPtJrcmpoe','#818d88'],
-  ['tt14452776','The Bear',2022,'Christopher Storer','eKfVzzEazSIjJMrw9ADa2x8ksLz','#233953','tv'],
-  ['tt3783958','La La Land',2016,'Damien Chazelle','uDO8zWDhfWwoFdKS4fzkUJt0Rf0','#322762']
-].map(([id,title,year,maker,poster,tint,kind='film'])=>({id,title,year,maker,poster,tint,kind}));
+// IMDb ID, original title, US theatrical release, director, TMDB poster, tint, optional type.
+const library = [
+  ["tt0068646","The Godfather","1972-03-24","Francis Ford Coppola","3bhkrj58Vtu7enYsRolD1fZdja1","#151310"],
+  ["tt0071562","The Godfather Part II","1974-12-20","Francis Ford Coppola","hek3koDUyRQk7FIhPXsa6mT2Zc3","#201d19"],
+  ["tt0086250","Scarface","1983-12-09","Brian De Palma","iQ5ztdjvteGeboxtmRdXEChJOHh","#cac5bf"],
+  ["tt0099674","The Godfather Part III","1990-12-25","Francis Ford Coppola","lm3pQ2QoQ16pextRsmnUbG2onES","#211c15"],
+  ["tt0105323","Scent of a Woman","1992-12-23","Martin Brest","j4fDIiv0N78Sfp9Wn0BaYzbIj1B","#d5c6ad"],
+  ["tt0110912","Pulp Fiction","1994-10-14","Quentin Tarantino","d5iIlFn5s0ImszYzBPb8JPIfbXD","#812319"],
+  ["tt0118971","The Devil’s Advocate","1997-10-17","Taylor Hackford","5ZzBGpxy55OQzHxKVY11IpY6a0o","#8c3123"],
+  ["tt0119217","Good Will Hunting","1997-12-05","Gus Van Sant","bABCBKYBK7A5G1x0FzoeoNfuj2","#c59a7a"],
+  ["tt0120815","Saving Private Ryan","1998-07-24","Steven Spielberg","uqx37cS8cpHg8U35f9U5IBlrCV3","#807962"],
+  ["tt0258463","The Bourne Identity","2002-06-14","Doug Liman","aP8swke3gmowbkfZ6lmNidu0y9p","#505d74"],
+  ["tt0266697","Kill Bill: Vol. 1","2003-10-10","Quentin Tarantino","v7TaX8kXMXs5yFFGR41guUDNcnB","#edb311"],
+  ["tt0378194","Kill Bill: Vol. 2","2004-04-16","Quentin Tarantino","2yhg0mZQMhDyvUQ4rG1IZ4oIA8L","#a91c1c"],
+  ["tt0372183","The Bourne Supremacy","2004-07-23","Paul Greengrass","g09UIYfShY8uWGMGP3HkvWp8L8n","#35404d"],
+  ["tt0372784","Batman Begins","2005-06-15","Christopher Nolan","4MpN4kIEqUjW8OPtOQJXlTdHiJV","#6e5e47"],
+  ["tt0440963","The Bourne Ultimatum","2007-08-03","Paul Greengrass","15rMz5MRXFp7CP4VxhjYw4y0FUn","#657982"],
+  ["tt0468569","The Dark Knight","2008-07-18","Christopher Nolan","qJ2tW6WMUDux911r6m7haRef0WH","#253f50"],
+  ["tt1119646","The Hangover","2009-06-05","Todd Phillips","uluhlXubGu1VxU63X9VHCLWDAYP","#b98954"],
+  ["tt0361748","Inglourious Basterds","2009-08-21","Quentin Tarantino","7sfbEnaARXDDhKm0CZ7D7uc2sbo","#ae6143"],
+  ["tt1375666","Inception","2010-07-16","Christopher Nolan","oYuLEt3zVCKq57qu2F8dT7NIa6f","#304e63"],
+  ["tt1411697","The Hangover Part II","2011-05-26","Todd Phillips","jrP9zmdSUpOzzUXpEqPqg3dryUr","#ba9443"],
+  ["tt1345836","The Dark Knight Rises","2012-07-20","Christopher Nolan","hr0L2aueqlP2BYUblTTjmtn0hw4","#252420"],
+  ["tt1853728","Django Unchained","2012-12-25","Quentin Tarantino","7oWY8VDWW7thTzWh3OKYRkWUlD5","#b33328"],
+  ["tt1951261","The Hangover Part III","2013-05-23","Todd Phillips","vtxuPWkdllLNLVyGjKYa267ntuH","#735444"],
+  ["tt0816692","Interstellar","2014-11-05","Christopher Nolan","gEU2QniE6E77NI6lCU6MxlNBvIx","#becbd3"],
+  ["tt3659388","The Martian","2015-10-02","Ridley Scott","5BHuvQ6p9kfc091Z8RiFNhCwL4b","#bd713a"],
+  ["tt2119532","Hacksaw Ridge","2016-11-04","Mel Gibson","jhWbYeUNOA5zAb6ufK6pXQFXqTX","#625a49"],
+  ["tt3783958","La La Land","2016-12-09","Damien Chazelle","uDO8zWDhfWwoFdKS4fzkUJt0Rf0","#322762"],
+  ["tt6723592","Tenet","2020-09-03","Christopher Nolan","aCIFMriQh8rvhxpN1IWGgvH0Tlg","#598197"],
+  ["tt15398776","Oppenheimer","2023-07-21","Christopher Nolan","8Gxv8gSFCU0XGDykEGv7zR1n2ua","#ae5524"]
+].map(([id,title,release,maker,poster,tint,kind='film'])=>({
+  id,title,release,year:Number(release.slice(0,4)),maker,poster,tint,kind
+})).sort((a,b)=>a.release.localeCompare(b.release));
 
 // One frame per title. Position is in frames, velocity in pixels per second.
 const page = document.getElementById('page-film');
@@ -38,7 +56,10 @@ const units = n => n.toFixed(3)+'px';
 const translate = (x,y) => 'translate3d('+units(x)+','+units(y)+',0)';
 const two = n => String(n).padStart(2,'0');
 const typeName = movie => movie.kind==='tv' ? 'TV series' : 'Film';
-let catalogue=samples, active=false, vertical=false, paused=reduced.matches;
+const hasSeries=library.some(m=>m.kind==='tv');
+$('.cinema-kinds').hidden=!(hasSeries && library.some(m=>m.kind==='film'));
+const dateFormat = new Intl.DateTimeFormat('en-GB',{day:'numeric', month:'long',year:'numeric',timeZone:'UTC'});
+let catalogue=library, active=false, vertical=false, paused=reduced.matches;
 let width,height,extent,pitch,diameter,phase=0,spin=0,current=-1,raf=0,prev=0;
 let opening=-1, drag=null, speed=0, resumeAt=0, stopped=false, mounted=null;
 function setPoster(img,movie) {
@@ -102,6 +123,8 @@ function measure() {
   const spoolNote=vertical?'Swipe up or down. Tap for details.':'Drag to explore';
   $('.cinema-hint span').textContent=spoolNote;
   if(mounted!==catalogue){
+    const first=catalogue[0].year, last=catalogue[catalogue.length-1].year;
+    $('.cinema-period').textContent=first===last?String(first):first+' – '+last;
     strip.replaceChildren(leader('start'),...catalogue.map(frame),leader('end'));
     mounted=catalogue;
   }
@@ -245,7 +268,7 @@ function showTitle(movie){
   if (!movie || detail.open) return;
   finishIntro();stopFrame();drag=null;speed=0;
   $('#cinema-name').textContent=movie.title;
-  $('.cinema-facts').textContent=typeName(movie)+' · '+movie.year;
+  $('.cinema-facts').textContent=typeName(movie)+' · '+dateFormat.format(new Date(movie.release));
   $('.cinema-maker').textContent=(movie.kind==='tv'?'Created by ':'Directed by ')+movie.maker;
   $('.cinema-link').href='https://www.imdb.com/title/'+movie.id+'/';
   const img=new Image();
@@ -265,7 +288,7 @@ buttons.forEach(btn=>btn.addEventListener('click',()=>{
   const kind=btn.dataset.kind;
   if(btn.getAttribute('aria-pressed')==='true')return;
   buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
-  catalogue=kind==='all'?samples:samples.filter(m=>m.kind===kind);
+  catalogue=kind==='all'?library:library.filter(m=>m.kind===kind);
   phase=0;speed=0;drag=null;stopped=false;updateButtons();measure();suspend(1200);
 }));
 function coord(e){return vertical?e.clientY:e.clientX}

@@ -14,7 +14,7 @@
 .video-card .video-cover img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:.45rem}
 @media (max-width:42rem) {.video-card {grid-template-columns:minmax(0,1fr);gap:.65rem}}
 </style>
-<link rel="stylesheet" href="film.css?v=2">
+<link rel="stylesheet" href="film.css?v=3">
 </head>
 <body>
 
@@ -335,9 +335,9 @@
     <div class="cinema-head cinema-wrap">
       <div class="cinema-heading">
         <h2 class="page-title" id="cinema-title">Film</h2>
-        <span class="cinema-sample">Sample reel</span>
+        <span class="cinema-period"></span>
       </div>
-      <div class="cinema-kinds" role="group" aria-label="Show titles">
+      <div class="cinema-kinds" role="group" aria-label="Show titles" hidden>
         <button type="button" data-kind="all" aria-pressed="true">All</button>
         <button type="button" data-kind="film" aria-pressed="false">Films</button>
         <button type="button" data-kind="tv" aria-pressed="false">TV series</button>
@@ -620,6 +620,6 @@
 
 <script src="script.js?v=20261229-books"></script>
 <script src="reader.js?v=20261213-contact"></script>
-<script src="film.js?v=2"></script>
+<script src="film.js?v=3"></script>
 </body>
 </html>
