@@ -1,5 +1,35 @@
 [
   {
+    "albumId": "0nQJa9mRvan1HnkwbYuxAN",
+    "title": "La La Land (Original Motion Picture Score)",
+    "artist": "Justin Hurwitz",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739387dbc2b28a455d6995d1ff",
+    "spotifyUrl": "https://open.spotify.com/album/0nQJa9mRvan1HnkwbYuxAN",
+    "playedAt": "2026-12-29T23:30:29.901Z",
+    "tracks": [
+      {
+        "id": "1joFnRAR5U4kQb34ubZ7sD",
+        "name": "Mia & Sebastian\u2019s Theme",
+        "playedAt": "2026-12-29T23:30:29.901Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2uEMIxWZXqUoGdHtTD7Tom",
+    "title": "CHAINSAW MAN THE MOVIE: REZE ARC original soundtrack -summer's end-",
+    "artist": "kensuke ushio",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2735bf8b362e97fdbfbb8ea4685",
+    "spotifyUrl": "https://open.spotify.com/album/2uEMIxWZXqUoGdHtTD7Tom",
+    "playedAt": "2026-12-29T23:28:33.403Z",
+    "tracks": [
+      {
+        "id": "1AvuBt1hrjsHeBxFX91Rn6",
+        "name": "in the pool",
+        "playedAt": "2026-12-29T23:28:33.403Z"
+      }
+    ]
+  },
+  {
     "albumId": "2FwGQqnjKIkxJjO0UnKMcH",
     "title": "A New Orleans",
     "artist": "Adriano Celentano",
