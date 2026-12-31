@@ -1,5 +1,350 @@
 [
   {
+    "albumId": "2noRn2Aes5aoNVsU6iWThc",
+    "title": "Discovery",
+    "artist": "Daft Punk",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2731e81bff9807a9e629fce5ade",
+    "spotifyUrl": "https://open.spotify.com/album/2noRn2Aes5aoNVsU6iWThc",
+    "playedAt": "2026-12-31T12:52:59.151Z",
+    "tracks": [
+      {
+        "id": "0DiWol3AO6WpXZgp0goxAV",
+        "name": "One More Time",
+        "playedAt": "2026-12-31T12:52:59.151Z"
+      }
+    ]
+  },
+  {
+    "albumId": "2yNaksHgeMQM9Quse463b5",
+    "title": "Is This It",
+    "artist": "The Strokes",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a388a3f20d1bf2123249cc79",
+    "spotifyUrl": "https://open.spotify.com/album/2yNaksHgeMQM9Quse463b5",
+    "playedAt": "2026-12-31T12:45:37.485Z",
+    "tracks": [
+      {
+        "id": "2pAD0PKMUMtxlMvz33tYzB",
+        "name": "Is This It",
+        "playedAt": "2026-12-31T12:45:37.485Z"
+      },
+      {
+        "id": "56NkIxSZZiMpFP5ZNSxtnT",
+        "name": "Someday",
+        "playedAt": "2026-12-31T11:25:38.187Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0vi5ePiEHrGZJF7QhnDW2z",
+    "title": "Franz Ferdinand",
+    "artist": "Franz Ferdinand",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a5d1c06a8172d4861367953c",
+    "spotifyUrl": "https://open.spotify.com/album/0vi5ePiEHrGZJF7QhnDW2z",
+    "playedAt": "2026-12-31T12:43:06.280Z",
+    "tracks": [
+      {
+        "id": "20I8RduZC2PWMWTDCZuuAN",
+        "name": "Take Me Out",
+        "playedAt": "2026-12-31T12:43:06.280Z"
+      }
+    ]
+  },
+  {
+    "albumId": "30Perjew8HyGkdSmqguYyg",
+    "title": "Blood Sugar Sex Magik (Deluxe Edition)",
+    "artist": "Red Hot Chili Peppers",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273153d79816d853f2694b2cc70",
+    "spotifyUrl": "https://open.spotify.com/album/30Perjew8HyGkdSmqguYyg",
+    "playedAt": "2026-12-31T12:37:43.375Z",
+    "tracks": [
+      {
+        "id": "3d9DChrdc6BOeFsbrZ3Is0",
+        "name": "Under the Bridge",
+        "playedAt": "2026-12-31T12:37:43.375Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4LH4d3cOWNNsVw41Gqt2kv",
+    "title": "The Dark Side of the Moon",
+    "artist": "Pink Floyd",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
+    "spotifyUrl": "https://open.spotify.com/album/4LH4d3cOWNNsVw41Gqt2kv",
+    "playedAt": "2026-12-31T12:33:18.633Z",
+    "tracks": [
+      {
+        "id": "2ctvdKmETyOzPb2GiJJT53",
+        "name": "Breathe (In the Air)",
+        "playedAt": "2026-12-31T12:33:18.633Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0BwWUstDMUbgq2NYONRqlu",
+    "title": "Rumours (Super Deluxe)",
+    "artist": "Fleetwood Mac",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273e52a59a28efa4773dd2bfe1b",
+    "spotifyUrl": "https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu",
+    "playedAt": "2026-12-31T12:30:28.526Z",
+    "tracks": [
+      {
+        "id": "0ofHAoxe9vBkTCp2UQIavz",
+        "name": "Dreams - 2004 Remaster",
+        "playedAt": "2026-12-31T12:30:28.526Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6l8tOdUItDC01Qmb91Lo8W",
+    "title": "The Game",
+    "artist": "Queen",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273a4e6eac83c0fe38bf682f643",
+    "spotifyUrl": "https://open.spotify.com/album/6l8tOdUItDC01Qmb91Lo8W",
+    "playedAt": "2026-12-31T12:26:10.225Z",
+    "tracks": [
+      {
+        "id": "1KPuohcXPmJYQfdyg9zKmR",
+        "name": "Another One Bites The Dust",
+        "playedAt": "2026-12-31T12:26:10.225Z"
+      }
+    ]
+  },
+  {
+    "albumId": "1HQ61my1h3VWp2EBWKlp0n",
+    "title": "First Impressions Of Earth",
+    "artist": "The Strokes",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2736898a982ff3c6049ba52586c",
+    "spotifyUrl": "https://open.spotify.com/album/1HQ61my1h3VWp2EBWKlp0n",
+    "playedAt": "2026-12-31T12:22:35.058Z",
+    "tracks": [
+      {
+        "id": "4fPBB44eDH71YohayI4eKV",
+        "name": "You Only Live Once",
+        "playedAt": "2026-12-31T12:22:35.058Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5xFZ4iElFbUFtOGX4lvdTM",
+    "title": "Come Around Sundown (Expanded Edition)",
+    "artist": "Kings of Leon",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273496ed45f8f3dddaf410fd86e",
+    "spotifyUrl": "https://open.spotify.com/album/5xFZ4iElFbUFtOGX4lvdTM",
+    "playedAt": "2026-12-31T12:19:24.324Z",
+    "tracks": [
+      {
+        "id": "0umDVf77ygI5RiVp9OvNDj",
+        "name": "Pyro",
+        "playedAt": "2026-12-31T12:19:24.324Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6ZG5lRT77aJ3btmArcykra",
+    "title": "Parachutes",
+    "artist": "Coldplay",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2739164bafe9aaa168d93f4816a",
+    "spotifyUrl": "https://open.spotify.com/album/6ZG5lRT77aJ3btmArcykra",
+    "playedAt": "2026-12-31T12:15:13.278Z",
+    "tracks": [
+      {
+        "id": "0R8P9KfGJCDULmlEoBagcO",
+        "name": "Trouble",
+        "playedAt": "2026-12-31T12:15:13.278Z"
+      }
+    ]
+  },
+  {
+    "albumId": "7xl50xr9NDkd3i2kBbzsNZ",
+    "title": "Stadium Arcadium",
+    "artist": "Red Hot Chili Peppers",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27309fd83d32aee93dceba78517",
+    "spotifyUrl": "https://open.spotify.com/album/7xl50xr9NDkd3i2kBbzsNZ",
+    "playedAt": "2026-12-31T12:10:23.078Z",
+    "tracks": [
+      {
+        "id": "2aibwv5hGXSgw7Yru8IYTO",
+        "name": "Snow (Hey Oh)",
+        "playedAt": "2026-12-31T12:10:23.078Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4o3RJndRhHxkieQzQGhmbw",
+    "title": "Sam's Town",
+    "artist": "The Killers",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2734f87f14089217e3f70a5f39e",
+    "spotifyUrl": "https://open.spotify.com/album/4o3RJndRhHxkieQzQGhmbw",
+    "playedAt": "2026-12-31T12:04:47.969Z",
+    "tracks": [
+      {
+        "id": "7cX4PJz1old9fyFI8RlfgW",
+        "name": "Read My Mind",
+        "playedAt": "2026-12-31T12:04:47.969Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0lw68yx3MhKflWFqCsGkIs",
+    "title": "Black Holes and Revelations",
+    "artist": "Muse",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27328933b808bfb4cbbd0385400",
+    "spotifyUrl": "https://open.spotify.com/album/0lw68yx3MhKflWFqCsGkIs",
+    "playedAt": "2026-12-31T12:00:40.575Z",
+    "tracks": [
+      {
+        "id": "3skn2lauGk7Dx6bVIt5DVj",
+        "name": "Starlight",
+        "playedAt": "2026-12-31T12:00:40.575Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6tOe4eAF8xNhEkl9WyvsE4",
+    "title": "(What's The Story) Morning Glory? (Deluxe Remastered Edition)",
+    "artist": "Oasis",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737a4c8c59851c88f6794c3cbf",
+    "spotifyUrl": "https://open.spotify.com/album/6tOe4eAF8xNhEkl9WyvsE4",
+    "playedAt": "2026-12-31T11:56:39.878Z",
+    "tracks": [
+      {
+        "id": "7ygpwy2qP3NbrxVkHvUhXY",
+        "name": "Wonderwall - Remastered",
+        "playedAt": "2026-12-31T11:56:39.878Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4yAl4uz6eEVXm0ApV3cjCF",
+    "title": "Boom Boom The Ultimate Animals",
+    "artist": "The Animals",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273d64d7e5cea1797f586305c7e",
+    "spotifyUrl": "https://open.spotify.com/album/4yAl4uz6eEVXm0ApV3cjCF",
+    "playedAt": "2026-12-31T11:52:20.577Z",
+    "tracks": [
+      {
+        "id": "3aaGGEGxcFNF5k7he5JEPz",
+        "name": "House of the Rising Sun",
+        "playedAt": "2026-12-31T11:52:20.577Z"
+      }
+    ]
+  },
+  {
+    "albumId": "0MlTOiC5ZYKFGeZ8h3D4rd",
+    "title": "Hopes And Fears",
+    "artist": "Keane",
+    "cover": "https://i.scdn.co/image/ab67616d0000b2737d6cd95a046a3c0dacbc7d33",
+    "spotifyUrl": "https://open.spotify.com/album/0MlTOiC5ZYKFGeZ8h3D4rd",
+    "playedAt": "2026-12-31T11:47:50.256Z",
+    "tracks": [
+      {
+        "id": "0yac0FPhLRH9i9lOng3f81",
+        "name": "Everybody's Changing",
+        "playedAt": "2026-12-31T11:47:50.256Z"
+      }
+    ]
+  },
+  {
+    "albumId": "4Ug3M4a8wAEebndVIF65fX",
+    "title": "The Papercut Chronicles",
+    "artist": "Gym Class Heroes",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273faa6560290393ee2057a6581",
+    "spotifyUrl": "https://open.spotify.com/album/4Ug3M4a8wAEebndVIF65fX",
+    "playedAt": "2026-12-31T11:44:13.848Z",
+    "tracks": [
+      {
+        "id": "2Lhdl74nwwVGOE2Gv35QuK",
+        "name": "Cupid's Chokehold / Breakfast in America",
+        "playedAt": "2026-12-31T11:44:13.848Z"
+      }
+    ]
+  },
+  {
+    "albumId": "43otFXrY0bgaq5fB3GrZj6",
+    "title": "The Getaway",
+    "artist": "Red Hot Chili Peppers",
+    "cover": "https://i.scdn.co/image/ab67616d0000b27358406b3f1ac3ceaff7a64fef",
+    "spotifyUrl": "https://open.spotify.com/album/43otFXrY0bgaq5fB3GrZj6",
+    "playedAt": "2026-12-31T11:35:33.975Z",
+    "tracks": [
+      {
+        "id": "2oaK4JLVnmRGIO9ytBE1bt",
+        "name": "Dark Necessities",
+        "playedAt": "2026-12-31T11:35:33.975Z"
+      }
+    ]
+  },
+  {
+    "albumId": "6deiaArbeoqp1xPEGdEKp1",
+    "title": "By the Way (Deluxe Edition)",
+    "artist": "Red Hot Chili Peppers",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273de1af2785a83cc660155a0c4",
+    "spotifyUrl": "https://open.spotify.com/album/6deiaArbeoqp1xPEGdEKp1",
+    "playedAt": "2026-12-31T11:13:54.989Z",
+    "tracks": [
+      {
+        "id": "3ZOEytgrvLwQaqXreDs2Jx",
+        "name": "Can't Stop",
+        "playedAt": "2026-12-31T11:13:54.989Z"
+      }
+    ]
+  },
+  {
+    "albumId": "5djDvf7OozECsKzEB04uYg",
+    "title": "Batman Begins (Original Motion Picture Soundtrack)",
+    "artist": "James Newton Howard, Hans Zimmer",
+    "cover": "https://i.scdn.co/image/ab67616d0000b273f4c962d358de7ed4548d00b3",
+    "spotifyUrl": "https://open.spotify.com/album/5djDvf7OozECsKzEB04uYg",
+    "playedAt": "2026-12-31T11:04:45.981Z",
+    "tracks": [
+      {
+        "id": "77Y84k0Nk5Z8CQtdUUDJBB",
+        "name": "Nycteris",
+        "playedAt": "2026-12-31T11:04:45.981Z"
+      },
+      {
+        "id": "6Bqj8kaRJrYGmE0tvf6PKe",
+        "name": "Antrozous",
+        "playedAt": "2026-12-31T11:00:20.288Z"
+      },
+      {
+        "id": "0CXqfoIfhkxNej5VGjphPM",
+        "name": "Macrotus",
+        "playedAt": "2026-12-31T10:56:21.088Z"
+      },
+      {
+        "id": "1vOYl7rL6jxGqwfYSMATFE",
+        "name": "Tadarida",
+        "playedAt": "2026-12-31T10:48:45.388Z"
+      },
+      {
+        "id": "7xXZCit2FNo6SYVKwVVzJQ",
+        "name": "Artibeus",
+        "playedAt": "2026-12-31T10:43:39.787Z"
+      },
+      {
+        "id": "6G0UFydt9FBQtIM9RaZ3My",
+        "name": "Barbastella",
+        "playedAt": "2026-12-31T10:39:20.287Z"
+      },
+      {
+        "id": "1qZQrn8IkfEW4l0fIqENSA",
+        "name": "Myotis",
+        "playedAt": "2026-12-31T10:31:44.533Z"
+      },
+      {
+        "id": "6akwM3md7dzP2LkK8pKk6d",
+        "name": "Eptesicus",
+        "playedAt": "2026-12-31T10:25:58.279Z"
+      },
+      {
+        "id": "5s1vSkSpX2N9VqMkt0uWls",
+        "name": "Vespertilio",
+        "playedAt": "2026-12-31T10:21:38.180Z"
+      }
+    ]
+  },
+  {
     "albumId": "5IMzuX8ITydV8NBq10xG2T",
     "title": "\u00c8 sempre bello",
     "artist": "Coez",
