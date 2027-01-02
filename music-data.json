@@ -18633,35 +18633,5 @@
         "playedAt": "2026-12-12T13:00:32.383Z"
       }
     ]
-  },
-  {
-    "albumId": "47PfmIfihpkGF2suImpetY",
-    "title": "SMITHEREENS",
-    "artist": "Joji",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273746818eaf837f1bef2ee204a",
-    "spotifyUrl": "https://open.spotify.com/album/47PfmIfihpkGF2suImpetY",
-    "playedAt": "2026-12-12T12:55:54.753Z",
-    "tracks": [
-      {
-        "id": "0IsWK5uQeov0LeiXogjaFJ",
-        "name": "Glimpse of Us",
-        "playedAt": "2026-12-12T12:55:54.753Z"
-      }
-    ]
-  },
-  {
-    "albumId": "3tyC8cXSXLDj6MtMceKh1c",
-    "title": "Superbattito",
-    "artist": "Gazzelle",
-    "cover": "https://i.scdn.co/image/ab67616d0000b273388553ca5fa3fdaabb13d5be",
-    "spotifyUrl": "https://open.spotify.com/album/3tyC8cXSXLDj6MtMceKh1c",
-    "playedAt": "2026-12-12T12:48:57.002Z",
-    "tracks": [
-      {
-        "id": "3PLwXomY5CZMIjrmaC9MGu",
-        "name": "Nmrpm",
-        "playedAt": "2026-12-12T12:48:57.002Z"
-      }
-    ]
   }
 ]
